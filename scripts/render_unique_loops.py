@@ -36,11 +36,16 @@ def load_coords(scenes_dir):
                 name = value.get("file", key + ".webp")
                 cup = value.get("coffee_cup")
                 lamp = value.get("petromax_lamp")
+                def center(obj):
+                    if not obj:
+                        return None
+                    if "center" in obj:
+                        return [obj["center"][0] / 1000, obj["center"][1] / 1000]
+                    return [(obj["x_min"] + obj["x_max"]) / 2000,
+                            (obj["y_min"] + obj["y_max"]) / 2000]
                 coords[name] = {
-                    "cup": [cup["center"][0] / 1000, cup["center"][1] / 1000]
-                           if cup else None,
-                    "lamp": [lamp["center"][0] / 1000, lamp["center"][1] / 1000]
-                            if lamp else None,
+                    "cup": center(cup),
+                    "lamp": center(lamp),
                     "setting": value.get("setting", ""),
                 }
         else:
