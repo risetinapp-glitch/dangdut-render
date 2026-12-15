@@ -1,0 +1,143 @@
+{
+ "video": "014",
+ "artist": "Campuran",
+ "slug": "mix",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Rupiah",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "1g0mFMkOrC84_h_of7Ou4W6KExF7BoUXx",
+   "drive_file_name": "Rhoma Irama - Rupiah.mp3",
+   "duration_s": 298.893,
+   "start_s": 0
+  },
+  {
+   "track": 2,
+   "title": "Usah Dikejar Lagi",
+   "artist": "Meggy Z",
+   "drive_file_id": "16Ghw_7lfX_VOn0p6xRkDh17W4FmKozgr",
+   "drive_file_name": "Meggy Z - Usah Dikejar Lagi.mp3",
+   "duration_s": 400.3,
+   "start_s": 296.89
+  },
+  {
+   "track": 3,
+   "title": "Cincin Permata Biru",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1B5i4ja_wt1E7c76xL1SEsDcKRJmZDc6q",
+   "drive_file_name": "Rita Sugiarto - Cincin Permata Biru.mp3",
+   "duration_s": 322.691,
+   "start_s": 695.19
+  },
+  {
+   "track": 4,
+   "title": "Hari-Hari Cinta",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1Yn8BDdqdv6x5OKjrKJfgDnQr5sjih662",
+   "drive_file_name": "Evie Tamala - Hari-Hari Cinta.mp3",
+   "duration_s": 264.777,
+   "start_s": 1015.88
+  },
+  {
+   "track": 5,
+   "title": "Cinta Sampai Disini",
+   "artist": "Mansyur S",
+   "drive_file_id": "1izPwr32TtZIWi8hM2esuQlnP3vZXJvVT",
+   "drive_file_name": "Mansyur S - Cinta Sampai Disini.mp3",
+   "duration_s": 226.512,
+   "start_s": 1278.66
+  },
+  {
+   "track": 6,
+   "title": "Basah Kembali (feat. Jhonny Iskandar)",
+   "artist": "Mega Mustika",
+   "drive_file_id": "1KzO7YcFnw3Q49fdH7klWNQCG1mK7jdyG",
+   "drive_file_name": "Mega Mustika - Basah Kembali (feat. Jhonny Iskandar).mp3",
+   "duration_s": 302.266,
+   "start_s": 1503.17
+  },
+  {
+   "track": 7,
+   "title": "Jangan Tunggu Lama-Lama",
+   "artist": "Achmad Albar",
+   "drive_file_id": "18LcUEf41OmKC2n5OVuxthCtTmGMQzdOU",
+   "drive_file_name": "Achmad Albar - Jangan Tunggu Lama-Lama.mp3",
+   "duration_s": 253.008,
+   "start_s": 1803.44
+  },
+  {
+   "track": 8,
+   "title": "Rahasia Cinta",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1LuDO4IipLMStPci6bf-pyYLtzIQfgQfY",
+   "drive_file_name": "Evie Tamala - Rahasia Cinta.mp3",
+   "duration_s": 339.429,
+   "start_s": 2054.45
+  },
+  {
+   "track": 9,
+   "title": "Si Kecil",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1O1kAC-ptCA4nqblnl_-yHANgYcar_eGA",
+   "drive_file_name": "Rita Sugiarto - Si Kecil.mp3",
+   "duration_s": 415.01,
+   "start_s": 2391.88
+  },
+  {
+   "track": 10,
+   "title": "Renungkanlah",
+   "artist": "Meggy Z",
+   "drive_file_id": "1cHtkJVDCNlM-NYfV3BEKXAdqcW-wMt7_",
+   "drive_file_name": "Meggy Z - Renungkanlah.mp3",
+   "duration_s": 271.151,
+   "start_s": 2804.89
+  },
+  {
+   "track": 11,
+   "title": "Gelandangan",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "1c9qy3vKJqa-kQuiElSKYnoAe53echBoO",
+   "drive_file_name": "Rhoma Irama - Gelandangan.mp3",
+   "duration_s": 295.053,
+   "start_s": 3074.04
+  },
+  {
+   "track": 12,
+   "title": "Lambaian Terakhir",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1ONlW5y8_Ae-LzBLLUxfbp21TNjmOBwV5",
+   "drive_file_name": "Imam S Arifin - Lambaian Terakhir.mp3",
+   "duration_s": 253.841,
+   "start_s": 3367.09
+  },
+  {
+   "track": 13,
+   "title": "Cantik 2",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1om9Oo5D-gBTPDWcmlObY0zCc0SSOqMKy",
+   "drive_file_name": "A. Rafiq - Cantik 2.mp3",
+   "duration_s": 256.488,
+   "start_s": 3618.93
+  },
+  {
+   "track": 14,
+   "title": "Menangislah",
+   "artist": "Mansyur S",
+   "drive_file_id": "1ipxH-qEhAVP4-BY63Hp6B8dEDbHN8Hc6",
+   "drive_file_name": "Mansyur S - Menangislah.mp3",
+   "duration_s": 335.491,
+   "start_s": 3873.42
+  },
+  {
+   "track": 15,
+   "title": "Ingin Jumpa",
+   "artist": "Ida Laila",
+   "drive_file_id": "1LchwWkhd5p_T4d9EgqMMCC10iS32E46H",
+   "drive_file_name": "Ida Laila - Ingin Jumpa.mp3",
+   "duration_s": 200.673,
+   "start_s": 4206.91
+  }
+ ]
+}
