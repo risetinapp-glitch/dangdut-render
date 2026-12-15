@@ -1,0 +1,134 @@
+{
+ "scene-01.webp": {
+  "cup": [
+   0.42,
+   0.906
+  ],
+  "lamp": [
+   0.848,
+   0.777
+  ],
+  "setting": "pangkas rambut jadul, lampu gantung kaca dan kipas angin besi"
+ },
+ "scene-02.webp": {
+  "cup": [
+   0.193,
+   0.877
+  ],
+  "lamp": [
+   0.757,
+   0.734
+  ],
+  "setting": "toko alat musik jadul, keranjang belanja dan timbangan kuningan"
+ },
+ "scene-03.webp": {
+  "cup": [
+   0.609,
+   0.879
+  ],
+  "lamp": [
+   0.272,
+   0.734
+  ],
+  "setting": "rumah penjaga mercusuar, lampu gantung kaca dan kipas angin besi"
+ },
+ "scene-04.webp": {
+  "cup": [
+   0.219,
+   0.898
+  ],
+  "lamp": [
+   0.854,
+   0.743
+  ],
+  "setting": "warung nasi rames, gerobak kayu dan bangku panjang"
+ },
+ "scene-05.webp": {
+  "cup": [
+   0.253,
+   0.852
+  ],
+  "lamp": [
+   0.82,
+   0.64
+  ],
+  "setting": "dapur kayu jadul, gerobak kayu dan bangku panjang"
+ },
+ "scene-06.webp": {
+  "cup": [
+   0.42,
+   0.905
+  ],
+  "lamp": [
+   0.835,
+   0.76
+  ],
+  "setting": "warung bakso gerobak, kalender dinding dan poster film lawas tanpa teks terbaca"
+ },
+ "scene-07.webp": {
+  "cup": [
+   0.28,
+   0.886
+  ],
+  "lamp": [
+   0.696,
+   0.775
+  ],
+  "setting": "ruang keluarga TV tabung, gerobak kayu dan bangku panjang"
+ },
+ "scene-08.webp": {
+  "cup": [
+   0.297,
+   0.848
+  ],
+  "lamp": [
+   0.812,
+   0.718
+  ],
+  "setting": "ruang arsip kelurahan, lampu gantung kaca dan kipas angin besi"
+ },
+ "scene-09.webp": {
+  "cup": [
+   0.572,
+   0.775
+  ],
+  "lamp": [
+   0.12,
+   0.646
+  ],
+  "setting": "ruang tunggu stasiun kecil, lemari kayu jati dan cermin oval"
+ },
+ "scene-10.webp": {
+  "cup": [
+   0.438,
+   0.884
+  ],
+  "lamp": [
+   0.628,
+   0.723
+  ],
+  "setting": "gudang kopi, lampu gantung kaca dan kipas angin besi"
+ },
+ "scene-11.webp": {
+  "cup": [
+   0.409,
+   0.898
+  ],
+  "lamp": [
+   0.164,
+   0.703
+  ],
+  "setting": "toko buku bekas, keranjang belanja dan timbangan kuningan"
+ },
+ "scene-12.webp": {
+  "cup": [
+   0.515,
+   0.895
+  ],
+  "lamp": [
+   0.191,
+   0.76
+  ],
+  "setting": "kedai jamu tradisional, gitar akustik bersandar di dinding"
+ }
+}
