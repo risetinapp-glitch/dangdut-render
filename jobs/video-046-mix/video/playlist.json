@@ -1,0 +1,143 @@
+{
+ "video": "046",
+ "artist": "Campuran",
+ "slug": "mix",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Pengadilan Cinta",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1tPUHBx09VUBQxWtVmhNr06lIDdwI7TZV",
+   "drive_file_name": "Imam S Arifin - Pengadilan Cinta.mp3",
+   "duration_s": 329.3,
+   "start_s": 0
+  },
+  {
+   "track": 2,
+   "title": "Biarlah Merana",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1DiW6bkQil2bAr6LlLri8UDRNtLLB6s1P",
+   "drive_file_name": "Rita Sugiarto - Biarlah Merana.mp3",
+   "duration_s": 277.499,
+   "start_s": 327.3
+  },
+  {
+   "track": 3,
+   "title": "Tang Ting Tong Der",
+   "artist": "Evie Tamala",
+   "drive_file_id": "13q0Awe5JPNbS1bSGnPsSTKPNxiAZUgXL",
+   "drive_file_name": "Evie Tamala - Tang Ting Tong Der.mp3",
+   "duration_s": 295.941,
+   "start_s": 602.8
+  },
+  {
+   "track": 4,
+   "title": "Nasibku (Versi 2)",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "13YXdh8BkNAN7_j-XnbjZsU7sfc3hIDcO",
+   "drive_file_name": "Rhoma Irama - Nasibku (Versi 2).mp3",
+   "duration_s": 167.016,
+   "start_s": 896.74
+  },
+  {
+   "track": 5,
+   "title": "Suara Hati",
+   "artist": "Ida Laila",
+   "drive_file_id": "1n7YaoujCX8Qz9sTevNhA-6YqZbNYGVpy",
+   "drive_file_name": "Ida Laila - Suara Hati.mp3",
+   "duration_s": 240.0,
+   "start_s": 1061.76
+  },
+  {
+   "track": 6,
+   "title": "Karena Harta",
+   "artist": "Achmad Albar",
+   "drive_file_id": "1F7ZzKUA2IBRXMJPG6DiQzhnP3Nty0FNt",
+   "drive_file_name": "Achmad Albar - Karena Harta.mp3",
+   "duration_s": 238.585,
+   "start_s": 1299.76
+  },
+  {
+   "track": 7,
+   "title": "Janji",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1tpVkjD-5vCAGFgBHttyzDFu5aDvStQLv",
+   "drive_file_name": "A. Rafiq - Janji.mp3",
+   "duration_s": 173.732,
+   "start_s": 1536.34
+  },
+  {
+   "track": 8,
+   "title": "Rindu Tapi Angkuh",
+   "artist": "Mega Mustika",
+   "drive_file_id": "1hY8tYnxGl_JGXpfMIQ8yDOEMKVqKLtPF",
+   "drive_file_name": "Mega Mustika - Rindu Tapi Angkuh.mp3",
+   "duration_s": 272.068,
+   "start_s": 1708.07
+  },
+  {
+   "track": 9,
+   "title": "Seribu Janji",
+   "artist": "Ida Laila",
+   "drive_file_id": "1o5gzHAlS8PBzrbjR5UdHPRooGd4dGX6E",
+   "drive_file_name": "Ida Laila - Seribu Janji.mp3",
+   "duration_s": 202.992,
+   "start_s": 1978.14
+  },
+  {
+   "track": 10,
+   "title": "Rindu",
+   "artist": "Meggy Z",
+   "drive_file_id": "1RyTosstpfHGzOE8SpyZTJH2BjFqeVwT_",
+   "drive_file_name": "Meggy Z - Rindu.mp3",
+   "duration_s": 300.695,
+   "start_s": 2179.13
+  },
+  {
+   "track": 11,
+   "title": "Benci",
+   "artist": "Mansyur S",
+   "drive_file_id": "1ItlQafCdSMTl0RKruB4AxIIWkl3CJ2WW",
+   "drive_file_name": "Mansyur S - Benci.mp3",
+   "duration_s": 261.0,
+   "start_s": 2477.83
+  },
+  {
+   "track": 12,
+   "title": "Potret Kenangan",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1gLagxP7YQ2fOhwwBCX3I62Pt-18tYXg8",
+   "drive_file_name": "Imam S Arifin - Potret Kenangan.mp3",
+   "duration_s": 365.25,
+   "start_s": 2736.83
+  },
+  {
+   "track": 13,
+   "title": "Siapa yang Punya",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "1kiFzFOXCXx7gaVk-S10n3GXLH7woXsSF",
+   "drive_file_name": "Rhoma Irama - Siapa yang Punya.mp3",
+   "duration_s": 361.639,
+   "start_s": 3100.08
+  },
+  {
+   "track": 14,
+   "title": "Cemburu Buta",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1U0fmtq7s9tGnKIAUkAXvlnpNAr01w-_G",
+   "drive_file_name": "Rita Sugiarto - Cemburu Buta.mp3",
+   "duration_s": 284.186,
+   "start_s": 3459.72
+  },
+  {
+   "track": 15,
+   "title": "Kang Mas",
+   "artist": "Evie Tamala",
+   "drive_file_id": "12IDeHj_nCPsWymzjl0cJ74K0tebBjMB2",
+   "drive_file_name": "Evie Tamala - Kang Mas.mp3",
+   "duration_s": 367.177,
+   "start_s": 3741.9
+  }
+ ]
+}
