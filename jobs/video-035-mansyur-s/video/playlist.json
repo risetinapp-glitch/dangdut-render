@@ -1,0 +1,134 @@
+{
+ "video": "035",
+ "artist": "Mansyur S",
+ "slug": "mansyur-s",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Sejengkal Tanah",
+   "artist": "Mansyur S",
+   "drive_file_id": "1SWbURrOGD1OdVRWmLSku_xVAXU5EC6jq",
+   "drive_file_name": "Mansyur S - Sejengkal Tanah.mp3",
+   "duration_s": 336.875,
+   "start_s": 0
+  },
+  {
+   "track": 2,
+   "title": "Rembulan Bersinar Lagi",
+   "artist": "Mansyur S",
+   "drive_file_id": "15DTrYC-zsdpu1UPQPPd9dKN04O858JLV",
+   "drive_file_name": "Mansyur S - Rembulan Bersinar Lagi.mp3",
+   "duration_s": 278.439,
+   "start_s": 334.88
+  },
+  {
+   "track": 3,
+   "title": "Nirmala",
+   "artist": "Mansyur S",
+   "drive_file_id": "1vhn4CNaLdqHh9BFXJwf_-VfEtMhCG1FW",
+   "drive_file_name": "Mansyur S - Nirmala.mp3",
+   "duration_s": 265.012,
+   "start_s": 611.31
+  },
+  {
+   "track": 4,
+   "title": "Kopi Susu (feat. Elvy Sukaesih)",
+   "artist": "Mansyur S",
+   "drive_file_id": "1EUT6RaiXDNP9IBH2BUvrY3-NKoG_gvqO",
+   "drive_file_name": "Mansyur S - Kopi Susu (feat. Elvy Sukaesih).mp3",
+   "duration_s": 210.024,
+   "start_s": 874.33
+  },
+  {
+   "track": 5,
+   "title": "Masih Ada Harapan",
+   "artist": "Mansyur S",
+   "drive_file_id": "191NpCX2DfPYWL2uQhfimpSDcIQrderLr",
+   "drive_file_name": "Mansyur S - Masih Ada Harapan.mp3",
+   "duration_s": 330.504,
+   "start_s": 1082.35
+  },
+  {
+   "track": 6,
+   "title": "Zubaedah",
+   "artist": "Mansyur S",
+   "drive_file_id": "1CpzwqmoyBhx6DINYDsyK9BsOMdW0cmeB",
+   "drive_file_name": "Mansyur S - Zubaedah.mp3",
+   "duration_s": 344.529,
+   "start_s": 1410.85
+  },
+  {
+   "track": 7,
+   "title": "Cinta Sampai Disini",
+   "artist": "Mansyur S",
+   "drive_file_id": "1izPwr32TtZIWi8hM2esuQlnP3vZXJvVT",
+   "drive_file_name": "Mansyur S - Cinta Sampai Disini.mp3",
+   "duration_s": 226.512,
+   "start_s": 1753.38
+  },
+  {
+   "track": 8,
+   "title": "Jandaku",
+   "artist": "Mansyur S",
+   "drive_file_id": "1AE0cucPJTgA87p9xLy01YNno6NFAcoCt",
+   "drive_file_name": "Mansyur S - Jandaku.mp3",
+   "duration_s": 325.486,
+   "start_s": 1977.9
+  },
+  {
+   "track": 9,
+   "title": "Rani",
+   "artist": "Mansyur S",
+   "drive_file_id": "1nczqkl9yVA1Xb69QBs41_dlq-0YT0IXU",
+   "drive_file_name": "Mansyur S - Rani.mp3",
+   "duration_s": 265.992,
+   "start_s": 2301.38
+  },
+  {
+   "track": 10,
+   "title": "Air Mata Perkawinan",
+   "artist": "Mansyur S",
+   "drive_file_id": "1vydVPIwT7fuBHgDF489VTuw8PZWQRGtg",
+   "drive_file_name": "Mansyur S - Air Mata Perkawinan.mp3",
+   "duration_s": 408.111,
+   "start_s": 2565.37
+  },
+  {
+   "track": 11,
+   "title": "Air dan Minyak",
+   "artist": "Mansyur S",
+   "drive_file_id": "1Ly5qaJStw5Aih85TLx5BoVEsSpHTCZUi",
+   "drive_file_name": "Mansyur S - Air dan Minyak.mp3",
+   "duration_s": 217.002,
+   "start_s": 2971.48
+  },
+  {
+   "track": 12,
+   "title": "Menangislah",
+   "artist": "Mansyur S",
+   "drive_file_id": "1ipxH-qEhAVP4-BY63Hp6B8dEDbHN8Hc6",
+   "drive_file_name": "Mansyur S - Menangislah.mp3",
+   "duration_s": 335.491,
+   "start_s": 3186.49
+  },
+  {
+   "track": 13,
+   "title": "Pelaminan Kelabu",
+   "artist": "Mansyur S",
+   "drive_file_id": "1FHZ9lEtHdSsJ5CF5RU4qCXfkWzOhB7GG",
+   "drive_file_name": "Mansyur S - Pelaminan Kelabu.mp3",
+   "duration_s": 388.481,
+   "start_s": 3519.98
+  },
+  {
+   "track": 14,
+   "title": "Benalu Cinta",
+   "artist": "Mansyur S",
+   "drive_file_id": "1Oafelb-psqNmqhFhihCzlm_Sm5GCV1ha",
+   "drive_file_name": "Mansyur S - Benalu Cinta.mp3",
+   "duration_s": 191.016,
+   "start_s": 3906.46
+  }
+ ]
+}
