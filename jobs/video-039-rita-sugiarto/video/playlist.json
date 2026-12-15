@@ -1,0 +1,125 @@
+{
+ "video": "039",
+ "artist": "Rita Sugiarto",
+ "slug": "rita-sugiarto",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Cinta Berawan",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1-wrGD-KrjneNyDSDtnOapPvXgqiUeIzH",
+   "drive_file_name": "Rita Sugiarto - Cinta Berawan.mp3",
+   "duration_s": 297.012,
+   "start_s": 0
+  },
+  {
+   "track": 2,
+   "title": "Cinta Setengah Mati",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1kiP6qZ-lmi2ugdksQEmTXzLbCk2Hllxu",
+   "drive_file_name": "Rita Sugiarto - Cinta Setengah Mati.mp3",
+   "duration_s": 244.042,
+   "start_s": 295.01
+  },
+  {
+   "track": 3,
+   "title": "Tersisih",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "160_Zl4GwkuIKg-vHJKmF9vI8B5cOP5XH",
+   "drive_file_name": "Rita Sugiarto - Tersisih.mp3",
+   "duration_s": 388.088,
+   "start_s": 537.05
+  },
+  {
+   "track": 4,
+   "title": "Ku Ingin",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1f83SGuNhuqx9510TI8R0pwqfgsJQSNVD",
+   "drive_file_name": "Rita Sugiarto - Ku Ingin.mp3",
+   "duration_s": 383.756,
+   "start_s": 923.14
+  },
+  {
+   "track": 5,
+   "title": "Jangan Rayu Rayu",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1DB5F0LAJhKG7HC73GCJ4UYkPZnDfGMBg",
+   "drive_file_name": "Rita Sugiarto - Jangan Rayu Rayu.mp3",
+   "duration_s": 220.291,
+   "start_s": 1304.9
+  },
+  {
+   "track": 6,
+   "title": "Zaenal",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1e7Mt7tqk_YWRNjY6P64oRtxtPaB9U6xV",
+   "drive_file_name": "Rita Sugiarto - Zaenal.mp3",
+   "duration_s": 330.234,
+   "start_s": 1523.19
+  },
+  {
+   "track": 7,
+   "title": "Si Kecil",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1O1kAC-ptCA4nqblnl_-yHANgYcar_eGA",
+   "drive_file_name": "Rita Sugiarto - Si Kecil.mp3",
+   "duration_s": 415.01,
+   "start_s": 1851.42
+  },
+  {
+   "track": 8,
+   "title": "Hello Dangdut",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1A-PGB28-tRc-sRIQRitQ1of9MdcD-uzl",
+   "drive_file_name": "Rita Sugiarto - Hello Dangdut.mp3",
+   "duration_s": 253.701,
+   "start_s": 2264.43
+  },
+  {
+   "track": 9,
+   "title": "Fatamorgana",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "149tNoKNnlI538iVn7y-m6lhTGSH-zuJx",
+   "drive_file_name": "Rita Sugiarto - Fatamorgana.mp3",
+   "duration_s": 269.016,
+   "start_s": 2516.13
+  },
+  {
+   "track": 10,
+   "title": "Cincin Permata Biru",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1B5i4ja_wt1E7c76xL1SEsDcKRJmZDc6q",
+   "drive_file_name": "Rita Sugiarto - Cincin Permata Biru.mp3",
+   "duration_s": 322.691,
+   "start_s": 2783.15
+  },
+  {
+   "track": 11,
+   "title": "Serigala Berbulu Domba",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1Bv2eIEYwCtu-n-FnTqB9V8R2Fh1RmKEZ",
+   "drive_file_name": "Rita Sugiarto - Serigala Berbulu Domba.mp3",
+   "duration_s": 387.0,
+   "start_s": 3103.84
+  },
+  {
+   "track": 12,
+   "title": "Hitam",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1SHRWFjEHb-LtNErw5Mk4gpZhuSHkT7TR",
+   "drive_file_name": "Rita Sugiarto - Hitam.mp3",
+   "duration_s": 177.0,
+   "start_s": 3488.84
+  },
+  {
+   "track": 13,
+   "title": "Idaman Hati Koplo",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1mmpsxYqRJ7PhgaZOyVVWneN21IgrZNfi",
+   "drive_file_name": "Rita Sugiarto - Idaman Hati Koplo.mp3",
+   "duration_s": 299.99,
+   "start_s": 3663.84
+  }
+ ]
+}
