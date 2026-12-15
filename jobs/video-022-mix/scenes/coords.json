@@ -1,0 +1,167 @@
+{
+ "scene-01.webp": {
+  "cup": [
+   0.575,
+   0.86
+  ],
+  "lamp": [
+   0.328,
+   0.698
+  ],
+  "setting": "warung kelontong, gerobak kayu dan bangku panjang"
+ },
+ "scene-02.webp": {
+  "cup": [
+   0.512,
+   0.852
+  ],
+  "lamp": [
+   0.752,
+   0.614
+  ],
+  "setting": "warung sate gerobak kayu, lemari kayu jati dan cermin oval"
+ },
+ "scene-03.webp": {
+  "cup": [
+   0.422,
+   0.828
+  ],
+  "lamp": [
+   0.626,
+   0.69
+  ],
+  "setting": "rumah makan padang jadul, lemari kayu jati dan cermin oval"
+ },
+ "scene-04.webp": {
+  "cup": [
+   0.252,
+   0.785
+  ],
+  "lamp": [
+   0.76,
+   0.642
+  ],
+  "setting": "rumah bidan desa, papan catur dan kartu domino di meja"
+ },
+ "scene-05.webp": {
+  "cup": [
+   0.431,
+   0.859
+  ],
+  "lamp": [
+   0.625,
+   0.645
+  ],
+  "setting": "bengkel sepeda, gitar akustik bersandar di dinding"
+ },
+ "scene-06.webp": {
+  "cup": [
+   0.214,
+   0.884
+  ],
+  "lamp": [
+   0.594,
+   0.734
+  ],
+  "setting": "kedai jamu tradisional, anyaman bambu dan tikar pandan"
+ },
+ "scene-07.webp": {
+  "cup": [
+   0.409,
+   0.871
+  ],
+  "lamp": [
+   0.735,
+   0.713
+  ],
+  "setting": "asrama guru desa, anyaman bambu dan tikar pandan"
+ },
+ "scene-08.webp": {
+  "cup": [
+   0.298,
+   0.891
+  ],
+  "lamp": [
+   0.689,
+   0.756
+  ],
+  "setting": "bengkel radio dan TV, lemari kayu jati dan cermin oval"
+ },
+ "scene-09.webp": {
+  "cup": [
+   0.441,
+   0.841
+  ],
+  "lamp": [
+   0.655,
+   0.613
+  ],
+  "setting": "dapur kayu jadul, mesin jahit manual dan gulungan kain"
+ },
+ "scene-10.webp": {
+  "cup": [
+   0.288,
+   0.865
+  ],
+  "lamp": [
+   0.733,
+   0.742
+  ],
+  "setting": "kedai kopi pasar malam, kalender dinding dan poster film lawas tanpa teks terbaca"
+ },
+ "scene-11.webp": {
+  "cup": [
+   0.714,
+   0.838
+  ],
+  "lamp": [
+   0.253,
+   0.654
+  ],
+  "setting": "rumah pengrajin anyaman bambu, lampu gantung kaca dan kipas angin besi"
+ },
+ "scene-12.webp": {
+  "cup": [
+   0.239,
+   0.9
+  ],
+  "lamp": [
+   0.355,
+   0.721
+  ],
+  "setting": "warung nasi rames, papan catur dan kartu domino di meja"
+ },
+ "scene-13.webp": {
+  "cup": [
+   0.36,
+   0.826
+  ],
+  "lamp": [
+   0.769,
+   0.703
+  ],
+  "setting": "ruang keluarga TV tabung, lampu gantung kaca dan kipas angin besi"
+ },
+ "scene-14.webp": {
+  "cup": [
+   0.322,
+   0.852
+  ],
+  "lamp": [
+   0.645,
+   0.62
+  ],
+  "setting": "koperasi desa, lemari kayu jati dan cermin oval"
+ },
+ "scene-15.webp": {
+  "cup": [
+   0.277,
+   0.9
+  ],
+  "lamp": [
+   0.679,
+   0.728
+  ],
+  "setting": "stasiun radio amatir, kalender dinding dan poster film lawas tanpa teks terbaca"
+ }
+}
