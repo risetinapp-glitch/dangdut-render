@@ -1,0 +1,143 @@
+{
+ "video": "030",
+ "artist": "Campuran",
+ "slug": "mix",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Gala Gala",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "1XE0G-j5TiWKpyIrI0E98lyi3GpaiQGaX",
+   "drive_file_name": "Rhoma Irama - Gala Gala.mp3",
+   "duration_s": 350.72,
+   "start_s": 0
+  },
+  {
+   "track": 2,
+   "title": "Tanpa Kamu",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1KIPgX3KKfTxTCgzUOTvx_x3YGbdKn2Hb",
+   "drive_file_name": "Imam S Arifin - Tanpa Kamu.mp3",
+   "duration_s": 338.872,
+   "start_s": 348.72
+  },
+  {
+   "track": 3,
+   "title": "Perawan Desa (Versi 2)",
+   "artist": "Mansyur S",
+   "drive_file_id": "1-r2iaVV3HcjCy2wqWw-XqBw9Mx-KQu8R",
+   "drive_file_name": "Mansyur S - Perawan Desa (Versi 2).mp3",
+   "duration_s": 316.992,
+   "start_s": 685.59
+  },
+  {
+   "track": 4,
+   "title": "Kenangan Lalu",
+   "artist": "Ida Laila",
+   "drive_file_id": "1ZGaBu6cpp-hBlxd5Mm8vZ_FmekvUlfd5",
+   "drive_file_name": "Ida Laila - Kenangan Lalu.mp3",
+   "duration_s": 229.042,
+   "start_s": 1000.58
+  },
+  {
+   "track": 5,
+   "title": "Janji",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1tpVkjD-5vCAGFgBHttyzDFu5aDvStQLv",
+   "drive_file_name": "A. Rafiq - Janji.mp3",
+   "duration_s": 173.732,
+   "start_s": 1227.63
+  },
+  {
+   "track": 6,
+   "title": "Fatamorgana",
+   "artist": "Mega Mustika",
+   "drive_file_id": "1CZ2UVYTeCSNHr6FZIowmQN_KteI5N-Su",
+   "drive_file_name": "Mega Mustika - Fatamorgana.mp3",
+   "duration_s": 295.776,
+   "start_s": 1399.36
+  },
+  {
+   "track": 7,
+   "title": "Beban Asmara (Versi 2)",
+   "artist": "Mansyur S",
+   "drive_file_id": "1l2qTmevwITH9c--tI_8GSogZWfdxbnwV",
+   "drive_file_name": "Mansyur S - Beban Asmara (Versi 2).mp3",
+   "duration_s": 210.504,
+   "start_s": 1693.13
+  },
+  {
+   "track": 8,
+   "title": "Lilin - Lilin Putih",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1hGUAQ8x0iX9eGb4nCMcpfs0tiS9ySJTv",
+   "drive_file_name": "Evie Tamala - Lilin - Lilin Putih.mp3",
+   "duration_s": 321.504,
+   "start_s": 1901.64
+  },
+  {
+   "track": 9,
+   "title": "Kehilangan Tongkat",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "1_LcWOmIizpHnhN5lR4IPd4H6qk2POkcJ",
+   "drive_file_name": "Rhoma Irama - Kehilangan Tongkat.mp3",
+   "duration_s": 299.496,
+   "start_s": 2221.14
+  },
+  {
+   "track": 10,
+   "title": "Janji",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1ySdMJJhH_fkfcy-Jdt4xnRY72nKS2wF_",
+   "drive_file_name": "Rita Sugiarto - Janji.mp3",
+   "duration_s": 196.992,
+   "start_s": 2518.64
+  },
+  {
+   "track": 11,
+   "title": "You",
+   "artist": "Meggy Z",
+   "drive_file_id": "1mcLyrNX33eC8V5dNzbgNnEMv9wmmYwxL",
+   "drive_file_name": "Meggy Z - You.mp3",
+   "duration_s": 345.783,
+   "start_s": 2713.63
+  },
+  {
+   "track": 12,
+   "title": "Gaya Jenaka",
+   "artist": "A. Rafiq",
+   "drive_file_id": "17F6q7OPxCA3CFkJwGodujf9oSCRTa0C0",
+   "drive_file_name": "A. Rafiq - Gaya Jenaka.mp3",
+   "duration_s": 132.31,
+   "start_s": 3057.41
+  },
+  {
+   "track": 13,
+   "title": "Kau Anak Siapa",
+   "artist": "Ida Laila",
+   "drive_file_id": "1XIEJcOCBZU7wKCsFe8W0nxn0hcyaWBkI",
+   "drive_file_name": "Ida Laila - Kau Anak Siapa.mp3",
+   "duration_s": 286.939,
+   "start_s": 3187.72
+  },
+  {
+   "track": 14,
+   "title": "Aku Bahagia (feat. Elvy Sukaesih)",
+   "artist": "Achmad Albar",
+   "drive_file_id": "1rJIHi7BlgZ0sX2LThDBvTFE_qKCWnxQe",
+   "drive_file_name": "Achmad Albar - Aku Bahagia (feat. Elvy Sukaesih).mp3",
+   "duration_s": 315.025,
+   "start_s": 3472.66
+  },
+  {
+   "track": 15,
+   "title": "Menari Diatas Luka",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1sU6krCDQxdDmpUYL7cUiAsJ54WWcUoA3",
+   "drive_file_name": "Imam S Arifin - Menari Diatas Luka.mp3",
+   "duration_s": 316.918,
+   "start_s": 3785.69
+  }
+ ]
+}
