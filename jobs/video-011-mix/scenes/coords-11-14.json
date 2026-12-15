@@ -1,0 +1,454 @@
+{
+  "video": "video-011",
+  "coord_system": "normalized 0-1000",
+  "scenes": {
+    "scene-11": {
+      "file": "scene-11.webp",
+      "setting": "old village hall side room",
+      "size_px": [
+        2048,
+        1152
+      ],
+      "aspect": "16:9",
+      "people": 3,
+      "coffee_cups": 1,
+      "petromax_lamps": 1,
+      "radio": true,
+      "no_text": true,
+      "cup": {
+        "x_min": 408,
+        "y_min": 811,
+        "x_max": 463,
+        "y_max": 902,
+        "center": {
+          "x": 436,
+          "y": 856
+        }
+      },
+      "lamp": {
+        "x_min": 383,
+        "y_min": 43,
+        "x_max": 461,
+        "y_max": 307,
+        "center": {
+          "x": 422,
+          "y": 175
+        }
+      },
+      "green_panes": [
+        {
+          "x_min": 671,
+          "y_min": 248,
+          "x_max": 716,
+          "y_max": 394,
+          "center": {
+            "x": 694,
+            "y": 321
+          }
+        },
+        {
+          "x_min": 725,
+          "y_min": 237,
+          "x_max": 774,
+          "y_max": 390,
+          "center": {
+            "x": 750,
+            "y": 314
+          }
+        },
+        {
+          "x_min": 671,
+          "y_min": 410,
+          "x_max": 716,
+          "y_max": 556,
+          "center": {
+            "x": 694,
+            "y": 483
+          }
+        },
+        {
+          "x_min": 724,
+          "y_min": 408,
+          "x_max": 773,
+          "y_max": 559,
+          "center": {
+            "x": 748,
+            "y": 484
+          }
+        }
+      ],
+      "green_bbox_union": {
+        "x_min": 671,
+        "y_min": 237,
+        "x_max": 774,
+        "y_max": 559,
+        "center": {
+          "x": 722,
+          "y": 398
+        }
+      },
+      "notes": "Only 4 middle panes green; surrounding window panes dark glass. Warm amber, woven bamboo walls."
+    },
+    "scene-12": {
+      "file": "scene-12.webp",
+      "setting": "tea house on hill",
+      "size_px": [
+        1920,
+        1280
+      ],
+      "aspect": "3:2 (not 16:9, crop needed)",
+      "people": 3,
+      "coffee_cups": 1,
+      "petromax_lamps": 1,
+      "radio": true,
+      "no_text": true,
+      "cup": {
+        "x_min": 509,
+        "y_min": 798,
+        "x_max": 570,
+        "y_max": 873,
+        "center": {
+          "x": 540,
+          "y": 836
+        }
+      },
+      "lamp": {
+        "x_min": 293,
+        "y_min": 32,
+        "x_max": 389,
+        "y_max": 364,
+        "center": {
+          "x": 341,
+          "y": 198
+        }
+      },
+      "green_panes": [
+        {
+          "x_min": 758,
+          "y_min": 70,
+          "x_max": 930,
+          "y_max": 681,
+          "center": {
+            "x": 844,
+            "y": 376
+          }
+        }
+      ],
+      "green_bbox_union": {
+        "x_min": 758,
+        "y_min": 70,
+        "x_max": 930,
+        "y_max": 681,
+        "center": {
+          "x": 844,
+          "y": 376
+        }
+      },
+      "notes": "Right window 8 panes solid green; left window dark glass. Small matchbox/labels on shelf/radio, no readable overlay text."
+    },
+    "scene-13": {
+      "file": "scene-13.webp",
+      "setting": "old record listening room",
+      "size_px": [
+        1920,
+        1280
+      ],
+      "aspect": "3:2 (not 16:9, crop needed)",
+      "people": 3,
+      "coffee_cups": 1,
+      "petromax_lamps": 1,
+      "radio": true,
+      "no_text": true,
+      "cup": {
+        "x_min": 485,
+        "y_min": 747,
+        "x_max": 547,
+        "y_max": 823,
+        "center": {
+          "x": 516,
+          "y": 785
+        }
+      },
+      "lamp": {
+        "x_min": 570,
+        "y_min": 577,
+        "x_max": 673,
+        "y_max": 868,
+        "center": {
+          "x": 622,
+          "y": 722
+        }
+      },
+      "green_panes": [
+        {
+          "x_min": 621,
+          "y_min": 310,
+          "x_max": 662,
+          "y_max": 441,
+          "center": {
+            "x": 642,
+            "y": 376
+          }
+        },
+        {
+          "x_min": 670,
+          "y_min": 306,
+          "x_max": 715,
+          "y_max": 440,
+          "center": {
+            "x": 692,
+            "y": 373
+          }
+        },
+        {
+          "x_min": 764,
+          "y_min": 298,
+          "x_max": 815,
+          "y_max": 443,
+          "center": {
+            "x": 790,
+            "y": 370
+          }
+        },
+        {
+          "x_min": 826,
+          "y_min": 292,
+          "x_max": 880,
+          "y_max": 443,
+          "center": {
+            "x": 853,
+            "y": 368
+          }
+        },
+        {
+          "x_min": 892,
+          "y_min": 285,
+          "x_max": 953,
+          "y_max": 443,
+          "center": {
+            "x": 922,
+            "y": 364
+          }
+        },
+        {
+          "x_min": 764,
+          "y_min": 460,
+          "x_max": 814,
+          "y_max": 603,
+          "center": {
+            "x": 789,
+            "y": 532
+          }
+        },
+        {
+          "x_min": 825,
+          "y_min": 461,
+          "x_max": 879,
+          "y_max": 611,
+          "center": {
+            "x": 852,
+            "y": 536
+          }
+        },
+        {
+          "x_min": 891,
+          "y_min": 462,
+          "x_max": 951,
+          "y_max": 619,
+          "center": {
+            "x": 921,
+            "y": 540
+          }
+        }
+      ],
+      "green_bbox_union": {
+        "x_min": 621,
+        "y_min": 285,
+        "x_max": 953,
+        "y_max": 619,
+        "center": {
+          "x": 787,
+          "y": 452
+        }
+      },
+      "notes": "Lower/mid panes green (8 grounded, plus partial behind people); upper panes dark. Record player + vinyl + radio present."
+    },
+    "scene-14": {
+      "file": "scene-14.webp",
+      "setting": "village coffee stall at dawn interior warm",
+      "size_px": [
+        1920,
+        1280
+      ],
+      "aspect": "3:2 (not 16:9, crop needed)",
+      "people": 3,
+      "coffee_cups": 1,
+      "petromax_lamps": 1,
+      "radio": true,
+      "no_text": true,
+      "cup": {
+        "x_min": 464,
+        "y_min": 795,
+        "x_max": 525,
+        "y_max": 878,
+        "center": {
+          "x": 494,
+          "y": 836
+        }
+      },
+      "lamp": {
+        "x_min": 396,
+        "y_min": 0,
+        "x_max": 511,
+        "y_max": 250,
+        "center": {
+          "x": 454,
+          "y": 125
+        }
+      },
+      "green_panes": [
+        {
+          "x_min": 687,
+          "y_min": 152,
+          "x_max": 731,
+          "y_max": 286,
+          "center": {
+            "x": 709,
+            "y": 219
+          }
+        },
+        {
+          "x_min": 738,
+          "y_min": 140,
+          "x_max": 784,
+          "y_max": 276,
+          "center": {
+            "x": 761,
+            "y": 208
+          }
+        },
+        {
+          "x_min": 688,
+          "y_min": 294,
+          "x_max": 731,
+          "y_max": 420,
+          "center": {
+            "x": 710,
+            "y": 357
+          }
+        },
+        {
+          "x_min": 739,
+          "y_min": 286,
+          "x_max": 784,
+          "y_max": 417,
+          "center": {
+            "x": 762,
+            "y": 352
+          }
+        },
+        {
+          "x_min": 738,
+          "y_min": 429,
+          "x_max": 784,
+          "y_max": 562,
+          "center": {
+            "x": 761,
+            "y": 496
+          }
+        },
+        {
+          "x_min": 829,
+          "y_min": 114,
+          "x_max": 882,
+          "y_max": 259,
+          "center": {
+            "x": 856,
+            "y": 186
+          }
+        },
+        {
+          "x_min": 893,
+          "y_min": 97,
+          "x_max": 950,
+          "y_max": 249,
+          "center": {
+            "x": 922,
+            "y": 173
+          }
+        },
+        {
+          "x_min": 830,
+          "y_min": 269,
+          "x_max": 882,
+          "y_max": 410,
+          "center": {
+            "x": 856,
+            "y": 340
+          }
+        },
+        {
+          "x_min": 893,
+          "y_min": 257,
+          "x_max": 950,
+          "y_max": 404,
+          "center": {
+            "x": 922,
+            "y": 330
+          }
+        },
+        {
+          "x_min": 830,
+          "y_min": 423,
+          "x_max": 882,
+          "y_max": 562,
+          "center": {
+            "x": 856,
+            "y": 492
+          }
+        },
+        {
+          "x_min": 892,
+          "y_min": 418,
+          "x_max": 950,
+          "y_max": 562,
+          "center": {
+            "x": 921,
+            "y": 490
+          }
+        },
+        {
+          "x_min": 830,
+          "y_min": 576,
+          "x_max": 882,
+          "y_max": 717,
+          "center": {
+            "x": 856,
+            "y": 646
+          }
+        },
+        {
+          "x_min": 892,
+          "y_min": 578,
+          "x_max": 949,
+          "y_max": 725,
+          "center": {
+            "x": 920,
+            "y": 652
+          }
+        }
+      ],
+      "green_bbox_union": {
+        "x_min": 687,
+        "y_min": 97,
+        "x_max": 950,
+        "y_max": 725,
+        "center": {
+          "x": 818,
+          "y": 411
+        }
+      },
+      "notes": "Right two windows green; left window clear daylight (dawn). Coffee sacks/beans, warm interior."
+    }
+  }
+}

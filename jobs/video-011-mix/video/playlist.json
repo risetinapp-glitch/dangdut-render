@@ -1,0 +1,106 @@
+{
+ "video": "011",
+ "artist": "Campuran",
+ "slug": "mix",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Begadang",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "1ar9KoDOgKjbZoTLCN2F2NOH0HlOuNfA7",
+   "drive_file_name": "Rhoma Irama - Begadang.mp3"
+  },
+  {
+   "track": 2,
+   "title": "Jandaku",
+   "artist": "Mansyur S",
+   "drive_file_id": "1AE0cucPJTgA87p9xLy01YNno6NFAcoCt",
+   "drive_file_name": "Mansyur S - Jandaku.mp3"
+  },
+  {
+   "track": 3,
+   "title": "Jangan Tinggalkan Aku",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "13q4ZMt8OIKkgW2N7EVpqylTXLoYAEf-y",
+   "drive_file_name": "Imam S Arifin - Jangan Tinggalkan Aku.mp3"
+  },
+  {
+   "track": 4,
+   "title": "Idaman Hati Koplo",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1mmpsxYqRJ7PhgaZOyVVWneN21IgrZNfi",
+   "drive_file_name": "Rita Sugiarto - Idaman Hati Koplo.mp3"
+  },
+  {
+   "track": 5,
+   "title": "Aku Orang Tak Punya",
+   "artist": "Meggy Z",
+   "drive_file_id": "1eWwOTU2jHFTFL_o4Sc125iDnirSjS95g",
+   "drive_file_name": "Meggy Z - Aku Orang Tak Punya.mp3"
+  },
+  {
+   "track": 6,
+   "title": "Mengalah",
+   "artist": "Mega Mustika",
+   "drive_file_id": "1l6px4NYXe790nb5aj48kn0o-yrQTMtGk",
+   "drive_file_name": "Mega Mustika - Mengalah.mp3"
+  },
+  {
+   "track": 7,
+   "title": "Judi",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "18HCFLPVpSAkKvDXCucs7_ybrUL-OZQeU",
+   "drive_file_name": "Rhoma Irama - Judi.mp3"
+  },
+  {
+   "track": 8,
+   "title": "Rani",
+   "artist": "Mansyur S",
+   "drive_file_id": "1nczqkl9yVA1Xb69QBs41_dlq-0YT0IXU",
+   "drive_file_name": "Mansyur S - Rani.mp3"
+  },
+  {
+   "track": 9,
+   "title": "Hitam Manis",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1q5Gv_FyurC0WPsjWcpNjkc2FFBJ1v7_l",
+   "drive_file_name": "Imam S Arifin - Hitam Manis.mp3"
+  },
+  {
+   "track": 10,
+   "title": "Darah Muda",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "1JpWotp9mLNXJLPtq1z03v1U_WWoje1lL",
+   "drive_file_name": "Rhoma Irama - Darah Muda.mp3"
+  },
+  {
+   "track": 11,
+   "title": "You",
+   "artist": "Meggy Z",
+   "drive_file_id": "1mcLyrNX33eC8V5dNzbgNnEMv9wmmYwxL",
+   "drive_file_name": "Meggy Z - You.mp3"
+  },
+  {
+   "track": 12,
+   "title": "Punya Siapa",
+   "artist": "Mega Mustika",
+   "drive_file_id": "1W6Si8ATfCByHggIBpBOqar2r90jQYSP9",
+   "drive_file_name": "Mega Mustika - Punya Siapa.mp3"
+  },
+  {
+   "track": 13,
+   "title": "Bawalah Aku Kasih",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "12vyra3HnIa8RTy2Olw04Ahg3TsriuvSu",
+   "drive_file_name": "Imam S Arifin - Bawalah Aku Kasih.mp3"
+  },
+  {
+   "track": 14,
+   "title": "Nirmala",
+   "artist": "Mansyur S",
+   "drive_file_id": "1vhn4CNaLdqHh9BFXJwf_-VfEtMhCG1FW",
+   "drive_file_name": "Mansyur S - Nirmala.mp3"
+  }
+ ]
+}
