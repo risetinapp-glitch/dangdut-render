@@ -1,0 +1,143 @@
+{
+ "video": "048",
+ "artist": "Campuran",
+ "slug": "mix",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Bulan",
+   "artist": "Mega Mustika",
+   "drive_file_id": "10Y-k-usJrZIioJ5_uYr40WEsNzOS1K05",
+   "drive_file_name": "Mega Mustika - Bulan.mp3",
+   "duration_s": 211.488,
+   "start_s": 0
+  },
+  {
+   "track": 2,
+   "title": "Bunga Nirwana",
+   "artist": "Meggy Z",
+   "drive_file_id": "1QePFEO7ToUSqPUV8Qg3C6AA5P-cLyOrU",
+   "drive_file_name": "Meggy Z - Bunga Nirwana.mp3",
+   "duration_s": 210.129,
+   "start_s": 209.49
+  },
+  {
+   "track": 3,
+   "title": "Terima Dia Yang Malang",
+   "artist": "Mansyur S",
+   "drive_file_id": "1hRCwAB5gCjGUNIQMJRIy8z8YNFSi54vk",
+   "drive_file_name": "Mansyur S - Terima Dia Yang Malang.mp3",
+   "duration_s": 345.0,
+   "start_s": 417.62
+  },
+  {
+   "track": 4,
+   "title": "Setelah Jumpa Pertama",
+   "artist": "Ida Laila",
+   "drive_file_id": "1X5GCHmrDE22aCSMgF1JRp3j3JPchOZp9",
+   "drive_file_name": "Ida Laila - Setelah Jumpa Pertama.mp3",
+   "duration_s": 274.992,
+   "start_s": 760.62
+  },
+  {
+   "track": 5,
+   "title": "Sandiwara",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1mXaVOaAla0xTk_R-batxZCKCsnFtIxx8",
+   "drive_file_name": "A. Rafiq - Sandiwara.mp3",
+   "duration_s": 204.147,
+   "start_s": 1033.61
+  },
+  {
+   "track": 6,
+   "title": "Hari Jumat",
+   "artist": "Ida Laila",
+   "drive_file_id": "1HxqzByyjcvuVWN750QHcnvgQ73mOj6AL",
+   "drive_file_name": "Ida Laila - Hari Jumat.mp3",
+   "duration_s": 222.0,
+   "start_s": 1235.76
+  },
+  {
+   "track": 7,
+   "title": "Kau Hina Diriku",
+   "artist": "Meggy Z",
+   "drive_file_id": "1jaFA5iebN7M50LY9DiQs2rXps2Zf_SIO",
+   "drive_file_name": "Meggy Z - Kau Hina Diriku.mp3",
+   "duration_s": 263.915,
+   "start_s": 1455.76
+  },
+  {
+   "track": 8,
+   "title": "Putus Putus Lagi",
+   "artist": "Mansyur S",
+   "drive_file_id": "1Xpm9QGvrhwElVyGL0DVd40HZpHIoOc2Z",
+   "drive_file_name": "Mansyur S - Putus Putus Lagi.mp3",
+   "duration_s": 324.0,
+   "start_s": 1717.67
+  },
+  {
+   "track": 9,
+   "title": "Suka Berakhir Duka",
+   "artist": "Mega Mustika",
+   "drive_file_id": "1VMNyS2T-T17Y63IhTUjZtTTXm7fedJB1",
+   "drive_file_name": "Mega Mustika - Suka Berakhir Duka.mp3",
+   "duration_s": 193.489,
+   "start_s": 2039.67
+  },
+  {
+   "track": 10,
+   "title": "Kristal Putih",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1xoZ-K0vo1aG2ywvxNrRtbLrQTw0jXY1f",
+   "drive_file_name": "Imam S Arifin - Kristal Putih.mp3",
+   "duration_s": 328.398,
+   "start_s": 2231.16
+  },
+  {
+   "track": 11,
+   "title": "Lukaku",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1kNTW_FzEbO95OUMF0d9tPitJ9UIrTqgr",
+   "drive_file_name": "Evie Tamala - Lukaku.mp3",
+   "duration_s": 362.016,
+   "start_s": 2557.56
+  },
+  {
+   "track": 12,
+   "title": "Stress",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "1ZXFDtoEEbvdNC-RhRwfM9EDgymkEXDUC",
+   "drive_file_name": "Rhoma Irama - Stress.mp3",
+   "duration_s": 299.128,
+   "start_s": 2917.57
+  },
+  {
+   "track": 13,
+   "title": "Oleh Oleh",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1M35uz-iHYwIO9KJ8_HK1_F8HljRzy8tl",
+   "drive_file_name": "Rita Sugiarto - Oleh Oleh.mp3",
+   "duration_s": 299.027,
+   "start_s": 3214.7
+  },
+  {
+   "track": 14,
+   "title": "Selangit (Karaoke)",
+   "artist": "Achmad Albar",
+   "drive_file_id": "1SbYJpKGtF0RzWlXOQ898nzDS5ZAqSK76",
+   "drive_file_name": "Achmad Albar - Selangit (Karaoke).mp3",
+   "duration_s": 254.166,
+   "start_s": 3511.73
+  },
+  {
+   "track": 15,
+   "title": "Peramal Mimpi",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1NOI2_123iu7TOEQZ4lric0SiAzMRZez3",
+   "drive_file_name": "A. Rafiq - Peramal Mimpi.mp3",
+   "duration_s": 152.416,
+   "start_s": 3763.89
+  }
+ ]
+}
