@@ -1,0 +1,145 @@
+{
+ "scene-01.webp": {
+  "cup": [
+   0.59,
+   0.86
+  ],
+  "lamp": [
+   0.233,
+   0.702
+  ],
+  "setting": "balai desa, gerobak kayu dan bangku panjang"
+ },
+ "scene-02.webp": {
+  "cup": [
+   0.238,
+   0.871
+  ],
+  "lamp": [
+   0.737,
+   0.645
+  ],
+  "setting": "kedai soto lamongan, anyaman bambu dan tikar pandan"
+ },
+ "scene-03.webp": {
+  "cup": [
+   0.559,
+   0.826
+  ],
+  "lamp": [
+   0.751,
+   0.568
+  ],
+  "setting": "toko buku bekas, papan catur dan kartu domino di meja"
+ },
+ "scene-04.webp": {
+  "cup": [
+   0.277,
+   0.85
+  ],
+  "lamp": [
+   0.708,
+   0.737
+  ],
+  "setting": "kedai wedang jahe, anyaman bambu dan tikar pandan"
+ },
+ "scene-05.webp": {
+  "cup": [
+   0.485,
+   0.851
+  ],
+  "lamp": [
+   0.685,
+   0.672
+  ],
+  "setting": "perpustakaan desa, gitar akustik bersandar di dinding"
+ },
+ "scene-06.webp": {
+  "cup": [
+   0.386,
+   0.889
+  ],
+  "lamp": [
+   0.816,
+   0.684
+  ],
+  "setting": "kedai wedang jahe, keranjang belanja dan timbangan kuningan"
+ },
+ "scene-07.webp": {
+  "cup": [
+   0.384,
+   0.831
+  ],
+  "lamp": [
+   0.492,
+   0.557
+  ],
+  "setting": "rumah penjaga mercusuar, keranjang belanja dan timbangan kuningan"
+ },
+ "scene-08.webp": {
+  "cup": [
+   0.375,
+   0.847
+  ],
+  "lamp": [
+   0.592,
+   0.643
+  ],
+  "setting": "pos ronda malam, rak piring enamel dan teko aluminium"
+ },
+ "scene-09.webp": {
+  "cup": [
+   0.476,
+   0.862
+  ],
+  "lamp": [
+   0.762,
+   0.627
+  ],
+  "setting": "bengkel radio dan TV, gerobak kayu dan bangku panjang"
+ },
+ "scene-10.webp": {
+  "cup": [
+   0.504,
+   0.853
+  ],
+  "lamp": [
+   0.747,
+   0.698
+  ],
+  "setting": "warung kopi pelabuhan, gerobak kayu dan bangku panjang"
+ },
+ "scene-11.webp": {
+  "cup": [
+   0.368,
+   0.843
+  ],
+  "lamp": [
+   0.748,
+   0.685
+  ],
+  "setting": "bengkel sepeda, lampu gantung kaca dan kipas angin besi"
+ },
+ "scene-12.webp": {
+  "cup": [
+   0.244,
+   0.862
+  ],
+  "lamp": [
+   0.362,
+   0.674
+  ],
+  "setting": "pondok nelayan, mesin jahit manual dan gulungan kain"
+ },
+ "scene-13.webp": {
+  "cup": [
+   0.315,
+   0.881
+  ],
+  "lamp": [
+   0.751,
+   0.761
+  ],
+  "setting": "ruang latihan orkes melayu, lampu gantung kaca dan kipas angin besi"
+ }
+}

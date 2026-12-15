@@ -1,0 +1,125 @@
+{
+ "video": "019",
+ "artist": "Rita Sugiarto",
+ "slug": "rita-sugiarto",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Semakin Sayang Semakin Kejam",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1dLZdxRbFvyR-QYdzD1Pl21z_bt1EZqYr",
+   "drive_file_name": "Rita Sugiarto - Semakin Sayang Semakin Kejam.mp3",
+   "duration_s": 337.685,
+   "start_s": 0
+  },
+  {
+   "track": 2,
+   "title": "Kupu Kupu",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "17-IHuufCwDMuKvO_-4JWGqFjQyaT59t0",
+   "drive_file_name": "Rita Sugiarto - Kupu Kupu.mp3",
+   "duration_s": 376.767,
+   "start_s": 335.68
+  },
+  {
+   "track": 3,
+   "title": "Tak Pernah",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "17Pzkc_g6e9JWbvEML6TdaQw5ixpA0lM7",
+   "drive_file_name": "Rita Sugiarto - Tak Pernah.mp3",
+   "duration_s": 218.291,
+   "start_s": 710.45
+  },
+  {
+   "track": 4,
+   "title": "Makan Hati",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "10wqRMZm_47yXA1IoiW-BDV6x2pmbBiWX",
+   "drive_file_name": "Rita Sugiarto - Makan Hati.mp3",
+   "duration_s": 231.062,
+   "start_s": 926.74
+  },
+  {
+   "track": 5,
+   "title": "Biarlah Merana",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1DiW6bkQil2bAr6LlLri8UDRNtLLB6s1P",
+   "drive_file_name": "Rita Sugiarto - Biarlah Merana.mp3",
+   "duration_s": 277.499,
+   "start_s": 1155.8
+  },
+  {
+   "track": 6,
+   "title": "Abang Kumis",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1b-kbSIUGtIo0LL1-9-fOzJCQdZ60dUe4",
+   "drive_file_name": "Rita Sugiarto - Abang Kumis.mp3",
+   "duration_s": 324.081,
+   "start_s": 1431.3
+  },
+  {
+   "track": 7,
+   "title": "Makan Darah",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1QKviywu72TaZhAWje_iljofDN9pHhh54",
+   "drive_file_name": "Rita Sugiarto - Makan Darah.mp3",
+   "duration_s": 312.033,
+   "start_s": 1753.38
+  },
+  {
+   "track": 8,
+   "title": "Cemburu Buta",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1U0fmtq7s9tGnKIAUkAXvlnpNAr01w-_G",
+   "drive_file_name": "Rita Sugiarto - Cemburu Buta.mp3",
+   "duration_s": 284.186,
+   "start_s": 2063.42
+  },
+  {
+   "track": 9,
+   "title": "Oleh Oleh",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1M35uz-iHYwIO9KJ8_HK1_F8HljRzy8tl",
+   "drive_file_name": "Rita Sugiarto - Oleh Oleh.mp3",
+   "duration_s": 299.027,
+   "start_s": 2345.6
+  },
+  {
+   "track": 10,
+   "title": "Bang Romi",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1Hmeo5Px22DurNaxaE72VkA3bsqzFdqH5",
+   "drive_file_name": "Rita Sugiarto - Bang Romi.mp3",
+   "duration_s": 403.447,
+   "start_s": 2642.63
+  },
+  {
+   "track": 11,
+   "title": "Pria Idaman",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1YV1Jqay-KcBFYjJ0AXhVzIXDiFBA4wlc",
+   "drive_file_name": "Rita Sugiarto - Pria Idaman.mp3",
+   "duration_s": 264.824,
+   "start_s": 3044.08
+  },
+  {
+   "track": 12,
+   "title": "Bukan yang Ku Pinta",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1RJHzQv7N_z2tQ5JhPs7tXNmBJeNmgcD5",
+   "drive_file_name": "Rita Sugiarto - Bukan yang Ku Pinta.mp3",
+   "duration_s": 310.113,
+   "start_s": 3306.9
+  },
+  {
+   "track": 13,
+   "title": "Air Bunga",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1nd_aj71UfwTacnmNRLkE_6zWZ_quj7Vr",
+   "drive_file_name": "Rita Sugiarto - Air Bunga.mp3",
+   "duration_s": 365.923,
+   "start_s": 3615.01
+  }
+ ]
+}
