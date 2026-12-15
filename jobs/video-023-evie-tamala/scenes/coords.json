@@ -1,0 +1,145 @@
+{
+ "scene-01.webp": {
+  "cup": [
+   0.351,
+   0.837
+  ],
+  "lamp": [
+   0.592,
+   0.632
+  ],
+  "setting": "toko buku bekas, lemari kayu jati dan cermin oval"
+ },
+ "scene-02.webp": {
+  "cup": [
+   0.384,
+   0.864
+  ],
+  "lamp": [
+   0.655,
+   0.756
+  ],
+  "setting": "rumah nelayan tepi sungai, lemari kayu jati dan cermin oval"
+ },
+ "scene-03.webp": {
+  "cup": [
+   0.282,
+   0.867
+  ],
+  "lamp": [
+   0.788,
+   0.656
+  ],
+  "setting": "pondok pesantren dapur umum, papan catur dan kartu domino di meja"
+ },
+ "scene-04.webp": {
+  "cup": [
+   0.656,
+   0.88
+  ],
+  "lamp": [
+   0.269,
+   0.755
+  ],
+  "setting": "toko pupuk dan benih, kalender dinding dan poster film lawas tanpa teks terbaca"
+ },
+ "scene-05.webp": {
+  "cup": [
+   0.294,
+   0.88
+  ],
+  "lamp": [
+   0.458,
+   0.74
+  ],
+  "setting": "ruang tamu rumah kayu, anyaman bambu dan tikar pandan"
+ },
+ "scene-06.webp": {
+  "cup": [
+   0.334,
+   0.865
+  ],
+  "lamp": [
+   0.712,
+   0.712
+  ],
+  "setting": "toko buku bekas, lampu gantung kaca dan kipas angin besi"
+ },
+ "scene-07.webp": {
+  "cup": [
+   0.356,
+   0.884
+  ],
+  "lamp": [
+   0.459,
+   0.716
+  ],
+  "setting": "rumah nelayan tepi sungai, gitar akustik bersandar di dinding"
+ },
+ "scene-08.webp": {
+  "cup": [
+   0.495,
+   0.852
+  ],
+  "lamp": [
+   0.679,
+   0.627
+  ],
+  "setting": "kedai kopi pasar malam, lampu gantung kaca dan kipas angin besi"
+ },
+ "scene-09.webp": {
+  "cup": [
+   0.426,
+   0.838
+  ],
+  "lamp": [
+   0.721,
+   0.645
+  ],
+  "setting": "balai desa, papan catur dan kartu domino di meja"
+ },
+ "scene-10.webp": {
+  "cup": [
+   0.384,
+   0.852
+  ],
+  "lamp": [
+   0.607,
+   0.698
+  ],
+  "setting": "pos jaga irigasi, rak piring enamel dan teko aluminium"
+ },
+ "scene-11.webp": {
+  "cup": [
+   0.391,
+   0.865
+  ],
+  "lamp": [
+   0.561,
+   0.708
+  ],
+  "setting": "toko pupuk dan benih, lampu gantung kaca dan kipas angin besi"
+ },
+ "scene-12.webp": {
+  "cup": [
+   0.438,
+   0.828
+  ],
+  "lamp": [
+   0.668,
+   0.708
+  ],
+  "setting": "gudang beras desa, keranjang belanja dan timbangan kuningan"
+ },
+ "scene-13.webp": {
+  "cup": [
+   0.439,
+   0.834
+  ],
+  "lamp": [
+   0.667,
+   0.692
+  ],
+  "setting": "kedai kopi pasar malam, gitar akustik bersandar di dinding"
+ }
+}
