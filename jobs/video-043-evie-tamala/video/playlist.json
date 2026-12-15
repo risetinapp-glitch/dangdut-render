@@ -1,0 +1,134 @@
+{
+ "video": "043",
+ "artist": "Evie Tamala",
+ "slug": "evie-tamala",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Hari-Hari Cinta",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1Yn8BDdqdv6x5OKjrKJfgDnQr5sjih662",
+   "drive_file_name": "Evie Tamala - Hari-Hari Cinta.mp3",
+   "duration_s": 264.777,
+   "start_s": 0
+  },
+  {
+   "track": 2,
+   "title": "Rambut",
+   "artist": "Evie Tamala",
+   "drive_file_id": "150fBoJD1sQHfK9Fj1b7B143GOM1nd6Sk",
+   "drive_file_name": "Evie Tamala - Rambut.mp3",
+   "duration_s": 237.688,
+   "start_s": 262.78
+  },
+  {
+   "track": 3,
+   "title": "Aku Rindu Padamu",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1jNG7kNrvbXClBN2xC10OIiVhlfPPrjYb",
+   "drive_file_name": "Evie Tamala - Aku Rindu Padamu.mp3",
+   "duration_s": 274.599,
+   "start_s": 498.47
+  },
+  {
+   "track": 4,
+   "title": "Suara Hati",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1ui_dJWQWIcHwnOhoBHNKOrnDUBH8znxG",
+   "drive_file_name": "Evie Tamala - Suara Hati.mp3",
+   "duration_s": 388.023,
+   "start_s": 771.06
+  },
+  {
+   "track": 5,
+   "title": "Senandung Rembulan",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1yeaibvSo0p6wio8bXbpAjqbccZR8HZkr",
+   "drive_file_name": "Evie Tamala - Senandung Rembulan.mp3",
+   "duration_s": 274.56,
+   "start_s": 1157.09
+  },
+  {
+   "track": 6,
+   "title": "Nyanyian Rindu",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1Lo5pXr-cRhck7ebqVhwhxzqbckE9Mtz7",
+   "drive_file_name": "Evie Tamala - Nyanyian Rindu.mp3",
+   "duration_s": 366.877,
+   "start_s": 1429.65
+  },
+  {
+   "track": 7,
+   "title": "Sebuah Janji",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1jau9bcl5VMj4hwrvn_59TRMtnTZ4Hmh6",
+   "drive_file_name": "Evie Tamala - Sebuah Janji.mp3",
+   "duration_s": 386.377,
+   "start_s": 1794.52
+  },
+  {
+   "track": 8,
+   "title": "Cinta Parabola",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1y8_dXHwKjKwxTSpHB49xBc8Q_Tqv26dI",
+   "drive_file_name": "Evie Tamala - Cinta Parabola.mp3",
+   "duration_s": 277.664,
+   "start_s": 2178.9
+  },
+  {
+   "track": 9,
+   "title": "Aduh Sayang",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1c1sEL3ABprUkuk_FKw4z1HSqwlz92y9z",
+   "drive_file_name": "Evie Tamala - Aduh Sayang.mp3",
+   "duration_s": 281.542,
+   "start_s": 2454.57
+  },
+  {
+   "track": 10,
+   "title": "Rahasia Cinta",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1LuDO4IipLMStPci6bf-pyYLtzIQfgQfY",
+   "drive_file_name": "Evie Tamala - Rahasia Cinta.mp3",
+   "duration_s": 339.429,
+   "start_s": 2734.11
+  },
+  {
+   "track": 11,
+   "title": "Surat Cerai",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1wg0IQnBIgBaJz4zs22Ey02cCEgsW0wVN",
+   "drive_file_name": "Evie Tamala - Surat Cerai.mp3",
+   "duration_s": 224.496,
+   "start_s": 3071.54
+  },
+  {
+   "track": 12,
+   "title": "Nada-Nada Cinta",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1KpI0p4RCTTCIchiezYpyx3LcqBZMRQJF",
+   "drive_file_name": "Evie Tamala - Nada-Nada Cinta.mp3",
+   "duration_s": 324.728,
+   "start_s": 3294.03
+  },
+  {
+   "track": 13,
+   "title": "Akhir Sebuah Cerita",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1idY3UnG1eGYDvwdNlF5AU9XiMRn6PZp_",
+   "drive_file_name": "Evie Tamala - Akhir Sebuah Cerita.mp3",
+   "duration_s": 425.496,
+   "start_s": 3616.76
+  },
+  {
+   "track": 14,
+   "title": "Selendang Biru (Versi 2)",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1QfDuKrhld2dsKVy-4X8tHSGUouU20l5M",
+   "drive_file_name": "Evie Tamala - Selendang Biru (Versi 2).mp3",
+   "duration_s": 166.488,
+   "start_s": 4040.26
+  }
+ ]
+}

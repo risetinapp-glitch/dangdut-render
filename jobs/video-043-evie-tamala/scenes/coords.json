@@ -1,0 +1,156 @@
+{
+ "scene-01.webp": {
+  "cup": [
+   0.786,
+   0.819
+  ],
+  "lamp": [
+   0.154,
+   0.536
+  ],
+  "setting": "rumah nelayan tepi sungai, lampu gantung kaca dan kipas angin besi"
+ },
+ "scene-02.webp": {
+  "cup": [
+   0.18,
+   0.842
+  ],
+  "lamp": [
+   0.841,
+   0.591
+  ],
+  "setting": "toko piringan hitam, kalender dinding dan poster film lawas tanpa teks terbaca"
+ },
+ "scene-03.webp": {
+  "cup": [
+   0.838,
+   0.857
+  ],
+  "lamp": [
+   0.118,
+   0.696
+  ],
+  "setting": "ruang tamu rumah kayu, rak piring enamel dan teko aluminium"
+ },
+ "scene-04.webp": {
+  "cup": [
+   0.175,
+   0.859
+  ],
+  "lamp": [
+   0.867,
+   0.643
+  ],
+  "setting": "ruang tunggu terminal bus lama, kalender dinding dan poster film lawas tanpa teks terbaca"
+ },
+ "scene-05.webp": {
+  "cup": [
+   0.681,
+   0.87
+  ],
+  "lamp": [
+   0.235,
+   0.66
+  ],
+  "setting": "ruang radio keluarga, gitar akustik bersandar di dinding"
+ },
+ "scene-06.webp": {
+  "cup": [
+   0.197,
+   0.845
+  ],
+  "lamp": [
+   0.855,
+   0.73
+  ],
+  "setting": "warung kelontong, lemari kayu jati dan cermin oval"
+ },
+ "scene-07.webp": {
+  "cup": [
+   0.867,
+   0.843
+  ],
+  "lamp": [
+   0.108,
+   0.41
+  ],
+  "setting": "rumah bidan desa, kalender dinding dan poster film lawas tanpa teks terbaca"
+ },
+ "scene-08.webp": {
+  "cup": [
+   0.168,
+   0.788
+  ],
+  "lamp": [
+   0.852,
+   0.61
+  ],
+  "setting": "rumah singgah sopir truk, anyaman bambu dan tikar pandan"
+ },
+ "scene-09.webp": {
+  "cup": [
+   0.636,
+   0.87
+  ],
+  "lamp": [
+   0.296,
+   0.713
+  ],
+  "setting": "rumah makan padang jadul, gerobak kayu dan bangku panjang"
+ },
+ "scene-10.webp": {
+  "cup": [
+   0.215,
+   0.818
+  ],
+  "lamp": [
+   0.865,
+   0.58
+  ],
+  "setting": "bengkel radio dan TV, keranjang belanja dan timbangan kuningan"
+ },
+ "scene-11.webp": {
+  "cup": [
+   0.835,
+   0.89
+  ],
+  "lamp": [
+   0.065,
+   0.543
+  ],
+  "setting": "ruang tamu rumah kayu, mesin jahit manual dan gulungan kain"
+ },
+ "scene-12.webp": {
+  "cup": [
+   0.18,
+   0.831
+  ],
+  "lamp": [
+   0.895,
+   0.622
+  ],
+  "setting": "rumah nelayan tepi sungai, papan catur dan kartu domino di meja"
+ },
+ "scene-13.webp": {
+  "cup": [
+   0.666,
+   0.817
+  ],
+  "lamp": [
+   0.146,
+   0.515
+  ],
+  "setting": "klinik desa, kalender dinding dan poster film lawas tanpa teks terbaca"
+ },
+ "scene-14.webp": {
+  "cup": [
+   0.143,
+   0.831
+  ],
+  "lamp": [
+   0.851,
+   0.734
+  ],
+  "setting": "rumah penjaga mercusuar, gerobak kayu dan bangku panjang"
+ }
+}
