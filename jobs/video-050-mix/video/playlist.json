@@ -1,0 +1,143 @@
+{
+ "video": "050",
+ "artist": "Campuran",
+ "slug": "mix",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Gubuk Bambu",
+   "artist": "Meggy Z",
+   "drive_file_id": "11Mq_U4gAShawJjsZkFCOiNw0_GgqWAs-",
+   "drive_file_name": "Meggy Z - Gubuk Bambu.mp3",
+   "duration_s": 377.016,
+   "start_s": 0
+  },
+  {
+   "track": 2,
+   "title": "Cinta & Dosa",
+   "artist": "Mega Mustika",
+   "drive_file_id": "1QE0vYTyecrVD4KDNYLmNuG76AHJWY0rM",
+   "drive_file_name": "Mega Mustika - Cinta & Dosa.mp3",
+   "duration_s": 277.551,
+   "start_s": 375.02
+  },
+  {
+   "track": 3,
+   "title": "Paris Barantai",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1lSdtLCG0PUog_-dCQf-WxRz4wrqKbKcO",
+   "drive_file_name": "A. Rafiq - Paris Barantai.mp3",
+   "duration_s": 209.633,
+   "start_s": 650.57
+  },
+  {
+   "track": 4,
+   "title": "Menari Diatas Luka",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1sU6krCDQxdDmpUYL7cUiAsJ54WWcUoA3",
+   "drive_file_name": "Imam S Arifin - Menari Diatas Luka.mp3",
+   "duration_s": 316.918,
+   "start_s": 858.2
+  },
+  {
+   "track": 5,
+   "title": "Pedih",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "1MS__TCFL2liitYQ1ZyBlzRb57euC6IQ2",
+   "drive_file_name": "Rhoma Irama - Pedih.mp3",
+   "duration_s": 270.984,
+   "start_s": 1173.12
+  },
+  {
+   "track": 6,
+   "title": "Khayalan Masa Lalu",
+   "artist": "Ida Laila",
+   "drive_file_id": "11Ufud8ww2tKjzP7-1tTGvHcmcuxXpKuQ",
+   "drive_file_name": "Ida Laila - Khayalan Masa Lalu.mp3",
+   "duration_s": 307.008,
+   "start_s": 1442.1
+  },
+  {
+   "track": 7,
+   "title": "Sakit Hati",
+   "artist": "Meggy Z",
+   "drive_file_id": "1Mm2D-A97PNaumJ0zBiIAhMMzBXvlhdfI",
+   "drive_file_name": "Meggy Z - Sakit Hati.mp3",
+   "duration_s": 343.98,
+   "start_s": 1747.11
+  },
+  {
+   "track": 8,
+   "title": "Mengalah",
+   "artist": "Mega Mustika",
+   "drive_file_id": "1l6px4NYXe790nb5aj48kn0o-yrQTMtGk",
+   "drive_file_name": "Mega Mustika - Mengalah.mp3",
+   "duration_s": 347.254,
+   "start_s": 2089.09
+  },
+  {
+   "track": 9,
+   "title": "Casanova",
+   "artist": "Achmad Albar",
+   "drive_file_id": "13C9P2j8g0eWowRLjcQMu9B5KGZdbtI0l",
+   "drive_file_name": "Achmad Albar - Casanova.mp3",
+   "duration_s": 298.609,
+   "start_s": 2434.34
+  },
+  {
+   "track": 10,
+   "title": "1001 Hari",
+   "artist": "Evie Tamala",
+   "drive_file_id": "17Up55ItGteG1oW8hEkioNswqoT2XMxml",
+   "drive_file_name": "Evie Tamala - 1001 Hari.mp3",
+   "duration_s": 364.016,
+   "start_s": 2730.95
+  },
+  {
+   "track": 11,
+   "title": "Tak Tega",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "1QE6F2mjScpLghxZl6ubMTeoP9hh_1GAn",
+   "drive_file_name": "Rhoma Irama - Tak Tega.mp3",
+   "duration_s": 211.992,
+   "start_s": 3092.97
+  },
+  {
+   "track": 12,
+   "title": "Cukup Sekali",
+   "artist": "Ida Laila",
+   "drive_file_id": "1E7oa_41qHdE9K7Dx07FRnE3QYEmi0_Hg",
+   "drive_file_name": "Ida Laila - Cukup Sekali.mp3",
+   "duration_s": 237.401,
+   "start_s": 3302.96
+  },
+  {
+   "track": 13,
+   "title": "Ratapan Anak Tiri",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1P4wh3y4Qeq4NOSpaGVmZj4VSmIn-rnSV",
+   "drive_file_name": "A. Rafiq - Ratapan Anak Tiri.mp3",
+   "duration_s": 237.029,
+   "start_s": 3538.36
+  },
+  {
+   "track": 14,
+   "title": "Kerudung Kepalsuan",
+   "artist": "Mansyur S",
+   "drive_file_id": "1cCmN-jmcGxVHLNBmkcSmmag7M8Ufcq6B",
+   "drive_file_name": "Mansyur S - Kerudung Kepalsuan.mp3",
+   "duration_s": 332.513,
+   "start_s": 3773.39
+  },
+  {
+   "track": 15,
+   "title": "Tanpa Kamu",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1KIPgX3KKfTxTCgzUOTvx_x3YGbdKn2Hb",
+   "drive_file_name": "Imam S Arifin - Tanpa Kamu.mp3",
+   "duration_s": 338.872,
+   "start_s": 4103.9
+  }
+ ]
+}
