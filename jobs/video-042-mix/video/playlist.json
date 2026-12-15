@@ -1,0 +1,143 @@
+{
+ "video": "042",
+ "artist": "Campuran",
+ "slug": "mix",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Untukmu Rembulan",
+   "artist": "Mega Mustika",
+   "drive_file_id": "1X7wv6oA-iA0atymhrVFnpw6ApON-FhZ3",
+   "drive_file_name": "Mega Mustika - Untukmu Rembulan.mp3",
+   "duration_s": 382.512,
+   "start_s": 0
+  },
+  {
+   "track": 2,
+   "title": "Gadis Melayu",
+   "artist": "Achmad Albar",
+   "drive_file_id": "1i-G-4Hao0MuHsE8UDS4uLyEHXIwwjvK9",
+   "drive_file_name": "Achmad Albar - Gadis Melayu.mp3",
+   "duration_s": 316.992,
+   "start_s": 380.51
+  },
+  {
+   "track": 3,
+   "title": "Insyaflah",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1Sv3FmY_VuzxUhdcAY6laY5AYggcfwHsE",
+   "drive_file_name": "A. Rafiq - Insyaflah.mp3",
+   "duration_s": 240.984,
+   "start_s": 695.5
+  },
+  {
+   "track": 4,
+   "title": "Bekas Pacar",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1bCqEEgtvd-vBaAPFwW1rhz0mJMjs4Egp",
+   "drive_file_name": "Imam S Arifin - Bekas Pacar.mp3",
+   "duration_s": 345.652,
+   "start_s": 934.49
+  },
+  {
+   "track": 5,
+   "title": "Kenangan Abadi",
+   "artist": "Ida Laila",
+   "drive_file_id": "1fKG7rXBauhx5AYmQdCjWseKTzP9pWMv5",
+   "drive_file_name": "Ida Laila - Kenangan Abadi.mp3",
+   "duration_s": 231.039,
+   "start_s": 1278.14
+  },
+  {
+   "track": 6,
+   "title": "Hidup Diantara Dua Cinta",
+   "artist": "Meggy Z",
+   "drive_file_id": "1J051jrfBVJ6s06fTiRNXEWj_2bh9orkP",
+   "drive_file_name": "Meggy Z - Hidup Diantara Dua Cinta.mp3",
+   "duration_s": 314.018,
+   "start_s": 1507.18
+  },
+  {
+   "track": 7,
+   "title": "Tiada Kata Berpisah",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1__Q6cwwVEomDSFATQKWSHaDN8gXrPa0M",
+   "drive_file_name": "Imam S Arifin - Tiada Kata Berpisah.mp3",
+   "duration_s": 266.82,
+   "start_s": 1819.2
+  },
+  {
+   "track": 8,
+   "title": "Pertemuan",
+   "artist": "Achmad Albar",
+   "drive_file_id": "1Z2uSiM52apEjjx0GizOdAf_w2vrPzR-6",
+   "drive_file_name": "Achmad Albar - Pertemuan.mp3",
+   "duration_s": 266.496,
+   "start_s": 2084.02
+  },
+  {
+   "track": 9,
+   "title": "Semakin Sayang Semakin Kejam",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1dLZdxRbFvyR-QYdzD1Pl21z_bt1EZqYr",
+   "drive_file_name": "Rita Sugiarto - Semakin Sayang Semakin Kejam.mp3",
+   "duration_s": 337.685,
+   "start_s": 2348.51
+  },
+  {
+   "track": 10,
+   "title": "Hanya Pantun",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1-hsXpyq9bcTrDoAlQxC36Fjhrfmp0gXa",
+   "drive_file_name": "A. Rafiq - Hanya Pantun.mp3",
+   "duration_s": 264.777,
+   "start_s": 2684.2
+  },
+  {
+   "track": 11,
+   "title": "Lepas Ditangan",
+   "artist": "Mansyur S",
+   "drive_file_id": "1rinMtYdd7EUu2-tOz558mcOBO3IbdSQT",
+   "drive_file_name": "Mansyur S - Lepas Ditangan.mp3",
+   "duration_s": 322.008,
+   "start_s": 2946.98
+  },
+  {
+   "track": 12,
+   "title": "Mentari Jingga",
+   "artist": "Mega Mustika",
+   "drive_file_id": "1RD9nS-j1pVAEmc97jDNOmPADayun7DYo",
+   "drive_file_name": "Mega Mustika - Mentari Jingga.mp3",
+   "duration_s": 348.003,
+   "start_s": 3266.98
+  },
+  {
+   "track": 13,
+   "title": "Judi",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "18HCFLPVpSAkKvDXCucs7_ybrUL-OZQeU",
+   "drive_file_name": "Rhoma Irama - Judi.mp3",
+   "duration_s": 298.24,
+   "start_s": 3612.99
+  },
+  {
+   "track": 14,
+   "title": "Teman Biasa",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1C5TPNV3vmc22GGswvhmimaYBQOTaJFlA",
+   "drive_file_name": "Evie Tamala - Teman Biasa.mp3",
+   "duration_s": 303.984,
+   "start_s": 3909.23
+  },
+  {
+   "track": 15,
+   "title": "Apa Daya",
+   "artist": "Ida Laila",
+   "drive_file_id": "1trHbgCkRDcZmpTSRwI_xJfADHxEV6LA2",
+   "drive_file_name": "Ida Laila - Apa Daya.mp3",
+   "duration_s": 240.078,
+   "start_s": 4211.21
+  }
+ ]
+}

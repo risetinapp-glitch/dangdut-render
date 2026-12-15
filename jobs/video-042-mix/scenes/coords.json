@@ -1,0 +1,167 @@
+{
+ "scene-01.webp": {
+  "cup": [
+   0.177,
+   0.825
+  ],
+  "lamp": [
+   0.865,
+   0.56
+  ],
+  "setting": "pos ronda malam, gerobak kayu dan bangku panjang"
+ },
+ "scene-02.webp": {
+  "cup": [
+   0.828,
+   0.868
+  ],
+  "lamp": [
+   0.09,
+   0.402
+  ],
+  "setting": "ruang latihan orkes melayu, mesin jahit manual dan gulungan kain"
+ },
+ "scene-03.webp": {
+  "cup": [
+   0.192,
+   0.83
+  ],
+  "lamp": [
+   0.884,
+   0.492
+  ],
+  "setting": "rumah makan padang jadul, lampu gantung kaca dan kipas angin besi"
+ },
+ "scene-04.webp": {
+  "cup": [
+   0.838,
+   0.82
+  ],
+  "lamp": [
+   0.148,
+   0.392
+  ],
+  "setting": "pondok nelayan, anyaman bambu dan tikar pandan"
+ },
+ "scene-05.webp": {
+  "cup": [
+   0.188,
+   0.822
+  ],
+  "lamp": [
+   0.868,
+   0.64
+  ],
+  "setting": "ruang latihan orkes melayu, papan catur dan kartu domino di meja"
+ },
+ "scene-06.webp": {
+  "cup": [
+   0.331,
+   0.873
+  ],
+  "lamp": [
+   0.736,
+   0.73
+  ],
+  "setting": "bengkel motor jadul, gerobak kayu dan bangku panjang"
+ },
+ "scene-07.webp": {
+  "cup": [
+   0.256,
+   0.841
+  ],
+  "lamp": [
+   0.871,
+   0.619
+  ],
+  "setting": "pondok nelayan, keranjang belanja dan timbangan kuningan"
+ },
+ "scene-08.webp": {
+  "cup": [
+   0.81,
+   0.876
+  ],
+  "lamp": [
+   0.152,
+   0.558
+  ],
+  "setting": "ruang radio keluarga, papan catur dan kartu domino di meja"
+ },
+ "scene-09.webp": {
+  "cup": [
+   0.135,
+   0.845
+  ],
+  "lamp": [
+   0.864,
+   0.63
+  ],
+  "setting": "kantor pos desa, gerobak kayu dan bangku panjang"
+ },
+ "scene-10.webp": {
+  "cup": [
+   0.743,
+   0.788
+  ],
+  "lamp": [
+   0.101,
+   0.656
+  ],
+  "setting": "rumah buruh perkebunan teh, kalender dinding dan poster film lawas tanpa teks terbaca"
+ },
+ "scene-11.webp": {
+  "cup": [
+   0.181,
+   0.882
+  ],
+  "lamp": [
+   0.861,
+   0.666
+  ],
+  "setting": "bengkel jahit, gerobak kayu dan bangku panjang"
+ },
+ "scene-12.webp": {
+  "cup": [
+   0.808,
+   0.853
+  ],
+  "lamp": [
+   0.108,
+   0.685
+  ],
+  "setting": "rumah singgah sopir truk, keranjang belanja dan timbangan kuningan"
+ },
+ "scene-13.webp": {
+  "cup": [
+   0.17,
+   0.863
+  ],
+  "lamp": [
+   0.888,
+   0.57
+  ],
+  "setting": "ruang keluarga TV tabung, papan catur dan kartu domino di meja"
+ },
+ "scene-14.webp": {
+  "cup": [
+   0.478,
+   0.735
+  ],
+  "lamp": [
+   0.62,
+   0.607
+  ],
+  "setting": "kedai wedang jahe, papan catur dan kartu domino di meja"
+ },
+ "scene-15.webp": {
+  "cup": [
+   0.247,
+   0.739
+  ],
+  "lamp": [
+   0.872,
+   0.575
+  ],
+  "setting": "pos kamling, anyaman bambu dan tikar pandan"
+ }
+}
