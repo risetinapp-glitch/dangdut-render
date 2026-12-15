@@ -9,8 +9,14 @@ on:
         type: string
       package_url:
         description: "URL zip paket job (video/playlist.json, video/audio, scenes)"
-        required: true
+        required: false
         type: string
+        default: ""
+      job_path:
+        description: "Folder job di repo, misalnya jobs/video-005-ida-laila"
+        required: false
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -39,8 +45,12 @@ jobs:
       - name: Download paket job
         run: |
           mkdir -p job
-          curl -L --fail --retry 3 -o package.zip "${{ inputs.package_url }}"
-          unzip -q package.zip -d job
+          if [ -n "${{ inputs.job_path }}" ]; then
+            cp -r "${{ inputs.job_path }}/." job/
+          else
+            curl -L --fail --retry 3 -o package.zip "${{ inputs.package_url }}"
+            unzip -q package.zip -d job
+          fi
           find job -maxdepth 3 -type f | sort | head -50
           test -f job/video/playlist.json
           ls job/scenes/scene-*.webp | wc -l
