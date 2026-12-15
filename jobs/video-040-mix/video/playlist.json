@@ -1,0 +1,143 @@
+{
+ "video": "040",
+ "artist": "Campuran",
+ "slug": "mix",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Hari Jumat",
+   "artist": "Ida Laila",
+   "drive_file_id": "1HxqzByyjcvuVWN750QHcnvgQ73mOj6AL",
+   "drive_file_name": "Ida Laila - Hari Jumat.mp3",
+   "duration_s": 222.0,
+   "start_s": 0
+  },
+  {
+   "track": 2,
+   "title": "Bahagia",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1eq3ACAqAvUrZI0c6RVz-tre7nmfQYbIv",
+   "drive_file_name": "A. Rafiq - Bahagia.mp3",
+   "duration_s": 235.45,
+   "start_s": 220.0
+  },
+  {
+   "track": 3,
+   "title": "Rumah Bambu",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1p9tchErWH_DMb4MyTgfk0gvml5oFu3MM",
+   "drive_file_name": "Evie Tamala - Rumah Bambu.mp3",
+   "duration_s": 339.504,
+   "start_s": 453.45
+  },
+  {
+   "track": 4,
+   "title": "Berakhir Pula",
+   "artist": "Meggy Z",
+   "drive_file_id": "1LDf8WAB8r4xnsYHIgPmmoaP1OE084Dlq",
+   "drive_file_name": "Meggy Z - Berakhir Pula.mp3",
+   "duration_s": 319.512,
+   "start_s": 790.95
+  },
+  {
+   "track": 5,
+   "title": "Di Bohongi",
+   "artist": "Mansyur S",
+   "drive_file_id": "1xGASSRmF76l0MsGeFXfnRNEONGhABcxn",
+   "drive_file_name": "Mansyur S - Di Bohongi.mp3",
+   "duration_s": 286.992,
+   "start_s": 1108.47
+  },
+  {
+   "track": 6,
+   "title": "Begadang",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "1ar9KoDOgKjbZoTLCN2F2NOH0HlOuNfA7",
+   "drive_file_name": "Rhoma Irama - Begadang.mp3",
+   "duration_s": 187.594,
+   "start_s": 1393.46
+  },
+  {
+   "track": 7,
+   "title": "Permata Hati",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1nPazMWTXgDErwpwO_jqg9k21cCPDnfht",
+   "drive_file_name": "Evie Tamala - Permata Hati.mp3",
+   "duration_s": 377.185,
+   "start_s": 1579.05
+  },
+  {
+   "track": 8,
+   "title": "Harapan Hampa",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1XCeRJAbrXJJObYI-XXSJfKySb1QGX_tE",
+   "drive_file_name": "A. Rafiq - Harapan Hampa.mp3",
+   "duration_s": 178.051,
+   "start_s": 1954.24
+  },
+  {
+   "track": 9,
+   "title": "Setelah Jumpa Pertama",
+   "artist": "Ida Laila",
+   "drive_file_id": "1X5GCHmrDE22aCSMgF1JRp3j3JPchOZp9",
+   "drive_file_name": "Ida Laila - Setelah Jumpa Pertama.mp3",
+   "duration_s": 274.992,
+   "start_s": 2130.29
+  },
+  {
+   "track": 10,
+   "title": "Selimut Biru",
+   "artist": "Mega Mustika",
+   "drive_file_id": "1fKm56TWC9n06r8zwi5jMMfdQ0xN4NUZi",
+   "drive_file_name": "Mega Mustika - Selimut Biru.mp3",
+   "duration_s": 388.493,
+   "start_s": 2403.28
+  },
+  {
+   "track": 11,
+   "title": "Jacky",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1UZglamECTF7YLnceLxZOYywa8CNZJIoY",
+   "drive_file_name": "Rita Sugiarto - Jacky.mp3",
+   "duration_s": 250.175,
+   "start_s": 2789.77
+  },
+  {
+   "track": 12,
+   "title": "Senandung Rembulan",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1sohAGRcYj8I9hkMypCSLZdhaZbW_aT_Y",
+   "drive_file_name": "Imam S Arifin - Senandung Rembulan.mp3",
+   "duration_s": 344.895,
+   "start_s": 3037.95
+  },
+  {
+   "track": 13,
+   "title": "Menyesal (Versi 2)",
+   "artist": "Mansyur S",
+   "drive_file_id": "1k2NfTNuBqiEHReOKm_RXFyw8_YAURH4x",
+   "drive_file_name": "Mansyur S - Menyesal (Versi 2).mp3",
+   "duration_s": 316.992,
+   "start_s": 3380.84
+  },
+  {
+   "track": 14,
+   "title": "Mata Air Cinta",
+   "artist": "Meggy Z",
+   "drive_file_id": "1xVGIywb28y05uAXAh6QjR4KUv1Mw3BGx",
+   "drive_file_name": "Meggy Z - Mata Air Cinta.mp3",
+   "duration_s": 310.992,
+   "start_s": 3695.83
+  },
+  {
+   "track": 15,
+   "title": "Zakia",
+   "artist": "Achmad Albar",
+   "drive_file_id": "1tJIdT3obweVgyg7YCbczWLSIK0yPPuHX",
+   "drive_file_name": "Achmad Albar - Zakia.mp3",
+   "duration_s": 240.984,
+   "start_s": 4004.83
+  }
+ ]
+}
