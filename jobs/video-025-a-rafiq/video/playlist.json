@@ -1,0 +1,161 @@
+{
+ "video": "025",
+ "artist": "A. Rafiq",
+ "slug": "a-rafiq",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Pengabdi Seni",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1i4Cl7MktvfZU0Bu4fm0fWX7rcGBxToxl",
+   "drive_file_name": "A. Rafiq - Pengabdi Seni.mp3",
+   "duration_s": 223.992,
+   "start_s": 0
+  },
+  {
+   "track": 2,
+   "title": "Pengalaman Pertama",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1R9JiIpdDObqZ6k3FHpsr_eaKVeu5yBIY",
+   "drive_file_name": "A. Rafiq - Pengalaman Pertama.mp3",
+   "duration_s": 193.008,
+   "start_s": 221.99
+  },
+  {
+   "track": 3,
+   "title": "Kebetulan",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1I2ejlPDkfD377NpRREYq9kRPUuuUsIHA",
+   "drive_file_name": "A. Rafiq - Kebetulan.mp3",
+   "duration_s": 214.008,
+   "start_s": 413.0
+  },
+  {
+   "track": 4,
+   "title": "Semenjak Aku Memandangmu",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1rFDSSQQ5GRrGU7dgVMzXJkqL1_VIdY9P",
+   "drive_file_name": "A. Rafiq - Semenjak Aku Memandangmu.mp3",
+   "duration_s": 298.992,
+   "start_s": 625.01
+  },
+  {
+   "track": 5,
+   "title": "Milikku",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1pIGJU_5nMw---WeY-Ov_11xd3El5GO3b",
+   "drive_file_name": "A. Rafiq - Milikku.mp3",
+   "duration_s": 241.008,
+   "start_s": 922.0
+  },
+  {
+   "track": 6,
+   "title": "Pandangan Pertama",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1YvHvG19vcq3AyxSNXV9nNwibOFaOl5iE",
+   "drive_file_name": "A. Rafiq - Pandangan Pertama.mp3",
+   "duration_s": 258.0,
+   "start_s": 1161.01
+  },
+  {
+   "track": 7,
+   "title": "Si Miskin Bercinta",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1nMzHlu0Ug7HCcBBBvrKxc-c5JM3az1iV",
+   "drive_file_name": "A. Rafiq - Si Miskin Bercinta.mp3",
+   "duration_s": 193.512,
+   "start_s": 1417.01
+  },
+  {
+   "track": 8,
+   "title": "Insyaflah",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1Sv3FmY_VuzxUhdcAY6laY5AYggcfwHsE",
+   "drive_file_name": "A. Rafiq - Insyaflah.mp3",
+   "duration_s": 240.984,
+   "start_s": 1608.52
+  },
+  {
+   "track": 9,
+   "title": "Anak Durhaka",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1onlHBRc_595ybRVpF2C7SRCRJ6B_30Z3",
+   "drive_file_name": "A. Rafiq - Anak Durhaka.mp3",
+   "duration_s": 321.0,
+   "start_s": 1847.5
+  },
+  {
+   "track": 10,
+   "title": "Termenung",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1SRuXwCsS7J5uE8yMUJq64cqZNoB3V05F",
+   "drive_file_name": "A. Rafiq - Termenung.mp3",
+   "duration_s": 231.712,
+   "start_s": 2166.5
+  },
+  {
+   "track": 11,
+   "title": "Cantik",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1WRmiCYWq6_08MMrFfobB0I8v3ycnriIP",
+   "drive_file_name": "A. Rafiq - Cantik.mp3",
+   "duration_s": 249.48,
+   "start_s": 2396.22
+  },
+  {
+   "track": 12,
+   "title": "Tercantik di Dunia",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1UObTGt5auBQBPKtgHhZps2mykX9mNLFJ",
+   "drive_file_name": "A. Rafiq - Tercantik di Dunia.mp3",
+   "duration_s": 273.504,
+   "start_s": 2643.7
+  },
+  {
+   "track": 13,
+   "title": "Karena Dia",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1tz_uGH5VKJk3BerI_NSuCH0zJW3BrMN5",
+   "drive_file_name": "A. Rafiq - Karena Dia.mp3",
+   "duration_s": 191.138,
+   "start_s": 2915.2
+  },
+  {
+   "track": 14,
+   "title": "Cengar Cengir",
+   "artist": "A. Rafiq",
+   "drive_file_id": "12-pD-BRrsOaQ__Z02ntBDZq2LgKR5Dzl",
+   "drive_file_name": "A. Rafiq - Cengar Cengir.mp3",
+   "duration_s": 183.252,
+   "start_s": 3104.34
+  },
+  {
+   "track": 15,
+   "title": "Kalau Sedang Bercinta",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1IpC3C5xaWfQ4v_emG5R5XpOWREEYtkrn",
+   "drive_file_name": "A. Rafiq - Kalau Sedang Bercinta.mp3",
+   "duration_s": 187.992,
+   "start_s": 3285.59
+  },
+  {
+   "track": 16,
+   "title": "Penjual Obat",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1XtzMGeTwVvI3kMpyxd1PWVDscOScD30U",
+   "drive_file_name": "A. Rafiq - Penjual Obat.mp3",
+   "duration_s": 196.153,
+   "start_s": 3471.58
+  },
+  {
+   "track": 17,
+   "title": "Rintik Rintik",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1_zSnbFX8bc_4hkfutvnoxtoPGgYsXF9W",
+   "drive_file_name": "A. Rafiq - Rintik Rintik.mp3",
+   "duration_s": 277.992,
+   "start_s": 3665.74
+  }
+ ]
+}
