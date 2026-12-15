@@ -1,0 +1,79 @@
+name: Render Video Album
+
+on:
+  workflow_dispatch:
+    inputs:
+      job_id:
+        description: "Nama job, misalnya video-012-mix"
+        required: true
+        type: string
+      package_url:
+        description: "URL zip paket job (video/playlist.json, video/audio, scenes)"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Checkout pipeline
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ffmpeg, font, dan library Python
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-noto-core unzip
+          pip install --quiet pillow numpy
+          ffmpeg -version | head -1
+          nproc
+
+      - name: Download paket job
+        run: |
+          mkdir -p job
+          curl -L --fail --retry 3 -o package.zip "${{ inputs.package_url }}"
+          unzip -q package.zip -d job
+          find job -maxdepth 3 -type f | sort | head -50
+          test -f job/video/playlist.json
+          ls job/scenes/scene-*.webp | wc -l
+          ls job/video/audio/*.mp3 | wc -l
+
+      - name: Siapkan layer hujan asli
+        run: |
+          python3 scripts/prep_rain.py \
+            assets/rain-source/pexels-36344044.mp4 \
+            assets/rain-source/pexels-15161525.mp4 \
+            assets/rain
+          ls -lh assets/rain
+
+      - name: Render loop scene unik
+        run: |
+          python3 scripts/render_unique_loops.py job/scenes job/loops 4
+          ls -lh job/loops
+
+      - name: Rakit video final
+        run: |
+          python3 scripts/make_video.py job/video job/loops
+          ls -lh job/video/*.mp4
+          ffprobe -v error -show_entries format=duration,size \
+            -show_entries stream=codec_type,width,height \
+            -of default=nw=1 job/video/*.mp4
+
+      - name: Upload hasil render (retensi 1 hari)
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ inputs.job_id }}
+          path: |
+            job/video/*.mp4
+            job/video/playlist.json
+            job/loops/contact-sheet.jpg
+          retention-days: 1
+          if-no-files-found: error
