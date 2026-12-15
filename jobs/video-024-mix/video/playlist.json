@@ -1,0 +1,143 @@
+{
+ "video": "024",
+ "artist": "Campuran",
+ "slug": "mix",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Setetes Air Hina",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "1LFDD4X_l28OPWzrV_8AH1q26Gh9l1582",
+   "drive_file_name": "Rhoma Irama - Setetes Air Hina.mp3",
+   "duration_s": 229.008,
+   "start_s": 0
+  },
+  {
+   "track": 2,
+   "title": "Tak Mungkin Air Matamu Jadi Air Susu",
+   "artist": "Mansyur S",
+   "drive_file_id": "1DFkpM7FBozJv01lINZNmACtzUDjBtKQF",
+   "drive_file_name": "Mansyur S - Tak Mungkin Air Matamu Jadi Air Susu.mp3",
+   "duration_s": 387.425,
+   "start_s": 227.01
+  },
+  {
+   "track": 3,
+   "title": "Sunah atau Nafsu",
+   "artist": "Mega Mustika",
+   "drive_file_id": "1fh1BYMHs8z2k8koYHGryKuMs7ivF9E7D",
+   "drive_file_name": "Mega Mustika - Sunah atau Nafsu.mp3",
+   "duration_s": 406.906,
+   "start_s": 612.43
+  },
+  {
+   "track": 4,
+   "title": "Kau Hina Diriku",
+   "artist": "Meggy Z",
+   "drive_file_id": "1jaFA5iebN7M50LY9DiQs2rXps2Zf_SIO",
+   "drive_file_name": "Meggy Z - Kau Hina Diriku.mp3",
+   "duration_s": 263.915,
+   "start_s": 1017.34
+  },
+  {
+   "track": 5,
+   "title": "Harapan Hampa",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1XCeRJAbrXJJObYI-XXSJfKySb1QGX_tE",
+   "drive_file_name": "A. Rafiq - Harapan Hampa.mp3",
+   "duration_s": 178.051,
+   "start_s": 1279.25
+  },
+  {
+   "track": 6,
+   "title": "Kabut Penantian",
+   "artist": "Ida Laila",
+   "drive_file_id": "1ax5MDALJXWWqfyTO32IJ4xO25nT3XVt0",
+   "drive_file_name": "Ida Laila - Kabut Penantian.mp3",
+   "duration_s": 312.0,
+   "start_s": 1455.31
+  },
+  {
+   "track": 7,
+   "title": "Luka Di Atas Luka",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1KHDURhlb7TxKok--lmSBBRL8vxonb20V",
+   "drive_file_name": "Evie Tamala - Luka Di Atas Luka.mp3",
+   "duration_s": 309.0,
+   "start_s": 1765.31
+  },
+  {
+   "track": 8,
+   "title": "Dawai Asmara (feat. Noer Halimah)",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "1z8nVB6LEpGjuR4TVVwNwLxAavYKu6CxZ",
+   "drive_file_name": "Rhoma Irama - Dawai Asmara (feat. Noer Halimah).mp3",
+   "duration_s": 299.807,
+   "start_s": 2072.31
+  },
+  {
+   "track": 9,
+   "title": "Bunga Nirwana",
+   "artist": "Meggy Z",
+   "drive_file_id": "1QePFEO7ToUSqPUV8Qg3C6AA5P-cLyOrU",
+   "drive_file_name": "Meggy Z - Bunga Nirwana.mp3",
+   "duration_s": 210.129,
+   "start_s": 2370.11
+  },
+  {
+   "track": 10,
+   "title": "Bunga Idaman",
+   "artist": "Achmad Albar",
+   "drive_file_id": "1VLqtNGOPJOe6PUa1hin7a2eDtPJrvxHS",
+   "drive_file_name": "Achmad Albar - Bunga Idaman.mp3",
+   "duration_s": 284.016,
+   "start_s": 2578.24
+  },
+  {
+   "track": 11,
+   "title": "Pengadilan Cinta",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1tPUHBx09VUBQxWtVmhNr06lIDdwI7TZV",
+   "drive_file_name": "Imam S Arifin - Pengadilan Cinta.mp3",
+   "duration_s": 329.3,
+   "start_s": 2860.26
+  },
+  {
+   "track": 12,
+   "title": "Air Tuba",
+   "artist": "Mansyur S",
+   "drive_file_id": "1-I3s7utzG9sNUMm6HC2VsS-AfPdIhYe7",
+   "drive_file_name": "Mansyur S - Air Tuba.mp3",
+   "duration_s": 262.512,
+   "start_s": 3187.56
+  },
+  {
+   "track": 13,
+   "title": "Hanya Pantun",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1-hsXpyq9bcTrDoAlQxC36Fjhrfmp0gXa",
+   "drive_file_name": "A. Rafiq - Hanya Pantun.mp3",
+   "duration_s": 264.777,
+   "start_s": 3448.07
+  },
+  {
+   "track": 14,
+   "title": "Orang Asing",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "11I4I2t3XrvT5NjWx3eBm9jylfa2lt9C2",
+   "drive_file_name": "Rita Sugiarto - Orang Asing.mp3",
+   "duration_s": 334.008,
+   "start_s": 3710.85
+  },
+  {
+   "track": 15,
+   "title": "Cinta Remaja",
+   "artist": "Mega Mustika",
+   "drive_file_id": "11apxeKan2FaUUknL-JSwyf2yYMIwLyZv",
+   "drive_file_name": "Mega Mustika - Cinta Remaja.mp3",
+   "duration_s": 272.091,
+   "start_s": 4042.85
+  }
+ ]
+}
