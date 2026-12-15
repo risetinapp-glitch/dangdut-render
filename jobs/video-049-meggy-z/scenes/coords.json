@@ -1,0 +1,156 @@
+{
+ "scene-01.webp": {
+  "cup": [
+   0.4,
+   0.843
+  ],
+  "lamp": [
+   0.73,
+   0.693
+  ],
+  "setting": "toko jam dinding antik, kalender dinding dan poster film lawas tanpa teks terbaca"
+ },
+ "scene-02.webp": {
+  "cup": [
+   0.321,
+   0.869
+  ],
+  "lamp": [
+   0.554,
+   0.654
+  ],
+  "setting": "ruang radio keluarga, keranjang belanja dan timbangan kuningan"
+ },
+ "scene-03.webp": {
+  "cup": [
+   0.388,
+   0.868
+  ],
+  "lamp": [
+   0.651,
+   0.72
+  ],
+  "setting": "perpustakaan desa, rak piring enamel dan teko aluminium"
+ },
+ "scene-04.webp": {
+  "cup": [
+   0.318,
+   0.871
+  ],
+  "lamp": [
+   0.738,
+   0.727
+  ],
+  "setting": "stasiun radio amatir, lampu gantung kaca dan kipas angin besi"
+ },
+ "scene-05.webp": {
+  "cup": [
+   0.534,
+   0.867
+  ],
+  "lamp": [
+   0.75,
+   0.695
+  ],
+  "setting": "kedai teh jadul, gerobak kayu dan bangku panjang"
+ },
+ "scene-06.webp": {
+  "cup": [
+   0.268,
+   0.876
+  ],
+  "lamp": [
+   0.821,
+   0.722
+  ],
+  "setting": "stasiun radio amatir, gitar akustik bersandar di dinding"
+ },
+ "scene-07.webp": {
+  "cup": [
+   0.331,
+   0.864
+  ],
+  "lamp": [
+   0.712,
+   0.724
+  ],
+  "setting": "warung mie tek-tek, kalender dinding dan poster film lawas tanpa teks terbaca"
+ },
+ "scene-08.webp": {
+  "cup": [
+   0.415,
+   0.872
+  ],
+  "lamp": [
+   0.72,
+   0.75
+  ],
+  "setting": "kedai jamu tradisional, lampu gantung kaca dan kipas angin besi"
+ },
+ "scene-09.webp": {
+  "cup": [
+   0.19,
+   0.854
+  ],
+  "lamp": [
+   0.746,
+   0.672
+  ],
+  "setting": "warung sate gerobak kayu, papan catur dan kartu domino di meja"
+ },
+ "scene-10.webp": {
+  "cup": [
+   0.239,
+   0.866
+  ],
+  "lamp": [
+   0.779,
+   0.622
+  ],
+  "setting": "bengkel sepeda, keranjang belanja dan timbangan kuningan"
+ },
+ "scene-11.webp": {
+  "cup": [
+   0.204,
+   0.891
+  ],
+  "lamp": [
+   0.696,
+   0.743
+  ],
+  "setting": "toko kain batik, rak piring enamel dan teko aluminium"
+ },
+ "scene-12.webp": {
+  "cup": [
+   0.427,
+   0.837
+  ],
+  "lamp": [
+   0.792,
+   0.579
+  ],
+  "setting": "pos ronda malam, gitar akustik bersandar di dinding"
+ },
+ "scene-13.webp": {
+  "cup": [
+   0.414,
+   0.865
+  ],
+  "lamp": [
+   0.743,
+   0.688
+  ],
+  "setting": "kedai teh jadul, gitar akustik bersandar di dinding"
+ },
+ "scene-14.webp": {
+  "cup": [
+   0.271,
+   0.86
+  ],
+  "lamp": [
+   0.771,
+   0.732
+  ],
+  "setting": "kedai soto lamongan, mesin jahit manual dan gulungan kain"
+ }
+}

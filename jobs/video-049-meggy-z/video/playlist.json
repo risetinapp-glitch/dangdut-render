@@ -1,0 +1,134 @@
+{
+ "video": "049",
+ "artist": "Meggy Z",
+ "slug": "meggy-z",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Tanda Cinta",
+   "artist": "Meggy Z",
+   "drive_file_id": "1IAtEEHltnFh_IpilJFZ3fv4OIII3-_-v",
+   "drive_file_name": "Meggy Z - Tanda Cinta.mp3",
+   "duration_s": 312.12,
+   "start_s": 0
+  },
+  {
+   "track": 2,
+   "title": "Hutang Cinta",
+   "artist": "Meggy Z",
+   "drive_file_id": "1MblNfJtfDHrTTe7RBAuw68wzooHKkwSZ",
+   "drive_file_name": "Meggy Z - Hutang Cinta.mp3",
+   "duration_s": 386.534,
+   "start_s": 310.12
+  },
+  {
+   "track": 3,
+   "title": "Senyum Membawa Luka",
+   "artist": "Meggy Z",
+   "drive_file_id": "1A7IAo37WzH_dEQRdbSyjUHxHlpLSjBkV",
+   "drive_file_name": "Meggy Z - Senyum Membawa Luka.mp3",
+   "duration_s": 317.016,
+   "start_s": 694.65
+  },
+  {
+   "track": 4,
+   "title": "Mandul (feat. Kristina)",
+   "artist": "Meggy Z",
+   "drive_file_id": "1ic0Y6Vvrp44RuJXLhoamt2GXLGLVjOiV",
+   "drive_file_name": "Meggy Z - Mandul (feat. Kristina).mp3",
+   "duration_s": 283.028,
+   "start_s": 1009.67
+  },
+  {
+   "track": 5,
+   "title": "Jatuh Bangun",
+   "artist": "Meggy Z",
+   "drive_file_id": "1t_lhkyutQE5G64ty0lN1Jhs1sHEumVFV",
+   "drive_file_name": "Meggy Z - Jatuh Bangun.mp3",
+   "duration_s": 330.48,
+   "start_s": 1290.7
+  },
+  {
+   "track": 6,
+   "title": "Aku Orang Tak Punya",
+   "artist": "Meggy Z",
+   "drive_file_id": "13U44gVn5HBOa-Ey-qDkzRgfYyy-ynnSZ",
+   "drive_file_name": "Meggy Z - Aku Orang Tak Punya.mp3",
+   "duration_s": 251.716,
+   "start_s": 1619.18
+  },
+  {
+   "track": 7,
+   "title": "Cinta Hitam",
+   "artist": "Meggy Z",
+   "drive_file_id": "1jDfnNZUXw0XbF0mcgC8mss51ZNprD7N4",
+   "drive_file_name": "Meggy Z - Cinta Hitam.mp3",
+   "duration_s": 327.0,
+   "start_s": 1868.89
+  },
+  {
+   "track": 8,
+   "title": "Tajamnya Cinta",
+   "artist": "Meggy Z",
+   "drive_file_id": "1DtyI5CxIFXo_EqeE0mCTtAInlnIJ_clo",
+   "drive_file_name": "Meggy Z - Tajamnya Cinta.mp3",
+   "duration_s": 293.059,
+   "start_s": 2193.89
+  },
+  {
+   "track": 9,
+   "title": "Kabut November",
+   "artist": "Meggy Z",
+   "drive_file_id": "1MGyVbeNMnArhpZuO9SFrHTEVhfePeSTz",
+   "drive_file_name": "Meggy Z - Kabut November.mp3",
+   "duration_s": 247.084,
+   "start_s": 2484.95
+  },
+  {
+   "track": 10,
+   "title": "Benang Biru",
+   "artist": "Meggy Z",
+   "drive_file_id": "1f9hQTbuGYZYqw-n3Ke3Ln2nvjDrDaVOX",
+   "drive_file_name": "Meggy Z - Benang Biru.mp3",
+   "duration_s": 319.992,
+   "start_s": 2730.04
+  },
+  {
+   "track": 11,
+   "title": "Mahal",
+   "artist": "Meggy Z",
+   "drive_file_id": "14ZEMdHo7P0ng8b85yRfuV-1y5wPCtiXK",
+   "drive_file_name": "Meggy Z - Mahal.mp3",
+   "duration_s": 269.496,
+   "start_s": 3048.03
+  },
+  {
+   "track": 12,
+   "title": "Aku Semut Merah",
+   "artist": "Meggy Z",
+   "drive_file_id": "1_ZDCEoBjd4RfogYZErCvAbyvpNEsC9hX",
+   "drive_file_name": "Meggy Z - Aku Semut Merah.mp3",
+   "duration_s": 423.869,
+   "start_s": 3315.52
+  },
+  {
+   "track": 13,
+   "title": "Lebih Baik Sakit Gigi",
+   "artist": "Meggy Z",
+   "drive_file_id": "1_I5G1PADlycPXxxPwHu4X8CEtMzNFmUy",
+   "drive_file_name": "Meggy Z - Lebih Baik Sakit Gigi.mp3",
+   "duration_s": 275.52,
+   "start_s": 3737.39
+  },
+  {
+   "track": 14,
+   "title": "Terlanjur Basah",
+   "artist": "Meggy Z",
+   "drive_file_id": "1rMhp7w-2XAEQLwB7dPZNOIifGIEovGul",
+   "drive_file_name": "Meggy Z - Terlanjur Basah.mp3",
+   "duration_s": 237.504,
+   "start_s": 4010.91
+  }
+ ]
+}
