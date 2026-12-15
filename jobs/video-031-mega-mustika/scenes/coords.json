@@ -1,0 +1,167 @@
+{
+ "scene-01.webp": {
+  "cup": [
+   0.588,
+   0.875
+  ],
+  "lamp": [
+   0.822,
+   0.597
+  ],
+  "setting": "bengkel pandai besi, keranjang belanja dan timbangan kuningan"
+ },
+ "scene-02.webp": {
+  "cup": [
+   0.272,
+   0.87
+  ],
+  "lamp": [
+   0.767,
+   0.704
+  ],
+  "setting": "bengkel motor jadul, kalender dinding dan poster film lawas tanpa teks terbaca"
+ },
+ "scene-03.webp": {
+  "cup": [
+   0.444,
+   0.888
+  ],
+  "lamp": [
+   0.764,
+   0.675
+  ],
+  "setting": "ruang tamu rumah kayu, keranjang belanja dan timbangan kuningan"
+ },
+ "scene-04.webp": {
+  "cup": [
+   0.365,
+   0.9
+  ],
+  "lamp": [
+   0.733,
+   0.75
+  ],
+  "setting": "warung sate gerobak kayu, mesin jahit manual dan gulungan kain"
+ },
+ "scene-05.webp": {
+  "cup": [
+   0.465,
+   0.9
+  ],
+  "lamp": [
+   0.686,
+   0.755
+  ],
+  "setting": "ruang kelas sekolah desa, keranjang belanja dan timbangan kuningan"
+ },
+ "scene-06.webp": {
+  "cup": [
+   0.269,
+   0.865
+  ],
+  "lamp": [
+   0.735,
+   0.688
+  ],
+  "setting": "toko kain batik, mesin jahit manual dan gulungan kain"
+ },
+ "scene-07.webp": {
+  "cup": [
+   0.41,
+   0.835
+  ],
+  "lamp": [
+   0.645,
+   0.706
+  ],
+  "setting": "sanggar tari desa, papan catur dan kartu domino di meja"
+ },
+ "scene-08.webp": {
+  "cup": [
+   0.407,
+   0.881
+  ],
+  "lamp": [
+   0.736,
+   0.748
+  ],
+  "setting": "bengkel pandai besi, anyaman bambu dan tikar pandan"
+ },
+ "scene-09.webp": {
+  "cup": [
+   0.444,
+   0.875
+  ],
+  "lamp": [
+   0.751,
+   0.701
+  ],
+  "setting": "rumah petani tembakau, lampu gantung kaca dan kipas angin besi"
+ },
+ "scene-10.webp": {
+  "cup": [
+   0.399,
+   0.881
+  ],
+  "lamp": [
+   0.631,
+   0.622
+  ],
+  "setting": "ruang arsip kelurahan, lemari kayu jati dan cermin oval"
+ },
+ "scene-11.webp": {
+  "cup": [
+   0.485,
+   0.854
+  ],
+  "lamp": [
+   0.192,
+   0.688
+  ],
+  "setting": "kedai soto lamongan, gitar akustik bersandar di dinding"
+ },
+ "scene-12.webp": {
+  "cup": [
+   0.379,
+   0.862
+  ],
+  "lamp": [
+   0.804,
+   0.708
+  ],
+  "setting": "warung nasi rames, lemari kayu jati dan cermin oval"
+ },
+ "scene-13.webp": {
+  "cup": [
+   0.489,
+   0.862
+  ],
+  "lamp": [
+   0.745,
+   0.638
+  ],
+  "setting": "rumah singgah sopir truk, mesin jahit manual dan gulungan kain"
+ },
+ "scene-14.webp": {
+  "cup": [
+   0.397,
+   0.915
+  ],
+  "lamp": [
+   0.617,
+   0.71
+  ],
+  "setting": "rumah bidan desa, lemari kayu jati dan cermin oval"
+ },
+ "scene-15.webp": {
+  "cup": [
+   0.466,
+   0.856
+  ],
+  "lamp": [
+   0.778,
+   0.665
+  ],
+  "setting": "kedai jamu tradisional, mesin jahit manual dan gulungan kain"
+ }
+}
