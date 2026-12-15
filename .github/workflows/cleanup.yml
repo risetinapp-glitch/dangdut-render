@@ -1,0 +1,49 @@
+name: Cleanup Konten Lama
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Hapus folder jobs yang berumur lebih dari 24 jam
+        run: |
+          set -e
+          if [ ! -d jobs ]; then
+            echo "Tidak ada folder jobs, tidak ada yang dibersihkan."
+            echo "Artifact render terhapus otomatis lewat retention-days: 1."
+            exit 0
+          fi
+          now=$(date +%s)
+          changed=0
+          for dir in jobs/*/; do
+            [ -d "$dir" ] || continue
+            last=$(git log -1 --format=%ct -- "$dir" || echo "$now")
+            age=$((now - last))
+            echo "$dir umur ${age}s"
+            if [ "$age" -gt 86400 ]; then
+              git rm -r -q "$dir"
+              changed=1
+            fi
+          done
+          if [ "$changed" = "1" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Cleanup job content older than 24h"
+            git push
+          else
+            echo "Belum ada folder jobs yang lewat 24 jam."
+          fi
