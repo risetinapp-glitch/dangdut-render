@@ -1,0 +1,143 @@
+{
+ "video": "034",
+ "artist": "Campuran",
+ "slug": "mix",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Ingat Waktu Susah",
+   "artist": "Meggy Z",
+   "drive_file_id": "1NbZT66zWe-1Xp1q8oid2Njq0GlZxrJzh",
+   "drive_file_name": "Meggy Z - Ingat Waktu Susah.mp3",
+   "duration_s": 286.433,
+   "start_s": 0
+  },
+  {
+   "track": 2,
+   "title": "Hitam Manis",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1q5Gv_FyurC0WPsjWcpNjkc2FFBJ1v7_l",
+   "drive_file_name": "Imam S Arifin - Hitam Manis.mp3",
+   "duration_s": 307.061,
+   "start_s": 284.43
+  },
+  {
+   "track": 3,
+   "title": "Semua Untukmu",
+   "artist": "Mega Mustika",
+   "drive_file_id": "1h-Zx2UOnGe7Yx8d-h8f8b1spdygEHjSW",
+   "drive_file_name": "Mega Mustika - Semua Untukmu.mp3",
+   "duration_s": 331.024,
+   "start_s": 589.49
+  },
+  {
+   "track": 4,
+   "title": "Kenangan Abadi",
+   "artist": "Ida Laila",
+   "drive_file_id": "1fKG7rXBauhx5AYmQdCjWseKTzP9pWMv5",
+   "drive_file_name": "Ida Laila - Kenangan Abadi.mp3",
+   "duration_s": 231.039,
+   "start_s": 918.52
+  },
+  {
+   "track": 5,
+   "title": "Dua Kursi",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "110vISfM21Pbx24SEKFNS10xC6wmv3Eno",
+   "drive_file_name": "Rita Sugiarto - Dua Kursi.mp3",
+   "duration_s": 348.003,
+   "start_s": 1147.56
+  },
+  {
+   "track": 6,
+   "title": "Renungkanlah",
+   "artist": "Meggy Z",
+   "drive_file_id": "1cHtkJVDCNlM-NYfV3BEKXAdqcW-wMt7_",
+   "drive_file_name": "Meggy Z - Renungkanlah.mp3",
+   "duration_s": 271.151,
+   "start_s": 1493.56
+  },
+  {
+   "track": 7,
+   "title": "Maafkanlah Dia (feat. Mirnawati)",
+   "artist": "Mega Mustika",
+   "drive_file_id": "1cuB63fSlkOrg_DrWz-n5kVU9m-q62hSp",
+   "drive_file_name": "Mega Mustika - Maafkanlah Dia (feat. Mirnawati).mp3",
+   "duration_s": 281.992,
+   "start_s": 1762.71
+  },
+  {
+   "track": 8,
+   "title": "Apa Daya",
+   "artist": "Ida Laila",
+   "drive_file_id": "1trHbgCkRDcZmpTSRwI_xJfADHxEV6LA2",
+   "drive_file_name": "Ida Laila - Apa Daya.mp3",
+   "duration_s": 240.078,
+   "start_s": 2042.7
+  },
+  {
+   "track": 9,
+   "title": "Sandiwara",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1mXaVOaAla0xTk_R-batxZCKCsnFtIxx8",
+   "drive_file_name": "A. Rafiq - Sandiwara.mp3",
+   "duration_s": 204.147,
+   "start_s": 2280.78
+  },
+  {
+   "track": 10,
+   "title": "Gadis Miskin",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1ADdQQ1dmrsG2ecgXioS8HScmcLQ2WmR2",
+   "drive_file_name": "Evie Tamala - Gadis Miskin.mp3",
+   "duration_s": 285.48,
+   "start_s": 2482.93
+  },
+  {
+   "track": 11,
+   "title": "Sejuta Luka",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1WLUu-5iJoZGvr-MaFuBx0bxA22biVTcX",
+   "drive_file_name": "Rita Sugiarto - Sejuta Luka.mp3",
+   "duration_s": 284.5,
+   "start_s": 2766.41
+  },
+  {
+   "track": 12,
+   "title": "Kekasih",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "1RIKBHV85kseUi8Nb5SGPcqzQzAmVQ1Vr",
+   "drive_file_name": "Rhoma Irama - Kekasih.mp3",
+   "duration_s": 181.992,
+   "start_s": 3048.91
+  },
+  {
+   "track": 13,
+   "title": "Gadis atau Janda (feat. Elvy Sukaesih)",
+   "artist": "Mansyur S",
+   "drive_file_id": "1qcGHTn-sFNOkacdjGfx_RFP9zm8uxPiC",
+   "drive_file_name": "Mansyur S - Gadis atau Janda (feat. Elvy Sukaesih).mp3",
+   "duration_s": 203.86,
+   "start_s": 3228.9
+  },
+  {
+   "track": 14,
+   "title": "Ani",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1S6fjSWLXgxKkfqlVqYkvR24QIHyZW37j",
+   "drive_file_name": "Imam S Arifin - Ani.mp3",
+   "duration_s": 350.737,
+   "start_s": 3430.76
+  },
+  {
+   "track": 15,
+   "title": "Raja Kumbang",
+   "artist": "Achmad Albar",
+   "drive_file_id": "127Amo2S9rKDJd4Trte1AG1kw7nzV76I9",
+   "drive_file_name": "Achmad Albar - Raja Kumbang.mp3",
+   "duration_s": 286.992,
+   "start_s": 3779.5
+  }
+ ]
+}
