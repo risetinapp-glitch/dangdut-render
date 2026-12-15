@@ -1,0 +1,189 @@
+{
+ "scene-01.webp": {
+  "cup": [
+   0.165,
+   0.83
+  ],
+  "lamp": [
+   0.797,
+   0.703
+  ],
+  "setting": "kedai jamu tradisional, papan catur dan kartu domino di meja"
+ },
+ "scene-02.webp": {
+  "cup": [
+   0.702,
+   0.881
+  ],
+  "lamp": [
+   0.237,
+   0.694
+  ],
+  "setting": "pondok pesantren dapur umum, rak piring enamel dan teko aluminium"
+ },
+ "scene-03.webp": {
+  "cup": [
+   0.203,
+   0.817
+  ],
+  "lamp": [
+   0.81,
+   0.593
+  ],
+  "setting": "teras rumah panggung, anyaman bambu dan tikar pandan"
+ },
+ "scene-04.webp": {
+  "cup": [
+   0.843,
+   0.839
+  ],
+  "lamp": [
+   0.09,
+   0.502
+  ],
+  "setting": "ruang radio keluarga, gerobak kayu dan bangku panjang"
+ },
+ "scene-05.webp": {
+  "cup": [
+   0.31,
+   0.866
+  ],
+  "lamp": [
+   0.764,
+   0.693
+  ],
+  "setting": "kedai soto lamongan, papan catur dan kartu domino di meja"
+ },
+ "scene-06.webp": {
+  "cup": [
+   0.598,
+   0.872
+  ],
+  "lamp": [
+   0.325,
+   0.692
+  ],
+  "setting": "gudang kopi, anyaman bambu dan tikar pandan"
+ },
+ "scene-07.webp": {
+  "cup": [
+   0.241,
+   0.813
+  ],
+  "lamp": [
+   0.836,
+   0.616
+  ],
+  "setting": "warung kelontong, anyaman bambu dan tikar pandan"
+ },
+ "scene-08.webp": {
+  "cup": [
+   0.812,
+   0.816
+  ],
+  "lamp": [
+   0.138,
+   0.315
+  ],
+  "setting": "kedai kopi pasar malam, anyaman bambu dan tikar pandan"
+ },
+ "scene-09.webp": {
+  "cup": [
+   0.44,
+   0.754
+  ],
+  "lamp": [
+   0.604,
+   0.648
+  ],
+  "setting": "rumah pengrajin anyaman bambu, lemari kayu jati dan cermin oval"
+ },
+ "scene-10.webp": {
+  "cup": [
+   0.584,
+   0.908
+  ],
+  "lamp": [
+   0.189,
+   0.801
+  ],
+  "setting": "warung bakso gerobak, keranjang belanja dan timbangan kuningan"
+ },
+ "scene-11.webp": {
+  "cup": [
+   0.196,
+   0.824
+  ],
+  "lamp": [
+   0.823,
+   0.675
+  ],
+  "setting": "toko jam dinding antik, lampu gantung kaca dan kipas angin besi"
+ },
+ "scene-12.webp": {
+  "cup": [
+   0.833,
+   0.847
+  ],
+  "lamp": [
+   0.135,
+   0.456
+  ],
+  "setting": "gudang beras desa, rak piring enamel dan teko aluminium"
+ },
+ "scene-13.webp": {
+  "cup": [
+   0.355,
+   0.784
+  ],
+  "lamp": [
+   0.674,
+   0.698
+  ],
+  "setting": "pondok pesantren dapur umum, gitar akustik bersandar di dinding"
+ },
+ "scene-14.webp": {
+  "cup": [
+   0.789,
+   0.841
+  ],
+  "lamp": [
+   0.124,
+   0.65
+  ],
+  "setting": "rumah buruh perkebunan teh, lemari kayu jati dan cermin oval"
+ },
+ "scene-15.webp": {
+  "cup": [
+   0.183,
+   0.828
+  ],
+  "lamp": [
+   0.861,
+   0.632
+  ],
+  "setting": "kedai wedang jahe, lampu gantung kaca dan kipas angin besi"
+ },
+ "scene-16.webp": {
+  "cup": [
+   0.883,
+   0.855
+  ],
+  "lamp": [
+   0.124,
+   0.425
+  ],
+  "setting": "warung sate gerobak kayu, gerobak kayu dan bangku panjang"
+ },
+ "scene-17.webp": {
+  "cup": [
+   0.248,
+   0.863
+  ],
+  "lamp": [
+   0.807,
+   0.748
+  ],
+  "setting": "rumah penjaga mercusuar, papan catur dan kartu domino di meja"
+ }
+}
