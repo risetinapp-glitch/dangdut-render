@@ -1,0 +1,167 @@
+{
+ "scene-01.webp": {
+  "cup": [
+   0.466,
+   0.863
+  ],
+  "lamp": [
+   0.71,
+   0.688
+  ],
+  "setting": "pabrik tahu desa, lemari kayu jati dan cermin oval"
+ },
+ "scene-02.webp": {
+  "cup": [
+   0.414,
+   0.838
+  ],
+  "lamp": [
+   0.69,
+   0.603
+  ],
+  "setting": "kedai jamu tradisional, rak piring enamel dan teko aluminium"
+ },
+ "scene-03.webp": {
+  "cup": [
+   0.445,
+   0.84
+  ],
+  "lamp": [
+   0.63,
+   0.672
+  ],
+  "setting": "pondok pesantren dapur umum, gerobak kayu dan bangku panjang"
+ },
+ "scene-04.webp": {
+  "cup": [
+   0.525,
+   0.821
+  ],
+  "lamp": [
+   0.315,
+   0.569
+  ],
+  "setting": "ruang latihan orkes melayu, rak piring enamel dan teko aluminium"
+ },
+ "scene-05.webp": {
+  "cup": [
+   0.438,
+   0.899
+  ],
+  "lamp": [
+   0.773,
+   0.702
+  ],
+  "setting": "toko alat musik jadul, gerobak kayu dan bangku panjang"
+ },
+ "scene-06.webp": {
+  "cup": [
+   0.462,
+   0.805
+  ],
+  "lamp": [
+   0.666,
+   0.644
+  ],
+  "setting": "rumah makan padang jadul, anyaman bambu dan tikar pandan"
+ },
+ "scene-07.webp": {
+  "cup": [
+   0.245,
+   0.877
+  ],
+  "lamp": [
+   0.79,
+   0.732
+  ],
+  "setting": "koperasi desa, lampu gantung kaca dan kipas angin besi"
+ },
+ "scene-08.webp": {
+  "cup": [
+   0.567,
+   0.867
+  ],
+  "lamp": [
+   0.772,
+   0.701
+  ],
+  "setting": "gudang kopi, keranjang belanja dan timbangan kuningan"
+ },
+ "scene-09.webp": {
+  "cup": [
+   0.322,
+   0.863
+  ],
+  "lamp": [
+   0.772,
+   0.687
+  ],
+  "setting": "warung bakso gerobak, rak piring enamel dan teko aluminium"
+ },
+ "scene-10.webp": {
+  "cup": [
+   0.271,
+   0.854
+  ],
+  "lamp": [
+   0.652,
+   0.637
+  ],
+  "setting": "bengkel sepeda, papan catur dan kartu domino di meja"
+ },
+ "scene-11.webp": {
+  "cup": [
+   0.381,
+   0.878
+  ],
+  "lamp": [
+   0.673,
+   0.758
+  ],
+  "setting": "toko piringan hitam, lampu gantung kaca dan kipas angin besi"
+ },
+ "scene-12.webp": {
+  "cup": [
+   0.448,
+   0.835
+  ],
+  "lamp": [
+   0.658,
+   0.695
+  ],
+  "setting": "ruang arsip kelurahan, gitar akustik bersandar di dinding"
+ },
+ "scene-13.webp": {
+  "cup": [
+   0.47,
+   0.882
+  ],
+  "lamp": [
+   0.162,
+   0.64
+  ],
+  "setting": "pabrik tahu desa, gerobak kayu dan bangku panjang"
+ },
+ "scene-14.webp": {
+  "cup": [
+   0.414,
+   0.848
+  ],
+  "lamp": [
+   0.619,
+   0.696
+  ],
+  "setting": "gudang kopi, kalender dinding dan poster film lawas tanpa teks terbaca"
+ },
+ "scene-15.webp": {
+  "cup": [
+   0.456,
+   0.87
+  ],
+  "lamp": [
+   0.633,
+   0.61
+  ],
+  "setting": "perpustakaan desa, keranjang belanja dan timbangan kuningan"
+ }
+}
