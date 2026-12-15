@@ -1,0 +1,167 @@
+{
+ "scene-01.webp": {
+  "cup": [
+   0.378,
+   0.862
+  ],
+  "lamp": [
+   0.721,
+   0.711
+  ],
+  "setting": "rumah makan padang jadul, gitar akustik bersandar di dinding"
+ },
+ "scene-02.webp": {
+  "cup": [
+   0.563,
+   0.9
+  ],
+  "lamp": [
+   0.836,
+   0.684
+  ],
+  "setting": "pos ronda malam, keranjang belanja dan timbangan kuningan"
+ },
+ "scene-03.webp": {
+  "cup": [
+   0.463,
+   0.89
+  ],
+  "lamp": [
+   0.641,
+   0.717
+  ],
+  "setting": "balai desa, lemari kayu jati dan cermin oval"
+ },
+ "scene-04.webp": {
+  "cup": [
+   0.492,
+   0.856
+  ],
+  "lamp": [
+   0.692,
+   0.682
+  ],
+  "setting": "bengkel jahit, anyaman bambu dan tikar pandan"
+ },
+ "scene-05.webp": {
+  "cup": [
+   0.507,
+   0.876
+  ],
+  "lamp": [
+   0.653,
+   0.733
+  ],
+  "setting": "perpustakaan desa, mesin jahit manual dan gulungan kain"
+ },
+ "scene-06.webp": {
+  "cup": [
+   0.516,
+   0.857
+  ],
+  "lamp": [
+   0.778,
+   0.636
+  ],
+  "setting": "balai desa, mesin jahit manual dan gulungan kain"
+ },
+ "scene-07.webp": {
+  "cup": [
+   0.415,
+   0.885
+  ],
+  "lamp": [
+   0.622,
+   0.718
+  ],
+  "setting": "sanggar tari desa, mesin jahit manual dan gulungan kain"
+ },
+ "scene-08.webp": {
+  "cup": [
+   0.52,
+   0.858
+  ],
+  "lamp": [
+   0.782,
+   0.693
+  ],
+  "setting": "pos kamling, lemari kayu jati dan cermin oval"
+ },
+ "scene-09.webp": {
+  "cup": [
+   0.393,
+   0.866
+  ],
+  "lamp": [
+   0.754,
+   0.632
+  ],
+  "setting": "studio foto jadul, lemari kayu jati dan cermin oval"
+ },
+ "scene-10.webp": {
+  "cup": [
+   0.469,
+   0.81
+  ],
+  "lamp": [
+   0.717,
+   0.683
+  ],
+  "setting": "toko kain batik, anyaman bambu dan tikar pandan"
+ },
+ "scene-11.webp": {
+  "cup": [
+   0.497,
+   0.846
+  ],
+  "lamp": [
+   0.725,
+   0.663
+  ],
+  "setting": "asrama guru desa, gitar akustik bersandar di dinding"
+ },
+ "scene-12.webp": {
+  "cup": [
+   0.5,
+   0.862
+  ],
+  "lamp": [
+   0.724,
+   0.713
+  ],
+  "setting": "kedai teh jadul, lemari kayu jati dan cermin oval"
+ },
+ "scene-13.webp": {
+  "cup": [
+   0.317,
+   0.868
+  ],
+  "lamp": [
+   0.827,
+   0.625
+  ],
+  "setting": "kedai soto lamongan, gerobak kayu dan bangku panjang"
+ },
+ "scene-14.webp": {
+  "cup": [
+   0.44,
+   0.859
+  ],
+  "lamp": [
+   0.693,
+   0.726
+  ],
+  "setting": "rumah makan padang jadul, keranjang belanja dan timbangan kuningan"
+ },
+ "scene-15.webp": {
+  "cup": [
+   0.47,
+   0.865
+  ],
+  "lamp": [
+   0.804,
+   0.685
+  ],
+  "setting": "ruang tamu rumah kayu, gerobak kayu dan bangku panjang"
+ }
+}
