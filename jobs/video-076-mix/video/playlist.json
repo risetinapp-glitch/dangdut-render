@@ -1,0 +1,113 @@
+{
+ "video": "076",
+ "artist": "Campuran",
+ "slug": "mix",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Cinta Pertama",
+   "artist": "Ida Laila",
+   "drive_file_id": "1kHI4shi3xHS6PNCTM4OKYzNMGPShVZJV",
+   "drive_file_name": "Ida Laila - Cinta Pertama.mp3"
+  },
+  {
+   "track": 2,
+   "title": "Sakit Hati",
+   "artist": "Meggy Z",
+   "drive_file_id": "1Mm2D-A97PNaumJ0zBiIAhMMzBXvlhdfI",
+   "drive_file_name": "Meggy Z - Sakit Hati.mp3"
+  },
+  {
+   "track": 3,
+   "title": "Pengabdi Seni",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1i4Cl7MktvfZU0Bu4fm0fWX7rcGBxToxl",
+   "drive_file_name": "A. Rafiq - Pengabdi Seni.mp3"
+  },
+  {
+   "track": 4,
+   "title": "Gadis Melayu",
+   "artist": "Achmad Albar",
+   "drive_file_id": "1i-G-4Hao0MuHsE8UDS4uLyEHXIwwjvK9",
+   "drive_file_name": "Achmad Albar - Gadis Melayu.mp3"
+  },
+  {
+   "track": 5,
+   "title": "Rindu Tapi Angkuh",
+   "artist": "Mega Mustika",
+   "drive_file_id": "1hY8tYnxGl_JGXpfMIQ8yDOEMKVqKLtPF",
+   "drive_file_name": "Mega Mustika - Rindu Tapi Angkuh.mp3"
+  },
+  {
+   "track": 6,
+   "title": "Termenung",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1SRuXwCsS7J5uE8yMUJq64cqZNoB3V05F",
+   "drive_file_name": "A. Rafiq - Termenung.mp3"
+  },
+  {
+   "track": 7,
+   "title": "Kabut Penantian",
+   "artist": "Ida Laila",
+   "drive_file_id": "1ax5MDALJXWWqfyTO32IJ4xO25nT3XVt0",
+   "drive_file_name": "Ida Laila - Kabut Penantian.mp3"
+  },
+  {
+   "track": 8,
+   "title": "Jacky",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1UZglamECTF7YLnceLxZOYywa8CNZJIoY",
+   "drive_file_name": "Rita Sugiarto - Jacky.mp3"
+  },
+  {
+   "track": 9,
+   "title": "Senandung Rembulan",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1yeaibvSo0p6wio8bXbpAjqbccZR8HZkr",
+   "drive_file_name": "Evie Tamala - Senandung Rembulan.mp3"
+  },
+  {
+   "track": 10,
+   "title": "Gubuk Bambu",
+   "artist": "Meggy Z",
+   "drive_file_id": "11Mq_U4gAShawJjsZkFCOiNw0_GgqWAs-",
+   "drive_file_name": "Meggy Z - Gubuk Bambu.mp3"
+  },
+  {
+   "track": 11,
+   "title": "Anchor Pessena Telor",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1rQLWeQwkOVifK4KvvHDjIqncIiL3_Q7_",
+   "drive_file_name": "Imam S Arifin - Anchor Pessena Telor.mp3"
+  },
+  {
+   "track": 12,
+   "title": "Bis Kota",
+   "artist": "Achmad Albar",
+   "drive_file_id": "1lGYTKy38Pai5U4TySODeheD0YWPFxzkh",
+   "drive_file_name": "Achmad Albar - Bis Kota.mp3"
+  },
+  {
+   "track": 13,
+   "title": "Marahmu Deritaku",
+   "artist": "Mansyur S",
+   "drive_file_id": "1MZr2ukdgRVjiagR9VjiJ0IDT7CtX31vc",
+   "drive_file_name": "Mansyur S - Marahmu Deritaku.mp3"
+  },
+  {
+   "track": 14,
+   "title": "Judi",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "18HCFLPVpSAkKvDXCucs7_ybrUL-OZQeU",
+   "drive_file_name": "Rhoma Irama - Judi.mp3"
+  },
+  {
+   "track": 15,
+   "title": "Suka Berakhir Duka",
+   "artist": "Mega Mustika",
+   "drive_file_id": "1VMNyS2T-T17Y63IhTUjZtTTXm7fedJB1",
+   "drive_file_name": "Mega Mustika - Suka Berakhir Duka.mp3"
+  }
+ ]
+}
