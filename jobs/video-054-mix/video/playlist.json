@@ -1,0 +1,143 @@
+{
+ "video": "054",
+ "artist": "Campuran",
+ "slug": "mix",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "You",
+   "artist": "Meggy Z",
+   "drive_file_id": "1mcLyrNX33eC8V5dNzbgNnEMv9wmmYwxL",
+   "drive_file_name": "Meggy Z - You.mp3",
+   "duration_s": 345.783,
+   "start_s": 0
+  },
+  {
+   "track": 2,
+   "title": "Khana (Koplo Version)",
+   "artist": "Mansyur S",
+   "drive_file_id": "16p-xeBLb0vOsF2OiiuREb0Zsy6dFh1eV",
+   "drive_file_name": "Mansyur S - Khana (Koplo Version).mp3",
+   "duration_s": 233.496,
+   "start_s": 343.78
+  },
+  {
+   "track": 3,
+   "title": "Terajana",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "1K8E_LXLr1Yp7VhfkEIdWzsShDQQS-gHU",
+   "drive_file_name": "Rhoma Irama - Terajana.mp3",
+   "duration_s": 188.5,
+   "start_s": 575.28
+  },
+  {
+   "track": 4,
+   "title": "Hitam Manis",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1q5Gv_FyurC0WPsjWcpNjkc2FFBJ1v7_l",
+   "drive_file_name": "Imam S Arifin - Hitam Manis.mp3",
+   "duration_s": 307.061,
+   "start_s": 761.78
+  },
+  {
+   "track": 5,
+   "title": "Tangis Dan Tawa",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1gTPYng_cogQt5MnYw3cfWhqM30JWdXKb",
+   "drive_file_name": "Evie Tamala - Tangis Dan Tawa.mp3",
+   "duration_s": 333.48,
+   "start_s": 1066.84
+  },
+  {
+   "track": 6,
+   "title": "Cinta Remaja",
+   "artist": "Mega Mustika",
+   "drive_file_id": "11apxeKan2FaUUknL-JSwyf2yYMIwLyZv",
+   "drive_file_name": "Mega Mustika - Cinta Remaja.mp3",
+   "duration_s": 272.091,
+   "start_s": 1398.32
+  },
+  {
+   "track": 7,
+   "title": "Abang Kumis",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1b-kbSIUGtIo0LL1-9-fOzJCQdZ60dUe4",
+   "drive_file_name": "Rita Sugiarto - Abang Kumis.mp3",
+   "duration_s": 324.081,
+   "start_s": 1668.41
+  },
+  {
+   "track": 8,
+   "title": "Harapan Hampa",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1XCeRJAbrXJJObYI-XXSJfKySb1QGX_tE",
+   "drive_file_name": "A. Rafiq - Harapan Hampa.mp3",
+   "duration_s": 178.051,
+   "start_s": 1990.49
+  },
+  {
+   "track": 9,
+   "title": "Aku Bahagia (feat. Elvy Sukaesih)",
+   "artist": "Achmad Albar",
+   "drive_file_id": "1rJIHi7BlgZ0sX2LThDBvTFE_qKCWnxQe",
+   "drive_file_name": "Achmad Albar - Aku Bahagia (feat. Elvy Sukaesih).mp3",
+   "duration_s": 315.025,
+   "start_s": 2166.54
+  },
+  {
+   "track": 10,
+   "title": "Senyum Dan Air Mata",
+   "artist": "Meggy Z",
+   "drive_file_id": "1XofRinL-Hxz8---FetpkGvkBuxVKYtN7",
+   "drive_file_name": "Meggy Z - Senyum Dan Air Mata.mp3",
+   "duration_s": 268.008,
+   "start_s": 2479.57
+  },
+  {
+   "track": 11,
+   "title": "Kata Hati",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1TLqv8Y-8sVngNTcIIAAbvxaX19lAUxXr",
+   "drive_file_name": "Evie Tamala - Kata Hati.mp3",
+   "duration_s": 304.992,
+   "start_s": 2745.58
+  },
+  {
+   "track": 12,
+   "title": "Kuminta Maafmu",
+   "artist": "Mansyur S",
+   "drive_file_id": "1joY9vrLc5MEPikCXF0h1zHqMIYg3-s6E",
+   "drive_file_name": "Mansyur S - Kuminta Maafmu.mp3",
+   "duration_s": 285.504,
+   "start_s": 3048.57
+  },
+  {
+   "track": 13,
+   "title": "Bawalah Aku Kasih",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "12vyra3HnIa8RTy2Olw04Ahg3TsriuvSu",
+   "drive_file_name": "Imam S Arifin - Bawalah Aku Kasih.mp3",
+   "duration_s": 385.306,
+   "start_s": 3332.07
+  },
+  {
+   "track": 14,
+   "title": "Senandung Rindu (feat. Noer Halimah)",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "1OGb7DjuoyMIX-9DOhFNxNHKLxG1hWp8c",
+   "drive_file_name": "Rhoma Irama - Senandung Rindu (feat. Noer Halimah).mp3",
+   "duration_s": 325.512,
+   "start_s": 3715.38
+  },
+  {
+   "track": 15,
+   "title": "Ibu Tiri",
+   "artist": "Ida Laila",
+   "drive_file_id": "1BYXtRlKxVffd7Rlgac2IKbg71SWCaO2g",
+   "drive_file_name": "Ida Laila - Ibu Tiri.mp3",
+   "duration_s": 160.875,
+   "start_s": 4038.89
+  }
+ ]
+}
