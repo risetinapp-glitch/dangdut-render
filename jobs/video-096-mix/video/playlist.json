@@ -1,0 +1,113 @@
+{
+ "video": "096",
+ "artist": "Campuran",
+ "slug": "mix",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Nada-Nada Cinta",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1KpI0p4RCTTCIchiezYpyx3LcqBZMRQJF",
+   "drive_file_name": "Evie Tamala - Nada-Nada Cinta.mp3"
+  },
+  {
+   "track": 2,
+   "title": "Siksa Kubur (Versi 2)",
+   "artist": "Ida Laila",
+   "drive_file_id": "1cSeTG-Z_hdiwQLIRftY8hin5EgXAzcrD",
+   "drive_file_name": "Ida Laila - Siksa Kubur (Versi 2).mp3"
+  },
+  {
+   "track": 3,
+   "title": "Cantik 2",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1om9Oo5D-gBTPDWcmlObY0zCc0SSOqMKy",
+   "drive_file_name": "A. Rafiq - Cantik 2.mp3"
+  },
+  {
+   "track": 4,
+   "title": "Bunga Idaman",
+   "artist": "Achmad Albar",
+   "drive_file_id": "1VLqtNGOPJOe6PUa1hin7a2eDtPJrvxHS",
+   "drive_file_name": "Achmad Albar - Bunga Idaman.mp3"
+  },
+  {
+   "track": 5,
+   "title": "Menyesal",
+   "artist": "Mansyur S",
+   "drive_file_id": "1ir_jGSKyw0eAGq6f7NCDFQ5BBeme-NNZ",
+   "drive_file_name": "Mansyur S - Menyesal.mp3"
+  },
+  {
+   "track": 6,
+   "title": "Rindu Tapi Angkuh",
+   "artist": "Mega Mustika",
+   "drive_file_id": "1hY8tYnxGl_JGXpfMIQ8yDOEMKVqKLtPF",
+   "drive_file_name": "Mega Mustika - Rindu Tapi Angkuh.mp3"
+  },
+  {
+   "track": 7,
+   "title": "Pesan Perpisahan",
+   "artist": "Mansyur S",
+   "drive_file_id": "1BYryjdXX0ah9W96SoSubOrXUVZkrIY_y",
+   "drive_file_name": "Mansyur S - Pesan Perpisahan.mp3"
+  },
+  {
+   "track": 8,
+   "title": "Bawalah Aku Kasih",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "12vyra3HnIa8RTy2Olw04Ahg3TsriuvSu",
+   "drive_file_name": "Imam S Arifin - Bawalah Aku Kasih.mp3"
+  },
+  {
+   "track": 9,
+   "title": "Sandiwara",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1mXaVOaAla0xTk_R-batxZCKCsnFtIxx8",
+   "drive_file_name": "A. Rafiq - Sandiwara.mp3"
+  },
+  {
+   "track": 10,
+   "title": "Zakia",
+   "artist": "Achmad Albar",
+   "drive_file_id": "1tJIdT3obweVgyg7YCbczWLSIK0yPPuHX",
+   "drive_file_name": "Achmad Albar - Zakia.mp3"
+  },
+  {
+   "track": 11,
+   "title": "Si Kecil",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1O1kAC-ptCA4nqblnl_-yHANgYcar_eGA",
+   "drive_file_name": "Rita Sugiarto - Si Kecil.mp3"
+  },
+  {
+   "track": 12,
+   "title": "Setetes Air Hina",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "1LFDD4X_l28OPWzrV_8AH1q26Gh9l1582",
+   "drive_file_name": "Rhoma Irama - Setetes Air Hina.mp3"
+  },
+  {
+   "track": 13,
+   "title": "Terlanjur Basah",
+   "artist": "Meggy Z",
+   "drive_file_id": "1rMhp7w-2XAEQLwB7dPZNOIifGIEovGul",
+   "drive_file_name": "Meggy Z - Terlanjur Basah.mp3"
+  },
+  {
+   "track": 14,
+   "title": "Selendang Biru",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1n_I1jvc7exnvVMnVHRrYDhIMMx06k2a2",
+   "drive_file_name": "Evie Tamala - Selendang Biru.mp3"
+  },
+  {
+   "track": 15,
+   "title": "Maafkanlah",
+   "artist": "Ida Laila",
+   "drive_file_id": "1SSI16V-RSmWWE6w6KaKEX5zDRV38VsJR",
+   "drive_file_name": "Ida Laila - Maafkanlah.mp3"
+  }
+ ]
+}
