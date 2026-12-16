@@ -1,0 +1,145 @@
+{
+ "scene-01.webp": {
+  "cup": [
+   0.454,
+   0.796
+  ],
+  "lamp": [
+   0.784,
+   0.64
+  ],
+  "setting": "warung mie tek-tek, mesin jahit manual dan gulungan kain, jendela kaca patri buram di belakang"
+ },
+ "scene-02.webp": {
+  "cup": [
+   0.56,
+   0.866
+  ],
+  "lamp": [
+   0.052,
+   0.545
+  ],
+  "setting": "kantor pos desa, rak piring enamel dan teko aluminium, jendela lengkung jadul di dinding bata"
+ },
+ "scene-03.webp": {
+  "cup": [
+   0.905,
+   0.733
+  ],
+  "lamp": [
+   0.267,
+   0.686
+  ],
+  "setting": "klinik desa, sepeda onthel di sudut ruangan, jendela panel kayu dengan tirai renda"
+ },
+ "scene-04.webp": {
+  "cup": [
+   0.362,
+   0.843
+  ],
+  "lamp": [
+   0.764,
+   0.613
+  ],
+  "setting": "kedai teh jadul, jemuran kain batik di tali dalam ruangan, jendela tinggi berjeruji besi tipis"
+ },
+ "scene-05.webp": {
+  "cup": [
+   0.512,
+   0.867
+  ],
+  "lamp": [
+   0.855,
+   0.628
+  ],
+  "setting": "stasiun radio amatir, rak botol jamu dan lumpang batu, jendela lebar menghadap gang kampung"
+ },
+ "scene-06.webp": {
+  "cup": [
+   0.706,
+   0.857
+  ],
+  "lamp": [
+   0.257,
+   0.682
+  ],
+  "setting": "sanggar tari desa, kalender dinding dan poster film lawas tanpa teks terbaca, jendela lengkung jadul di dinding bata"
+ },
+ "scene-07.webp": {
+  "cup": [
+   0.31,
+   0.901
+  ],
+  "lamp": [
+   0.914,
+   0.644
+  ],
+  "setting": "dapur kue tradisional, buku catatan tebal dan tinta celup, jendela lebar menghadap gang kampung"
+ },
+ "scene-08.webp": {
+  "cup": [
+   0.467,
+   0.852
+  ],
+  "lamp": [
+   0.057,
+   0.642
+  ],
+  "setting": "warung mie tek-tek, kompor minyak tanah dan panci enamel, jendela kayu besar di dinding belakang"
+ },
+ "scene-09.webp": {
+  "cup": [
+   0.834,
+   0.813
+  ],
+  "lamp": [
+   0.072,
+   0.681
+  ],
+  "setting": "teras rumah panggung, kalender dinding dan poster film lawas tanpa teks terbaca, jendela lebar menghadap gang kampung"
+ },
+ "scene-10.webp": {
+  "cup": [
+   0.243,
+   0.843
+  ],
+  "lamp": [
+   0.843,
+   0.723
+  ],
+  "setting": "pondok pesantren dapur umum, payung hitam dan jas hujan tergantung, dua jendela sempit berbingkai kayu"
+ },
+ "scene-11.webp": {
+  "cup": [
+   0.541,
+   0.811
+  ],
+  "lamp": [
+   0.102,
+   0.693
+  ],
+  "setting": "rumah petani tembakau, lampu gantung kaca dan kipas angin besi, jendela tinggi berjeruji besi tipis"
+ },
+ "scene-12.webp": {
+  "cup": [
+   0.632,
+   0.902
+  ],
+  "lamp": [
+   0.31,
+   0.696
+  ],
+  "setting": "studio foto jadul, lemari kayu jati dan cermin oval, jendela lebar menghadap gang kampung"
+ },
+ "scene-13.webp": {
+  "cup": [
+   0.224,
+   0.801
+  ],
+  "lamp": [
+   0.894,
+   0.52
+  ],
+  "setting": "perpustakaan desa, anyaman bambu dan tikar pandan, jendela kaca patri buram di belakang"
+ }
+}
