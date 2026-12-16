@@ -1,0 +1,113 @@
+{
+ "video": "100",
+ "artist": "Campuran",
+ "slug": "mix",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Mumpung Masih Bujang",
+   "artist": "Ida Laila",
+   "drive_file_id": "16YTsJgqvysRDWIGE1HMZp2-pfSA2W8Sq",
+   "drive_file_name": "Ida Laila - Mumpung Masih Bujang.mp3"
+  },
+  {
+   "track": 2,
+   "title": "Bulan",
+   "artist": "Mega Mustika",
+   "drive_file_id": "10Y-k-usJrZIioJ5_uYr40WEsNzOS1K05",
+   "drive_file_name": "Mega Mustika - Bulan.mp3"
+  },
+  {
+   "track": 3,
+   "title": "Sakit Hati",
+   "artist": "Meggy Z",
+   "drive_file_id": "1Mm2D-A97PNaumJ0zBiIAhMMzBXvlhdfI",
+   "drive_file_name": "Meggy Z - Sakit Hati.mp3"
+  },
+  {
+   "track": 4,
+   "title": "Bis Kota",
+   "artist": "Achmad Albar",
+   "drive_file_id": "1lGYTKy38Pai5U4TySODeheD0YWPFxzkh",
+   "drive_file_name": "Achmad Albar - Bis Kota.mp3"
+  },
+  {
+   "track": 5,
+   "title": "Putus Putus Lagi",
+   "artist": "Mansyur S",
+   "drive_file_id": "1Xpm9QGvrhwElVyGL0DVd40HZpHIoOc2Z",
+   "drive_file_name": "Mansyur S - Putus Putus Lagi.mp3"
+  },
+  {
+   "track": 6,
+   "title": "Mengalah",
+   "artist": "Mega Mustika",
+   "drive_file_id": "1l6px4NYXe790nb5aj48kn0o-yrQTMtGk",
+   "drive_file_name": "Mega Mustika - Mengalah.mp3"
+  },
+  {
+   "track": 7,
+   "title": "Lepas Ditangan",
+   "artist": "Mansyur S",
+   "drive_file_id": "1rinMtYdd7EUu2-tOz558mcOBO3IbdSQT",
+   "drive_file_name": "Mansyur S - Lepas Ditangan.mp3"
+  },
+  {
+   "track": 8,
+   "title": "Senandung Rembulan",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1sohAGRcYj8I9hkMypCSLZdhaZbW_aT_Y",
+   "drive_file_name": "Imam S Arifin - Senandung Rembulan.mp3"
+  },
+  {
+   "track": 9,
+   "title": "Hari Jumat",
+   "artist": "Ida Laila",
+   "drive_file_id": "1HxqzByyjcvuVWN750QHcnvgQ73mOj6AL",
+   "drive_file_name": "Ida Laila - Hari Jumat.mp3"
+  },
+  {
+   "track": 10,
+   "title": "Gubuk Bambu",
+   "artist": "Meggy Z",
+   "drive_file_id": "11Mq_U4gAShawJjsZkFCOiNw0_GgqWAs-",
+   "drive_file_name": "Meggy Z - Gubuk Bambu.mp3"
+  },
+  {
+   "track": 11,
+   "title": "Aduh Sayang",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1c1sEL3ABprUkuk_FKw4z1HSqwlz92y9z",
+   "drive_file_name": "Evie Tamala - Aduh Sayang.mp3"
+  },
+  {
+   "track": 12,
+   "title": "Iming Iming",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1bHZwXoJESLiPs7EFa9Qe-b1nU3FmPDl-",
+   "drive_file_name": "Rita Sugiarto - Iming Iming.mp3"
+  },
+  {
+   "track": 13,
+   "title": "Tercantik di Dunia",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1UObTGt5auBQBPKtgHhZps2mykX9mNLFJ",
+   "drive_file_name": "A. Rafiq - Tercantik di Dunia.mp3"
+  },
+  {
+   "track": 14,
+   "title": "Ani",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "1BaSUwaTHyU3zGqnDdv57XezNhsWFLPat",
+   "drive_file_name": "Rhoma Irama - Ani.mp3"
+  },
+  {
+   "track": 15,
+   "title": "Jangan Tunggu Lama-Lama",
+   "artist": "Achmad Albar",
+   "drive_file_id": "18LcUEf41OmKC2n5OVuxthCtTmGMQzdOU",
+   "drive_file_name": "Achmad Albar - Jangan Tunggu Lama-Lama.mp3"
+  }
+ ]
+}
