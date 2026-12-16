@@ -1,0 +1,155 @@
+{
+ "scene-01.webp": {
+  "cup": [
+   0.151,
+   0.84
+  ],
+  "lamp": [
+   0.898,
+   0.696
+  ],
+  "setting": "teras rumah panggung, anyaman bambu dan tikar pandan, jendela lengkung jadul di dinding bata"
+ },
+ "scene-02.webp": {
+  "cup": [
+   0.473,
+   0.862
+  ],
+  "lamp": [
+   0.105,
+   0.699
+  ],
+  "setting": "warung kopi pelabuhan, payung hitam dan jas hujan tergantung, jendela lengkung jadul di dinding bata"
+ },
+ "scene-03.webp": {
+  "cup": null,
+  "lamp": [
+   0.052,
+   0.454
+  ],
+  "setting": "rumah penjaga mercusuar, lampu gantung kaca dan kipas angin besi, jendela panel kayu dengan tirai renda"
+ },
+ "scene-04.webp": {
+  "cup": [
+   0.174,
+   0.861
+  ],
+  "lamp": [
+   0.888,
+   0.743
+  ],
+  "setting": "pangkas rambut jadul, payung hitam dan jas hujan tergantung, jendela lebar berbingkai hijau tua"
+ },
+ "scene-05.webp": {
+  "cup": [
+   0.539,
+   0.833
+  ],
+  "lamp": [
+   0.95,
+   0.793
+  ],
+  "setting": "rumah petani tembakau, radio tabung dan jam dinding kayu, jendela lebar menghadap gang kampung"
+ },
+ "scene-06.webp": {
+  "cup": null,
+  "lamp": [
+   0.063,
+   0.603
+  ],
+  "setting": "pabrik tahu desa, payung hitam dan jas hujan tergantung, jendela lebar berbingkai hijau tua"
+ },
+ "scene-07.webp": {
+  "cup": [
+   0.221,
+   0.821
+  ],
+  "lamp": [
+   0.874,
+   0.665
+  ],
+  "setting": "kedai kopi pasar malam, sepeda onthel di sudut ruangan, jendela geser kayu di belakang meja"
+ },
+ "scene-08.webp": {
+  "cup": null,
+  "lamp": [
+   0.062,
+   0.613
+  ],
+  "setting": "kedai kopi pasar malam, kursi rotan dan meja marmer, jendela lengkung jadul di dinding bata"
+ },
+ "scene-09.webp": {
+  "cup": [
+   0.757,
+   0.772
+  ],
+  "lamp": [
+   0.065,
+   0.648
+  ],
+  "setting": "kantor pos desa, stoples kaca berisi kerupuk, jendela lebar menghadap gang kampung"
+ },
+ "scene-10.webp": {
+  "cup": [
+   0.293,
+   0.881
+  ],
+  "lamp": [
+   0.907,
+   0.687
+  ],
+  "setting": "kedai teh jadul, payung hitam dan jas hujan tergantung, jendela bundar kecil di dinding atas"
+ },
+ "scene-11.webp": {
+  "cup": [
+   0.524,
+   0.825
+  ],
+  "lamp": [
+   0.923,
+   0.624
+  ],
+  "setting": "ruang tunggu stasiun kecil, kompor minyak tanah dan panci enamel, dua jendela sempit berbingkai kayu"
+ },
+ "scene-12.webp": {
+  "cup": null,
+  "lamp": [
+   0.078,
+   0.458
+  ],
+  "setting": "pos jaga irigasi, kursi rotan dan meja marmer, jendela lebar menghadap gang kampung"
+ },
+ "scene-13.webp": {
+  "cup": [
+   0.126,
+   0.805
+  ],
+  "lamp": [
+   0.949,
+   0.622
+  ],
+  "setting": "kedai soto lamongan, lemari kayu jati dan cermin oval, dua jendela sempit berbingkai kayu"
+ },
+ "scene-14.webp": {
+  "cup": [
+   0.392,
+   0.894
+  ],
+  "lamp": [
+   0.124,
+   0.672
+  ],
+  "setting": "ruang arsip kelurahan, stoples kaca berisi kerupuk, jendela bundar kecil di dinding atas"
+ },
+ "scene-15.webp": {
+  "cup": [
+   0.646,
+   0.838
+  ],
+  "lamp": [
+   0.278,
+   0.799
+  ],
+  "setting": "bengkel radio dan TV, kursi rotan dan meja marmer, jendela geser kayu di belakang meja"
+ }
+}
