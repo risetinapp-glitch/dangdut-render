@@ -1,0 +1,143 @@
+{
+ "video": "074",
+ "artist": "Campuran",
+ "slug": "mix",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Pertemuan",
+   "artist": "Achmad Albar",
+   "drive_file_id": "1Z2uSiM52apEjjx0GizOdAf_w2vrPzR-6",
+   "drive_file_name": "Achmad Albar - Pertemuan.mp3",
+   "duration_s": 266.496,
+   "start_s": 0
+  },
+  {
+   "track": 2,
+   "title": "Serigala Berbulu Domba",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1Bv2eIEYwCtu-n-FnTqB9V8R2Fh1RmKEZ",
+   "drive_file_name": "Rita Sugiarto - Serigala Berbulu Domba.mp3",
+   "duration_s": 387.0,
+   "start_s": 264.5
+  },
+  {
+   "track": 3,
+   "title": "Mentari Jingga",
+   "artist": "Mega Mustika",
+   "drive_file_id": "1RD9nS-j1pVAEmc97jDNOmPADayun7DYo",
+   "drive_file_name": "Mega Mustika - Mentari Jingga.mp3",
+   "duration_s": 348.003,
+   "start_s": 649.5
+  },
+  {
+   "track": 4,
+   "title": "Ditinggal Mentah Mentah",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1JOUziGNur5tRl0muSCBqacjLqhHrTvCB",
+   "drive_file_name": "Imam S Arifin - Ditinggal Mentah Mentah.mp3",
+   "duration_s": 302.115,
+   "start_s": 995.5
+  },
+  {
+   "track": 5,
+   "title": "Surat Terakhir",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "1ccdBMSjrUtrkfluHB2PzDGk_w2IlwZb9",
+   "drive_file_name": "Rhoma Irama - Surat Terakhir.mp3",
+   "duration_s": 331.008,
+   "start_s": 1295.61
+  },
+  {
+   "track": 6,
+   "title": "Yang Tersayang",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1LQmFeFIRWRGFUqip88gy5R3Zd8OPhWwX",
+   "drive_file_name": "Imam S Arifin - Yang Tersayang.mp3",
+   "duration_s": 386.22,
+   "start_s": 1624.62
+  },
+  {
+   "track": 7,
+   "title": "Fatamorgana",
+   "artist": "Mega Mustika",
+   "drive_file_id": "1CZ2UVYTeCSNHr6FZIowmQN_KteI5N-Su",
+   "drive_file_name": "Mega Mustika - Fatamorgana.mp3",
+   "duration_s": 295.776,
+   "start_s": 2008.84
+  },
+  {
+   "track": 8,
+   "title": "Begadang",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "1ar9KoDOgKjbZoTLCN2F2NOH0HlOuNfA7",
+   "drive_file_name": "Rhoma Irama - Begadang.mp3",
+   "duration_s": 187.594,
+   "start_s": 2302.62
+  },
+  {
+   "track": 9,
+   "title": "Cinta Parabola",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1y8_dXHwKjKwxTSpHB49xBc8Q_Tqv26dI",
+   "drive_file_name": "Evie Tamala - Cinta Parabola.mp3",
+   "duration_s": 277.664,
+   "start_s": 2488.21
+  },
+  {
+   "track": 10,
+   "title": "Milikku",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1pIGJU_5nMw---WeY-Ov_11xd3El5GO3b",
+   "drive_file_name": "A. Rafiq - Milikku.mp3",
+   "duration_s": 241.008,
+   "start_s": 2763.88
+  },
+  {
+   "track": 11,
+   "title": "Aku Orang Tak Punya",
+   "artist": "Meggy Z",
+   "drive_file_id": "13U44gVn5HBOa-Ey-qDkzRgfYyy-ynnSZ",
+   "drive_file_name": "Meggy Z - Aku Orang Tak Punya.mp3",
+   "duration_s": 251.716,
+   "start_s": 3002.88
+  },
+  {
+   "track": 12,
+   "title": "Cinta Berawan",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1-wrGD-KrjneNyDSDtnOapPvXgqiUeIzH",
+   "drive_file_name": "Rita Sugiarto - Cinta Berawan.mp3",
+   "duration_s": 297.012,
+   "start_s": 3252.6
+  },
+  {
+   "track": 13,
+   "title": "Marlina",
+   "artist": "Achmad Albar",
+   "drive_file_id": "15jtnY6knpMgwq0aeBj7R30x1op3rTYE2",
+   "drive_file_name": "Achmad Albar - Marlina.mp3",
+   "duration_s": 272.016,
+   "start_s": 3547.61
+  },
+  {
+   "track": 14,
+   "title": "Kau Anak Siapa",
+   "artist": "Ida Laila",
+   "drive_file_id": "1XIEJcOCBZU7wKCsFe8W0nxn0hcyaWBkI",
+   "drive_file_name": "Ida Laila - Kau Anak Siapa.mp3",
+   "duration_s": 286.939,
+   "start_s": 3817.63
+  },
+  {
+   "track": 15,
+   "title": "Zubaedah",
+   "artist": "Mansyur S",
+   "drive_file_id": "1CpzwqmoyBhx6DINYDsyK9BsOMdW0cmeB",
+   "drive_file_name": "Mansyur S - Zubaedah.mp3",
+   "duration_s": 344.529,
+   "start_s": 4102.57
+  }
+ ]
+}
