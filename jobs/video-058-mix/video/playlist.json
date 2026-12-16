@@ -1,0 +1,143 @@
+{
+ "video": "058",
+ "artist": "Campuran",
+ "slug": "mix",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Ciuman Pertama",
+   "artist": "Ida Laila",
+   "drive_file_id": "1ZVXciczzDAAz5D5IglUfJ30VSgk7B_3O",
+   "drive_file_name": "Ida Laila - Ciuman Pertama.mp3",
+   "duration_s": 209.058,
+   "start_s": 0
+  },
+  {
+   "track": 2,
+   "title": "Dasi dan Gincu (feat. Riza Umami)",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "14C4OBCPVQbaXWC0ZBoqSUWsYMiDOUoDV",
+   "drive_file_name": "Rhoma Irama - Dasi dan Gincu (feat. Riza Umami).mp3",
+   "duration_s": 328.255,
+   "start_s": 207.06
+  },
+  {
+   "track": 3,
+   "title": "Jandaku",
+   "artist": "Mansyur S",
+   "drive_file_id": "1AE0cucPJTgA87p9xLy01YNno6NFAcoCt",
+   "drive_file_name": "Mansyur S - Jandaku.mp3",
+   "duration_s": 325.486,
+   "start_s": 533.31
+  },
+  {
+   "track": 4,
+   "title": "Mera Dan Yu",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "10eCbLUWVcjc0EkgqzKO0XdOsAYAbtBcI",
+   "drive_file_name": "Rhoma Irama - Mera Dan Yu.mp3",
+   "duration_s": 240.0,
+   "start_s": 856.8
+  },
+  {
+   "track": 5,
+   "title": "Bis Kota",
+   "artist": "Achmad Albar",
+   "drive_file_id": "1lGYTKy38Pai5U4TySODeheD0YWPFxzkh",
+   "drive_file_name": "Achmad Albar - Bis Kota.mp3",
+   "duration_s": 268.512,
+   "start_s": 1094.8
+  },
+  {
+   "track": 6,
+   "title": "Racun Asmara",
+   "artist": "Mega Mustika",
+   "drive_file_id": "16NTiR7gzQ67admy_DWkRVN175vTHR8WG",
+   "drive_file_name": "Mega Mustika - Racun Asmara.mp3",
+   "duration_s": 377.998,
+   "start_s": 1361.31
+  },
+  {
+   "track": 7,
+   "title": "Mau Tidak Mau",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1ngHSZO6tetHFh7CPwHzUesc8EhYaaGsi",
+   "drive_file_name": "Imam S Arifin - Mau Tidak Mau.mp3",
+   "duration_s": 340.451,
+   "start_s": 1737.31
+  },
+  {
+   "track": 8,
+   "title": "Luka Di Atas Luka",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1KHDURhlb7TxKok--lmSBBRL8vxonb20V",
+   "drive_file_name": "Evie Tamala - Luka Di Atas Luka.mp3",
+   "duration_s": 309.0,
+   "start_s": 2075.76
+  },
+  {
+   "track": 9,
+   "title": "Kebetulan",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1I2ejlPDkfD377NpRREYq9kRPUuuUsIHA",
+   "drive_file_name": "A. Rafiq - Kebetulan.mp3",
+   "duration_s": 214.008,
+   "start_s": 2382.76
+  },
+  {
+   "track": 10,
+   "title": "Menunggu (feat. Rita Sugiarto)",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "1F-F5m0E4Cc4zPJBJn9QKxagdUBHPK6t1",
+   "drive_file_name": "Rhoma Irama - Menunggu (feat. Rita Sugiarto).mp3",
+   "duration_s": 299.496,
+   "start_s": 2594.77
+  },
+  {
+   "track": 11,
+   "title": "Munafik",
+   "artist": "Ida Laila",
+   "drive_file_id": "1DRTHqXJs7p4Jln65r2GsPtK8ZPBnALgk",
+   "drive_file_name": "Ida Laila - Munafik.mp3",
+   "duration_s": 265.992,
+   "start_s": 2892.26
+  },
+  {
+   "track": 12,
+   "title": "Mahal",
+   "artist": "Meggy Z",
+   "drive_file_id": "14ZEMdHo7P0ng8b85yRfuV-1y5wPCtiXK",
+   "drive_file_name": "Meggy Z - Mahal.mp3",
+   "duration_s": 269.496,
+   "start_s": 3156.26
+  },
+  {
+   "track": 13,
+   "title": "Seharusnya Kau Tahu",
+   "artist": "Achmad Albar",
+   "drive_file_id": "1PDOTAGFLJNvFcDdXyvtcFpzZqIrLcHUg",
+   "drive_file_name": "Achmad Albar - Seharusnya Kau Tahu.mp3",
+   "duration_s": 269.496,
+   "start_s": 3423.75
+  },
+  {
+   "track": 14,
+   "title": "Menangislah",
+   "artist": "Mansyur S",
+   "drive_file_id": "1ipxH-qEhAVP4-BY63Hp6B8dEDbHN8Hc6",
+   "drive_file_name": "Mansyur S - Menangislah.mp3",
+   "duration_s": 335.491,
+   "start_s": 3691.25
+  },
+  {
+   "track": 15,
+   "title": "Kupu Kupu",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "17-IHuufCwDMuKvO_-4JWGqFjQyaT59t0",
+   "drive_file_name": "Rita Sugiarto - Kupu Kupu.mp3",
+   "duration_s": 376.767,
+   "start_s": 4024.74
+  }
+ ]
+}
