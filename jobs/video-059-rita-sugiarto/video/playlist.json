@@ -1,0 +1,143 @@
+{
+ "video": "059",
+ "artist": "Rita Sugiarto",
+ "slug": "rita-sugiarto",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Air Bunga",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1nd_aj71UfwTacnmNRLkE_6zWZ_quj7Vr",
+   "drive_file_name": "Rita Sugiarto - Air Bunga.mp3",
+   "duration_s": 365.923,
+   "start_s": 0
+  },
+  {
+   "track": 2,
+   "title": "Lukaku",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1d6ynKeF6oUWD5BkoBotZxBgpeDUwrctl",
+   "drive_file_name": "Rita Sugiarto - Lukaku.mp3",
+   "duration_s": 204.0,
+   "start_s": 363.92
+  },
+  {
+   "track": 3,
+   "title": "Cinta Segitiga",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1rdeiNchjt2sCxdw8IfcKb3SLqNAMzISi",
+   "drive_file_name": "Rita Sugiarto - Cinta Segitiga.mp3",
+   "duration_s": 306.984,
+   "start_s": 565.92
+  },
+  {
+   "track": 4,
+   "title": "Sejuta Luka",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1WLUu-5iJoZGvr-MaFuBx0bxA22biVTcX",
+   "drive_file_name": "Rita Sugiarto - Sejuta Luka.mp3",
+   "duration_s": 284.5,
+   "start_s": 870.91
+  },
+  {
+   "track": 5,
+   "title": "Orang Asing",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "11I4I2t3XrvT5NjWx3eBm9jylfa2lt9C2",
+   "drive_file_name": "Rita Sugiarto - Orang Asing.mp3",
+   "duration_s": 334.008,
+   "start_s": 1153.41
+  },
+  {
+   "track": 6,
+   "title": "Percuma",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1-ntXCA06PSl7L8MC4Or3EONB8e2ITNms",
+   "drive_file_name": "Rita Sugiarto - Percuma.mp3",
+   "duration_s": 210.504,
+   "start_s": 1485.41
+  },
+  {
+   "track": 7,
+   "title": "Dua Kursi",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "110vISfM21Pbx24SEKFNS10xC6wmv3Eno",
+   "drive_file_name": "Rita Sugiarto - Dua Kursi.mp3",
+   "duration_s": 348.003,
+   "start_s": 1693.92
+  },
+  {
+   "track": 8,
+   "title": "Kunang-Kunang",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1WeJ54BgDXgcC1uG2knkfC006texl6p08",
+   "drive_file_name": "Rita Sugiarto - Kunang-Kunang.mp3",
+   "duration_s": 178.008,
+   "start_s": 2039.92
+  },
+  {
+   "track": 9,
+   "title": "Teman Biasa",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "13Dl9hPR1C9OzwNQKVRxDOMzzdWENeNCS",
+   "drive_file_name": "Rita Sugiarto - Teman Biasa.mp3",
+   "duration_s": 302.016,
+   "start_s": 2215.93
+  },
+  {
+   "track": 10,
+   "title": "Cup-Cup",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1TVLhnQCSkx39sybihLt41XDxFRKBAd34",
+   "drive_file_name": "Rita Sugiarto - Cup-Cup.mp3",
+   "duration_s": 169.008,
+   "start_s": 2515.95
+  },
+  {
+   "track": 11,
+   "title": "Pacar Dunia Akhirat",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1fg7mmJzFMti7y1JmgrLijsV87NkGKxhf",
+   "drive_file_name": "Rita Sugiarto - Pacar Dunia Akhirat.mp3",
+   "duration_s": 365.336,
+   "start_s": 2682.95
+  },
+  {
+   "track": 12,
+   "title": "Iming Iming",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1bHZwXoJESLiPs7EFa9Qe-b1nU3FmPDl-",
+   "drive_file_name": "Rita Sugiarto - Iming Iming.mp3",
+   "duration_s": 378.253,
+   "start_s": 3046.29
+  },
+  {
+   "track": 13,
+   "title": "Janji",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1ySdMJJhH_fkfcy-Jdt4xnRY72nKS2wF_",
+   "drive_file_name": "Rita Sugiarto - Janji.mp3",
+   "duration_s": 196.992,
+   "start_s": 3422.54
+  },
+  {
+   "track": 14,
+   "title": "Datang Untuk Pergi",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1fUuSlYFHTQzIVcPpROYhzFG49yFRHE3i",
+   "drive_file_name": "Rita Sugiarto - Datang Untuk Pergi.mp3",
+   "duration_s": 169.008,
+   "start_s": 3617.54
+  },
+  {
+   "track": 15,
+   "title": "Si Kecil",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1O1kAC-ptCA4nqblnl_-yHANgYcar_eGA",
+   "drive_file_name": "Rita Sugiarto - Si Kecil.mp3",
+   "duration_s": 415.01,
+   "start_s": 3784.54
+  }
+ ]
+}
