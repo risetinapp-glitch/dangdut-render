@@ -1,0 +1,164 @@
+{
+ "scene-01.webp": {
+  "cup": [
+   0.659,
+   0.809
+  ],
+  "lamp": [
+   0.8,
+   0.672
+  ],
+  "setting": "studio foto jadul, buku catatan tebal dan tinta celup, jendela bundar kecil di dinding atas"
+ },
+ "scene-02.webp": {
+  "cup": [
+   0.664,
+   0.817
+  ],
+  "lamp": [
+   0.504,
+   0.635
+  ],
+  "setting": "warung bakso gerobak, radio tabung dan jam dinding kayu, jendela kaca patri buram di belakang"
+ },
+ "scene-03.webp": {
+  "cup": null,
+  "lamp": [
+   0.66,
+   0.6
+  ],
+  "setting": "rumah pengrajin anyaman bambu, papan catur dan kartu domino di meja, jendela panel kayu dengan tirai renda"
+ },
+ "scene-04.webp": {
+  "cup": [
+   0.59,
+   0.852
+  ],
+  "lamp": [
+   0.302,
+   0.675
+  ],
+  "setting": "studio foto jadul, rak botol jamu dan lumpang batu, jendela kaca patri buram di belakang"
+ },
+ "scene-05.webp": {
+  "cup": [
+   0.591,
+   0.826
+  ],
+  "lamp": [
+   0.36,
+   0.696
+  ],
+  "setting": "pondok nelayan, gerobak kayu dan bangku panjang, jendela kayu besar di dinding belakang"
+ },
+ "scene-06.webp": {
+  "cup": [
+   0.621,
+   0.873
+  ],
+  "lamp": [
+   0.452,
+   0.748
+  ],
+  "setting": "pabrik tahu desa, jemuran kain batik di tali dalam ruangan, jendela panel kayu dengan tirai renda"
+ },
+ "scene-07.webp": {
+  "cup": [
+   0.47,
+   0.857
+  ],
+  "lamp": [
+   0.641,
+   0.688
+  ],
+  "setting": "pondok nelayan, gitar akustik bersandar di dinding, jendela tinggi berjeruji besi tipis"
+ },
+ "scene-08.webp": {
+  "cup": [
+   0.618,
+   0.862
+  ],
+  "lamp": [
+   0.498,
+   0.717
+  ],
+  "setting": "ruang tunggu terminal bus lama, rak piring enamel dan teko aluminium, jendela kayu besar di dinding belakang"
+ },
+ "scene-09.webp": {
+  "cup": [
+   0.611,
+   0.862
+  ],
+  "lamp": [
+   0.459,
+   0.662
+  ],
+  "setting": "warung nasi rames, lemari kayu jati dan cermin oval, jendela lengkung jadul di dinding bata"
+ },
+ "scene-10.webp": {
+  "cup": [
+   0.404,
+   0.837
+  ],
+  "lamp": [
+   0.569,
+   0.636
+  ],
+  "setting": "kantor pos desa, anyaman bambu dan tikar pandan, jendela lengkung jadul di dinding bata"
+ },
+ "scene-11.webp": {
+  "cup": [
+   0.501,
+   0.894
+  ],
+  "lamp": [
+   0.64,
+   0.657
+  ],
+  "setting": "asrama guru desa, papan catur dan kartu domino di meja, jendela lengkung jadul di dinding bata"
+ },
+ "scene-12.webp": {
+  "cup": [
+   0.406,
+   0.882
+  ],
+  "lamp": [
+   0.576,
+   0.791
+  ],
+  "setting": "pondok nelayan, lemari kayu jati dan cermin oval, jendela tinggi berjeruji besi tipis"
+ },
+ "scene-13.webp": {
+  "cup": [
+   0.454,
+   0.808
+  ],
+  "lamp": [
+   0.731,
+   0.66
+  ],
+  "setting": "pos kamling, kalender dinding dan poster film lawas tanpa teks terbaca, jendela kaca patri buram di belakang"
+ },
+ "scene-14.webp": {
+  "cup": [
+   0.376,
+   0.799
+  ],
+  "lamp": [
+   0.473,
+   0.65
+  ],
+  "setting": "toko piringan hitam, kursi rotan dan meja marmer, jendela geser kayu di belakang meja"
+ },
+ "scene-15.webp": {
+  "cup": [
+   0.357,
+   0.773
+  ],
+  "lamp": [
+   0.13,
+   0.632
+  ],
+  "setting": "warung kopi pelabuhan, radio tabung dan jam dinding kayu, jendela bundar kecil di dinding atas"
+ }
+}
