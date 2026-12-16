@@ -1,0 +1,161 @@
+{
+ "scene-01.webp": {
+  "cup": [
+   0.368,
+   0.845
+  ],
+  "lamp": [
+   0.635,
+   0.719
+  ],
+  "setting": "toko alat musik jadul, papan catur dan kartu domino di meja, jendela kayu besar di dinding belakang"
+ },
+ "scene-02.webp": {
+  "cup": null,
+  "lamp": [
+   0.067,
+   0.535
+  ],
+  "setting": "bengkel motor jadul, stoples kaca berisi kerupuk, jendela lebar menghadap gang kampung"
+ },
+ "scene-03.webp": {
+  "cup": null,
+  "lamp": [
+   0.06,
+   0.796
+  ],
+  "setting": "balai desa, lampu gantung kaca dan kipas angin besi, jendela kayu besar di dinding belakang"
+ },
+ "scene-04.webp": {
+  "cup": [
+   0.312,
+   0.841
+  ],
+  "lamp": [
+   0.918,
+   0.664
+  ],
+  "setting": "warung kopi pelabuhan, jemuran kain batik di tali dalam ruangan, jendela lebar menghadap gang kampung"
+ },
+ "scene-05.webp": {
+  "cup": [
+   0.475,
+   0.871
+  ],
+  "lamp": [
+   0.8,
+   0.749
+  ],
+  "setting": "pos jaga irigasi, tumpukan karung goni dan peti kayu, jendela geser kayu di belakang meja"
+ },
+ "scene-06.webp": {
+  "cup": [
+   0.888,
+   0.833
+  ],
+  "lamp": [
+   0.068,
+   0.642
+  ],
+  "setting": "perpustakaan desa, buku catatan tebal dan tinta celup, jendela lebar berbingkai hijau tua"
+ },
+ "scene-07.webp": {
+  "cup": [
+   0.313,
+   0.886
+  ],
+  "lamp": [
+   0.907,
+   0.566
+  ],
+  "setting": "stasiun radio amatir, rak botol jamu dan lumpang batu, jendela lebar berbingkai hijau tua"
+ },
+ "scene-08.webp": {
+  "cup": [
+   0.41,
+   0.905
+  ],
+  "lamp": [
+   0.041,
+   0.722
+  ],
+  "setting": "dapur kue tradisional, kompor minyak tanah dan panci enamel, jendela lebar menghadap gang kampung"
+ },
+ "scene-09.webp": {
+  "cup": [
+   0.79,
+   0.907
+  ],
+  "lamp": [
+   0.067,
+   0.576
+  ],
+  "setting": "kedai wedang jahe, anyaman bambu dan tikar pandan, jendela lebar berbingkai hijau tua"
+ },
+ "scene-10.webp": {
+  "cup": [
+   0.345,
+   0.896
+  ],
+  "lamp": [
+   0.76,
+   0.626
+  ],
+  "setting": "ruang arsip kelurahan, payung hitam dan jas hujan tergantung, jendela lengkung jadul di dinding bata"
+ },
+ "scene-11.webp": {
+  "cup": [
+   0.437,
+   0.872
+  ],
+  "lamp": [
+   0.951,
+   0.545
+  ],
+  "setting": "kedai kopi pasar malam, tumpukan karung goni dan peti kayu, jendela panel kayu dengan tirai renda"
+ },
+ "scene-12.webp": {
+  "cup": [
+   0.843,
+   0.869
+  ],
+  "lamp": [
+   0.059,
+   0.571
+  ],
+  "setting": "warung mie tek-tek, radio tabung dan jam dinding kayu, jendela panel kayu dengan tirai renda"
+ },
+ "scene-13.webp": {
+  "cup": [
+   0.259,
+   0.802
+  ],
+  "lamp": [
+   0.804,
+   0.672
+  ],
+  "setting": "warung kopi pelabuhan, lemari kayu jati dan cermin oval, jendela kayu besar di dinding belakang"
+ },
+ "scene-14.webp": {
+  "cup": [
+   0.493,
+   0.793
+  ],
+  "lamp": [
+   0.091,
+   0.412
+  ],
+  "setting": "ruang tunggu stasiun kecil, buku catatan tebal dan tinta celup, jendela bundar kecil di dinding atas"
+ },
+ "scene-15.webp": {
+  "cup": [
+   0.756,
+   0.893
+  ],
+  "lamp": [
+   0.077,
+   0.744
+  ],
+  "setting": "pabrik tahu desa, buku catatan tebal dan tinta celup, jendela lengkung jadul di dinding bata"
+ }
+}
