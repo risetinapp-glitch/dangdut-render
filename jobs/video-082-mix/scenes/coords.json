@@ -1,0 +1,167 @@
+{
+ "scene-01.webp": {
+  "cup": [
+   0.515,
+   0.895
+  ],
+  "lamp": [
+   0.293,
+   0.825
+  ],
+  "setting": "pos jaga irigasi, kalender dinding dan poster film lawas tanpa teks terbaca, jendela bundar kecil di dinding atas"
+ },
+ "scene-02.webp": {
+  "cup": [
+   0.415,
+   0.893
+  ],
+  "lamp": [
+   0.896,
+   0.68
+  ],
+  "setting": "pondok pesantren dapur umum, papan catur dan kartu domino di meja, jendela kaca patri buram di belakang"
+ },
+ "scene-03.webp": {
+  "cup": [
+   0.527,
+   0.854
+  ],
+  "lamp": [
+   0.903,
+   0.583
+  ],
+  "setting": "warung nasi rames, buku catatan tebal dan tinta celup, jendela kayu besar di dinding belakang"
+ },
+ "scene-04.webp": {
+  "cup": [
+   0.563,
+   0.881
+  ],
+  "lamp": [
+   0.302,
+   0.69
+  ],
+  "setting": "rumah penjaga mercusuar, papan catur dan kartu domino di meja, jendela panel kayu dengan tirai renda"
+ },
+ "scene-05.webp": {
+  "cup": [
+   0.552,
+   0.89
+  ],
+  "lamp": [
+   0.178,
+   0.698
+  ],
+  "setting": "rumah bidan desa, mesin jahit manual dan gulungan kain, jendela bundar kecil di dinding atas"
+ },
+ "scene-06.webp": {
+  "cup": [
+   0.358,
+   0.88
+  ],
+  "lamp": [
+   0.214,
+   0.756
+  ],
+  "setting": "ruang kelas sekolah desa, anyaman bambu dan tikar pandan, jendela lebar berbingkai hijau tua"
+ },
+ "scene-07.webp": {
+  "cup": [
+   0.443,
+   0.881
+  ],
+  "lamp": [
+   0.286,
+   0.734
+  ],
+  "setting": "gudang kopi, stoples kaca berisi kerupuk, jendela lengkung jadul di dinding bata"
+ },
+ "scene-08.webp": {
+  "cup": [
+   0.44,
+   0.79
+  ],
+  "lamp": [
+   0.775,
+   0.734
+  ],
+  "setting": "klinik desa, lemari kayu jati dan cermin oval, jendela lebar menghadap gang kampung"
+ },
+ "scene-09.webp": {
+  "cup": [
+   0.41,
+   0.895
+  ],
+  "lamp": [
+   0.121,
+   0.766
+  ],
+  "setting": "pangkas rambut jadul, mesin jahit manual dan gulungan kain, jendela lengkung jadul di dinding bata"
+ },
+ "scene-10.webp": {
+  "cup": [
+   0.5,
+   0.82
+  ],
+  "lamp": [
+   0.302,
+   0.679
+  ],
+  "setting": "kedai jamu tradisional, payung hitam dan jas hujan tergantung, jendela tinggi berjeruji besi tipis"
+ },
+ "scene-11.webp": {
+  "cup": [
+   0.415,
+   0.915
+  ],
+  "lamp": [
+   0.604,
+   0.73
+  ],
+  "setting": "toko buku bekas, gerobak kayu dan bangku panjang, dua jendela sempit berbingkai kayu"
+ },
+ "scene-12.webp": {
+  "cup": [
+   0.543,
+   0.851
+  ],
+  "lamp": [
+   0.47,
+   0.703
+  ],
+  "setting": "ruang kelas sekolah desa, gerobak kayu dan bangku panjang, jendela panel kayu dengan tirai renda"
+ },
+ "scene-13.webp": {
+  "cup": [
+   0.372,
+   0.92
+  ],
+  "lamp": [
+   0.273,
+   0.774
+  ],
+  "setting": "sanggar tari desa, buku catatan tebal dan tinta celup, jendela bundar kecil di dinding atas"
+ },
+ "scene-14.webp": {
+  "cup": [
+   0.48,
+   0.917
+  ],
+  "lamp": [
+   0.744,
+   0.756
+  ],
+  "setting": "pabrik tahu desa, papan catur dan kartu domino di meja, jendela kayu besar di dinding belakang"
+ },
+ "scene-15.webp": {
+  "cup": [
+   0.547,
+   0.858
+  ],
+  "lamp": [
+   0.83,
+   0.685
+  ],
+  "setting": "ruang latihan orkes melayu, tumpukan karung goni dan peti kayu, jendela kayu besar di dinding belakang"
+ }
+}
