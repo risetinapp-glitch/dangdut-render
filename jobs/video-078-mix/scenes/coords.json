@@ -1,0 +1,167 @@
+{
+ "scene-01.webp": {
+  "cup": [
+   0.381,
+   0.835
+  ],
+  "lamp": [
+   0.875,
+   0.626
+  ],
+  "setting": "rumah singgah sopir truk, gerobak kayu dan bangku panjang, jendela lebar berbingkai hijau tua"
+ },
+ "scene-02.webp": {
+  "cup": [
+   0.79,
+   0.857
+  ],
+  "lamp": [
+   0.064,
+   0.672
+  ],
+  "setting": "stasiun radio amatir, tumpukan karung goni dan peti kayu, jendela bundar kecil di dinding atas"
+ },
+ "scene-03.webp": {
+  "cup": [
+   0.17,
+   0.808
+  ],
+  "lamp": [
+   0.803,
+   0.714
+  ],
+  "setting": "kedai soto lamongan, mesin jahit manual dan gulungan kain, jendela geser kayu di belakang meja"
+ },
+ "scene-04.webp": {
+  "cup": [
+   0.492,
+   0.892
+  ],
+  "lamp": [
+   0.09,
+   0.515
+  ],
+  "setting": "pos ronda malam, papan catur dan kartu domino di meja, jendela tinggi berjeruji besi tipis"
+ },
+ "scene-05.webp": {
+  "cup": [
+   0.88,
+   0.776
+  ],
+  "lamp": [
+   0.045,
+   0.368
+  ],
+  "setting": "toko piringan hitam, kursi rotan dan meja marmer, jendela tinggi berjeruji besi tipis"
+ },
+ "scene-06.webp": {
+  "cup": [
+   0.341,
+   0.812
+  ],
+  "lamp": [
+   0.85,
+   0.695
+  ],
+  "setting": "pabrik tahu desa, payung hitam dan jas hujan tergantung, jendela lengkung jadul di dinding bata"
+ },
+ "scene-07.webp": {
+  "cup": [
+   0.639,
+   0.749
+  ],
+  "lamp": [
+   0.076,
+   0.605
+  ],
+  "setting": "pangkas rambut jadul, anyaman bambu dan tikar pandan, jendela bundar kecil di dinding atas"
+ },
+ "scene-08.webp": {
+  "cup": [
+   0.303,
+   0.83
+  ],
+  "lamp": [
+   0.822,
+   0.533
+  ],
+  "setting": "toko kain batik, buku catatan tebal dan tinta celup, jendela lebar berbingkai hijau tua"
+ },
+ "scene-09.webp": {
+  "cup": [
+   0.628,
+   0.785
+  ],
+  "lamp": [
+   0.063,
+   0.474
+  ],
+  "setting": "ruang radio keluarga, kursi rotan dan meja marmer, jendela kayu besar di dinding belakang"
+ },
+ "scene-10.webp": {
+  "cup": [
+   0.24,
+   0.753
+  ],
+  "lamp": [
+   0.885,
+   0.66
+  ],
+  "setting": "ruang tunggu terminal bus lama, tumpukan karung goni dan peti kayu, jendela kaca patri buram di belakang"
+ },
+ "scene-11.webp": {
+  "cup": [
+   0.54,
+   0.768
+  ],
+  "lamp": [
+   0.082,
+   0.487
+  ],
+  "setting": "ruang radio keluarga, anyaman bambu dan tikar pandan, jendela bundar kecil di dinding atas"
+ },
+ "scene-12.webp": {
+  "cup": [
+   0.783,
+   0.856
+  ],
+  "lamp": [
+   0.083,
+   0.604
+  ],
+  "setting": "kedai soto lamongan, rak piring enamel dan teko aluminium, jendela lengkung jadul di dinding bata"
+ },
+ "scene-13.webp": {
+  "cup": [
+   0.238,
+   0.815
+  ],
+  "lamp": [
+   0.897,
+   0.613
+  ],
+  "setting": "kedai wedang jahe, radio tabung dan jam dinding kayu, jendela bundar kecil di dinding atas"
+ },
+ "scene-14.webp": {
+  "cup": [
+   0.562,
+   0.814
+  ],
+  "lamp": [
+   0.172,
+   0.542
+  ],
+  "setting": "toko jam dinding antik, kompor minyak tanah dan panci enamel, jendela lengkung jadul di dinding bata"
+ },
+ "scene-15.webp": {
+  "cup": [
+   0.796,
+   0.702
+  ],
+  "lamp": [
+   0.128,
+   0.643
+  ],
+  "setting": "bengkel jahit, gerobak kayu dan bangku panjang, jendela kayu besar di dinding belakang"
+ }
+}
