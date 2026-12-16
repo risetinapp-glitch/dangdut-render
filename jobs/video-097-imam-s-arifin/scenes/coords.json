@@ -1,0 +1,134 @@
+{
+ "scene-01.webp": {
+  "cup": [
+   0.35,
+   0.804
+  ],
+  "lamp": [
+   0.227,
+   0.648
+  ],
+  "setting": "sanggar tari desa, payung hitam dan jas hujan tergantung, jendela lebar berbingkai hijau tua"
+ },
+ "scene-02.webp": {
+  "cup": [
+   0.586,
+   0.864
+  ],
+  "lamp": [
+   0.267,
+   0.673
+  ],
+  "setting": "rumah pengrajin anyaman bambu, tumpukan karung goni dan peti kayu, jendela geser kayu di belakang meja"
+ },
+ "scene-03.webp": {
+  "cup": [
+   0.44,
+   0.888
+  ],
+  "lamp": [
+   0.256,
+   0.711
+  ],
+  "setting": "ruang radio keluarga, mesin jahit manual dan gulungan kain, jendela lengkung jadul di dinding bata"
+ },
+ "scene-04.webp": {
+  "cup": [
+   0.32,
+   0.845
+  ],
+  "lamp": [
+   0.204,
+   0.717
+  ],
+  "setting": "ruang tunggu terminal bus lama, mesin jahit manual dan gulungan kain, jendela lebar menghadap gang kampung"
+ },
+ "scene-05.webp": {
+  "cup": [
+   0.526,
+   0.855
+  ],
+  "lamp": [
+   0.3,
+   0.715
+  ],
+  "setting": "kedai jamu tradisional, tumpukan karung goni dan peti kayu, jendela geser kayu di belakang meja"
+ },
+ "scene-06.webp": {
+  "cup": [
+   0.345,
+   0.863
+  ],
+  "lamp": [
+   0.49,
+   0.682
+  ],
+  "setting": "warung nasi rames, kompor minyak tanah dan panci enamel, jendela lebar menghadap gang kampung"
+ },
+ "scene-07.webp": {
+  "cup": [
+   0.425,
+   0.848
+  ],
+  "lamp": [
+   0.581,
+   0.716
+  ],
+  "setting": "toko buku bekas, jemuran kain batik di tali dalam ruangan, jendela panel kayu dengan tirai renda"
+ },
+ "scene-08.webp": {
+  "cup": [
+   0.553,
+   0.843
+  ],
+  "lamp": [
+   0.316,
+   0.691
+  ],
+  "setting": "warung nasi rames, kursi rotan dan meja marmer, jendela lebar berbingkai hijau tua"
+ },
+ "scene-09.webp": {
+  "cup": [
+   0.542,
+   0.777
+  ],
+  "lamp": [
+   0.392,
+   0.575
+  ],
+  "setting": "klinik desa, keranjang belanja dan timbangan kuningan, dua jendela sempit berbingkai kayu"
+ },
+ "scene-10.webp": {
+  "cup": [
+   0.416,
+   0.877
+  ],
+  "lamp": [
+   0.209,
+   0.656
+  ],
+  "setting": "ruang latihan orkes melayu, lemari kayu jati dan cermin oval, jendela geser kayu di belakang meja"
+ },
+ "scene-11.webp": {
+  "cup": [
+   0.432,
+   0.798
+  ],
+  "lamp": [
+   0.628,
+   0.605
+  ],
+  "setting": "kedai soto lamongan, rak botol jamu dan lumpang batu, dua jendela sempit berbingkai kayu"
+ },
+ "scene-12.webp": {
+  "cup": [
+   0.634,
+   0.854
+  ],
+  "lamp": [
+   0.437,
+   0.678
+  ],
+  "setting": "toko buku bekas, rak piring enamel dan teko aluminium, jendela geser kayu di belakang meja"
+ }
+}
