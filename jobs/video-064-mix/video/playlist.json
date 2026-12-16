@@ -1,0 +1,143 @@
+{
+ "video": "064",
+ "artist": "Campuran",
+ "slug": "mix",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Ditinggal Mentah Mentah",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1JOUziGNur5tRl0muSCBqacjLqhHrTvCB",
+   "drive_file_name": "Imam S Arifin - Ditinggal Mentah Mentah.mp3",
+   "duration_s": 302.115,
+   "start_s": 0
+  },
+  {
+   "track": 2,
+   "title": "Nada-Nada Cinta",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1KpI0p4RCTTCIchiezYpyx3LcqBZMRQJF",
+   "drive_file_name": "Evie Tamala - Nada-Nada Cinta.mp3",
+   "duration_s": 324.728,
+   "start_s": 300.12
+  },
+  {
+   "track": 3,
+   "title": "Penjual Obat",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1XtzMGeTwVvI3kMpyxd1PWVDscOScD30U",
+   "drive_file_name": "A. Rafiq - Penjual Obat.mp3",
+   "duration_s": 196.153,
+   "start_s": 622.84
+  },
+  {
+   "track": 4,
+   "title": "Cinta Sampai Disini",
+   "artist": "Mansyur S",
+   "drive_file_id": "1izPwr32TtZIWi8hM2esuQlnP3vZXJvVT",
+   "drive_file_name": "Mansyur S - Cinta Sampai Disini.mp3",
+   "duration_s": 226.512,
+   "start_s": 817.0
+  },
+  {
+   "track": 5,
+   "title": "Zakia",
+   "artist": "Achmad Albar",
+   "drive_file_id": "1tJIdT3obweVgyg7YCbczWLSIK0yPPuHX",
+   "drive_file_name": "Achmad Albar - Zakia.mp3",
+   "duration_s": 240.984,
+   "start_s": 1041.51
+  },
+  {
+   "track": 6,
+   "title": "Nestapa Karena Cinta",
+   "artist": "Ida Laila",
+   "drive_file_id": "16cRf4cSnPTyfGEEdLvwSHxpDjcpNIdkM",
+   "drive_file_name": "Ida Laila - Nestapa Karena Cinta.mp3",
+   "duration_s": 315.984,
+   "start_s": 1280.49
+  },
+  {
+   "track": 7,
+   "title": "Gala Gala",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "1XE0G-j5TiWKpyIrI0E98lyi3GpaiQGaX",
+   "drive_file_name": "Rhoma Irama - Gala Gala.mp3",
+   "duration_s": 350.72,
+   "start_s": 1594.48
+  },
+  {
+   "track": 8,
+   "title": "Nyanyian Rindu",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1Lo5pXr-cRhck7ebqVhwhxzqbckE9Mtz7",
+   "drive_file_name": "Evie Tamala - Nyanyian Rindu.mp3",
+   "duration_s": 366.877,
+   "start_s": 1943.2
+  },
+  {
+   "track": 9,
+   "title": "Cantik 2",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1om9Oo5D-gBTPDWcmlObY0zCc0SSOqMKy",
+   "drive_file_name": "A. Rafiq - Cantik 2.mp3",
+   "duration_s": 256.488,
+   "start_s": 2308.07
+  },
+  {
+   "track": 10,
+   "title": "Nirmala",
+   "artist": "Mansyur S",
+   "drive_file_id": "1vhn4CNaLdqHh9BFXJwf_-VfEtMhCG1FW",
+   "drive_file_name": "Mansyur S - Nirmala.mp3",
+   "duration_s": 265.012,
+   "start_s": 2562.56
+  },
+  {
+   "track": 11,
+   "title": "Tersisih",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "160_Zl4GwkuIKg-vHJKmF9vI8B5cOP5XH",
+   "drive_file_name": "Rita Sugiarto - Tersisih.mp3",
+   "duration_s": 388.088,
+   "start_s": 2825.57
+  },
+  {
+   "track": 12,
+   "title": "Sumpah Terakhir",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1PqLLhOPenyJv6q5l_WCQkI9ANtkYxgWh",
+   "drive_file_name": "Imam S Arifin - Sumpah Terakhir.mp3",
+   "duration_s": 298.469,
+   "start_s": 3211.66
+  },
+  {
+   "track": 13,
+   "title": "Bunga Nirwana",
+   "artist": "Meggy Z",
+   "drive_file_id": "1QePFEO7ToUSqPUV8Qg3C6AA5P-cLyOrU",
+   "drive_file_name": "Meggy Z - Bunga Nirwana.mp3",
+   "duration_s": 210.129,
+   "start_s": 3508.13
+  },
+  {
+   "track": 14,
+   "title": "Bunga Idaman",
+   "artist": "Achmad Albar",
+   "drive_file_id": "1VLqtNGOPJOe6PUa1hin7a2eDtPJrvxHS",
+   "drive_file_name": "Achmad Albar - Bunga Idaman.mp3",
+   "duration_s": 284.016,
+   "start_s": 3716.26
+  },
+  {
+   "track": 15,
+   "title": "Permohonan",
+   "artist": "Mega Mustika",
+   "drive_file_id": "1cTd1IGiK22rcWUC2HbrRbjo0Xsu0Rh-O",
+   "drive_file_name": "Mega Mustika - Permohonan.mp3",
+   "duration_s": 149.496,
+   "start_s": 3998.28
+  }
+ ]
+}

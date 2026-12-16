@@ -1,0 +1,167 @@
+{
+ "scene-01.webp": {
+  "cup": [
+   0.551,
+   0.842
+  ],
+  "lamp": [
+   0.705,
+   0.642
+  ],
+  "setting": "warung kopi kampung, gitar akustik bersandar di dinding, dua jendela sempit berbingkai kayu"
+ },
+ "scene-02.webp": {
+  "cup": [
+   0.595,
+   0.85
+  ],
+  "lamp": [
+   0.449,
+   0.645
+  ],
+  "setting": "toko pupuk dan benih, lampu gantung kaca dan kipas angin besi, jendela lengkung jadul di dinding bata"
+ },
+ "scene-03.webp": {
+  "cup": [
+   0.456,
+   0.74
+  ],
+  "lamp": [
+   0.257,
+   0.529
+  ],
+  "setting": "kedai wedang jahe, buku catatan tebal dan tinta celup, jendela tinggi berjeruji besi tipis"
+ },
+ "scene-04.webp": {
+  "cup": [
+   0.436,
+   0.838
+  ],
+  "lamp": [
+   0.852,
+   0.71
+  ],
+  "setting": "kantor pos desa, radio tabung dan jam dinding kayu, dua jendela sempit berbingkai kayu"
+ },
+ "scene-05.webp": {
+  "cup": [
+   0.456,
+   0.842
+  ],
+  "lamp": [
+   0.7,
+   0.612
+  ],
+  "setting": "toko kain batik, payung hitam dan jas hujan tergantung, jendela tinggi berjeruji besi tipis"
+ },
+ "scene-06.webp": {
+  "cup": [
+   0.438,
+   0.87
+  ],
+  "lamp": [
+   0.238,
+   0.722
+  ],
+  "setting": "rumah buruh perkebunan teh, stoples kaca berisi kerupuk, jendela panel kayu dengan tirai renda"
+ },
+ "scene-07.webp": {
+  "cup": [
+   0.508,
+   0.832
+  ],
+  "lamp": [
+   0.765,
+   0.597
+  ],
+  "setting": "dapur kayu jadul, lemari kayu jati dan cermin oval, dua jendela sempit berbingkai kayu"
+ },
+ "scene-08.webp": {
+  "cup": [
+   0.391,
+   0.827
+  ],
+  "lamp": [
+   0.558,
+   0.615
+  ],
+  "setting": "kedai teh jadul, gitar akustik bersandar di dinding, jendela bundar kecil di dinding atas"
+ },
+ "scene-09.webp": {
+  "cup": [
+   0.45,
+   0.815
+  ],
+  "lamp": [
+   0.711,
+   0.682
+  ],
+  "setting": "kedai wedang jahe, payung hitam dan jas hujan tergantung, jendela tinggi berjeruji besi tipis"
+ },
+ "scene-10.webp": {
+  "cup": [
+   0.29,
+   0.869
+  ],
+  "lamp": [
+   0.612,
+   0.586
+  ],
+  "setting": "pos ronda malam, papan catur dan kartu domino di meja, jendela kayu besar di dinding belakang"
+ },
+ "scene-11.webp": {
+  "cup": [
+   0.465,
+   0.833
+  ],
+  "lamp": [
+   0.163,
+   0.647
+  ],
+  "setting": "rumah penjaga mercusuar, lampu gantung kaca dan kipas angin besi, jendela tinggi berjeruji besi tipis"
+ },
+ "scene-12.webp": {
+  "cup": [
+   0.292,
+   0.854
+  ],
+  "lamp": [
+   0.168,
+   0.62
+  ],
+  "setting": "toko piringan hitam, kalender dinding dan poster film lawas tanpa teks terbaca, jendela bundar kecil di dinding atas"
+ },
+ "scene-13.webp": {
+  "cup": [
+   0.549,
+   0.861
+  ],
+  "lamp": [
+   0.766,
+   0.702
+  ],
+  "setting": "rumah bidan desa, kursi rotan dan meja marmer, jendela kayu besar di dinding belakang"
+ },
+ "scene-14.webp": {
+  "cup": [
+   0.532,
+   0.852
+  ],
+  "lamp": [
+   0.831,
+   0.639
+  ],
+  "setting": "ruang tamu rumah kayu, tumpukan karung goni dan peti kayu, jendela lengkung jadul di dinding bata"
+ },
+ "scene-15.webp": {
+  "cup": [
+   0.493,
+   0.85
+  ],
+  "lamp": [
+   0.289,
+   0.617
+  ],
+  "setting": "warung nasi rames, stoples kaca berisi kerupuk, jendela lebar berbingkai hijau tua"
+ }
+}
