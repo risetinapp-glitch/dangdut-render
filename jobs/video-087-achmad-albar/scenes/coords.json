@@ -1,0 +1,134 @@
+{
+ "scene-01.webp": {
+  "cup": [
+   0.263,
+   0.864
+  ],
+  "lamp": [
+   0.919,
+   0.592
+  ],
+  "setting": "asrama guru desa, keranjang belanja dan timbangan kuningan, jendela kayu besar di dinding belakang"
+ },
+ "scene-02.webp": {
+  "cup": [
+   0.491,
+   0.835
+  ],
+  "lamp": [
+   0.076,
+   0.481
+  ],
+  "setting": "ruang tamu rumah kayu, anyaman bambu dan tikar pandan, jendela tinggi berjeruji besi tipis"
+ },
+ "scene-03.webp": {
+  "cup": [
+   0.711,
+   0.793
+  ],
+  "lamp": [
+   0.08,
+   0.472
+  ],
+  "setting": "teras rumah panggung, lemari kayu jati dan cermin oval, jendela kaca patri buram di belakang"
+ },
+ "scene-04.webp": {
+  "cup": [
+   0.286,
+   0.812
+  ],
+  "lamp": [
+   0.933,
+   0.613
+  ],
+  "setting": "ruang latihan orkes melayu, rak piring enamel dan teko aluminium, jendela geser kayu di belakang meja"
+ },
+ "scene-05.webp": {
+  "cup": [
+   0.487,
+   0.802
+  ],
+  "lamp": [
+   0.118,
+   0.639
+  ],
+  "setting": "gudang beras desa, jemuran kain batik di tali dalam ruangan, jendela bundar kecil di dinding atas"
+ },
+ "scene-06.webp": {
+  "cup": [
+   0.815,
+   0.821
+  ],
+  "lamp": [
+   0.078,
+   0.586
+  ],
+  "setting": "bengkel pandai besi, tumpukan karung goni dan peti kayu, dua jendela sempit berbingkai kayu"
+ },
+ "scene-07.webp": {
+  "cup": [
+   0.179,
+   0.889
+  ],
+  "lamp": [
+   0.934,
+   0.592
+  ],
+  "setting": "koperasi desa, kompor minyak tanah dan panci enamel, jendela geser kayu di belakang meja"
+ },
+ "scene-08.webp": {
+  "cup": [
+   0.448,
+   0.834
+  ],
+  "lamp": [
+   0.911,
+   0.446
+  ],
+  "setting": "sanggar tari desa, mesin jahit manual dan gulungan kain, jendela panel kayu dengan tirai renda"
+ },
+ "scene-09.webp": {
+  "cup": [
+   0.75,
+   0.83
+  ],
+  "lamp": [
+   0.066,
+   0.625
+  ],
+  "setting": "toko pupuk dan benih, gerobak kayu dan bangku panjang, jendela geser kayu di belakang meja"
+ },
+ "scene-10.webp": {
+  "cup": [
+   0.334,
+   0.883
+  ],
+  "lamp": [
+   0.791,
+   0.626
+  ],
+  "setting": "warung bakso gerobak, papan catur dan kartu domino di meja, jendela geser kayu di belakang meja"
+ },
+ "scene-11.webp": {
+  "cup": [
+   0.384,
+   0.804
+  ],
+  "lamp": [
+   0.068,
+   0.651
+  ],
+  "setting": "ruang kelas sekolah desa, tumpukan karung goni dan peti kayu, jendela lengkung jadul di dinding bata"
+ },
+ "scene-12.webp": {
+  "cup": [
+   0.74,
+   0.822
+  ],
+  "lamp": [
+   0.063,
+   0.507
+  ],
+  "setting": "warung bakso gerobak, keranjang belanja dan timbangan kuningan, jendela lengkung jadul di dinding bata"
+ }
+}
