@@ -1,0 +1,145 @@
+{
+ "scene-01.webp": {
+  "cup": [
+   0.539,
+   0.885
+  ],
+  "lamp": [
+   0.33,
+   0.768
+  ],
+  "setting": "asrama guru desa, mesin jahit manual dan gulungan kain, jendela kayu besar di dinding belakang"
+ },
+ "scene-02.webp": {
+  "cup": [
+   0.504,
+   0.836
+  ],
+  "lamp": [
+   0.087,
+   0.497
+  ],
+  "setting": "kedai teh jadul, gitar akustik bersandar di dinding, jendela lengkung jadul di dinding bata"
+ },
+ "scene-03.webp": {
+  "cup": [
+   0.572,
+   0.825
+  ],
+  "lamp": [
+   0.775,
+   0.62
+  ],
+  "setting": "pos jaga irigasi, payung hitam dan jas hujan tergantung, jendela lengkung jadul di dinding bata"
+ },
+ "scene-04.webp": {
+  "cup": [
+   0.5,
+   0.874
+  ],
+  "lamp": [
+   0.682,
+   0.722
+  ],
+  "setting": "toko jam dinding antik, payung hitam dan jas hujan tergantung, jendela panel kayu dengan tirai renda"
+ },
+ "scene-05.webp": {
+  "cup": [
+   0.438,
+   0.798
+  ],
+  "lamp": [
+   0.158,
+   0.421
+  ],
+  "setting": "kantor pos desa, papan catur dan kartu domino di meja, dua jendela sempit berbingkai kayu"
+ },
+ "scene-06.webp": {
+  "cup": [
+   0.651,
+   0.853
+  ],
+  "lamp": [
+   0.518,
+   0.702
+  ],
+  "setting": "rumah pengrajin anyaman bambu, lampu gantung kaca dan kipas angin besi, jendela lebar menghadap gang kampung"
+ },
+ "scene-07.webp": {
+  "cup": [
+   0.472,
+   0.89
+  ],
+  "lamp": [
+   0.753,
+   0.763
+  ],
+  "setting": "kedai jamu tradisional, anyaman bambu dan tikar pandan, jendela lengkung jadul di dinding bata"
+ },
+ "scene-08.webp": {
+  "cup": [
+   0.329,
+   0.906
+  ],
+  "lamp": [
+   0.055,
+   0.713
+  ],
+  "setting": "kedai es campur, radio tabung dan jam dinding kayu, jendela lebar berbingkai hijau tua"
+ },
+ "scene-09.webp": {
+  "cup": [
+   0.41,
+   0.872
+  ],
+  "lamp": [
+   0.673,
+   0.744
+  ],
+  "setting": "rumah bidan desa, kompor minyak tanah dan panci enamel, jendela kaca patri buram di belakang"
+ },
+ "scene-10.webp": {
+  "cup": [
+   0.499,
+   0.894
+  ],
+  "lamp": [
+   0.222,
+   0.686
+  ],
+  "setting": "gudang kopi, gitar akustik bersandar di dinding, jendela kaca patri buram di belakang"
+ },
+ "scene-11.webp": {
+  "cup": [
+   0.487,
+   0.846
+  ],
+  "lamp": [
+   0.135,
+   0.447
+  ],
+  "setting": "pondok pesantren dapur umum, tumpukan karung goni dan peti kayu, jendela panel kayu dengan tirai renda"
+ },
+ "scene-12.webp": {
+  "cup": [
+   0.471,
+   0.844
+  ],
+  "lamp": [
+   0.913,
+   0.516
+  ],
+  "setting": "ruang tunggu terminal bus lama, lampu gantung kaca dan kipas angin besi, jendela geser kayu di belakang meja"
+ },
+ "scene-13.webp": {
+  "cup": [
+   0.428,
+   0.896
+  ],
+  "lamp": [
+   0.62,
+   0.657
+  ],
+  "setting": "kedai jamu tradisional, papan catur dan kartu domino di meja, jendela kaca patri buram di belakang"
+ }
+}
