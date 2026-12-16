@@ -1,0 +1,143 @@
+{
+ "video": "056",
+ "artist": "Campuran",
+ "slug": "mix",
+ "crossfade_s": 2,
+ "tracks": [
+  {
+   "track": 1,
+   "title": "Hanya Pantun",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1-hsXpyq9bcTrDoAlQxC36Fjhrfmp0gXa",
+   "drive_file_name": "A. Rafiq - Hanya Pantun.mp3",
+   "duration_s": 264.777,
+   "start_s": 0
+  },
+  {
+   "track": 2,
+   "title": "Pertemuan",
+   "artist": "Achmad Albar",
+   "drive_file_id": "1Z2uSiM52apEjjx0GizOdAf_w2vrPzR-6",
+   "drive_file_name": "Achmad Albar - Pertemuan.mp3",
+   "duration_s": 266.496,
+   "start_s": 262.78
+  },
+  {
+   "track": 3,
+   "title": "Nestapa Karena Cinta",
+   "artist": "Ida Laila",
+   "drive_file_id": "16cRf4cSnPTyfGEEdLvwSHxpDjcpNIdkM",
+   "drive_file_name": "Ida Laila - Nestapa Karena Cinta.mp3",
+   "duration_s": 315.984,
+   "start_s": 527.27
+  },
+  {
+   "track": 4,
+   "title": "Pantun Cinta (feat. Rita Sugiarto)",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "1rxMJMq90J9Igj4NQXmraVvxHFCuwHFrZ",
+   "drive_file_name": "Rhoma Irama - Pantun Cinta (feat. Rita Sugiarto).mp3",
+   "duration_s": 248.686,
+   "start_s": 841.26
+  },
+  {
+   "track": 5,
+   "title": "Makan Hati",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "10wqRMZm_47yXA1IoiW-BDV6x2pmbBiWX",
+   "drive_file_name": "Rita Sugiarto - Makan Hati.mp3",
+   "duration_s": 231.062,
+   "start_s": 1087.94
+  },
+  {
+   "track": 6,
+   "title": "Kangen",
+   "artist": "Evie Tamala",
+   "drive_file_id": "1GW2jgYOAu2DJUTv8is9Fy6hTyNMPBhN4",
+   "drive_file_name": "Evie Tamala - Kangen.mp3",
+   "duration_s": 284.496,
+   "start_s": 1317.0
+  },
+  {
+   "track": 7,
+   "title": "Gadis atau Janda (feat. Elvy Sukaesih)",
+   "artist": "Mansyur S",
+   "drive_file_id": "1qcGHTn-sFNOkacdjGfx_RFP9zm8uxPiC",
+   "drive_file_name": "Mansyur S - Gadis atau Janda (feat. Elvy Sukaesih).mp3",
+   "duration_s": 203.86,
+   "start_s": 1599.5
+  },
+  {
+   "track": 8,
+   "title": "Selimut Biru",
+   "artist": "Mega Mustika",
+   "drive_file_id": "1fKm56TWC9n06r8zwi5jMMfdQ0xN4NUZi",
+   "drive_file_name": "Mega Mustika - Selimut Biru.mp3",
+   "duration_s": 388.493,
+   "start_s": 1801.36
+  },
+  {
+   "track": 9,
+   "title": "Bang Romi",
+   "artist": "Rita Sugiarto",
+   "drive_file_id": "1Hmeo5Px22DurNaxaE72VkA3bsqzFdqH5",
+   "drive_file_name": "Rita Sugiarto - Bang Romi.mp3",
+   "duration_s": 403.447,
+   "start_s": 2187.85
+  },
+  {
+   "track": 10,
+   "title": "Ingat Waktu Susah",
+   "artist": "Meggy Z",
+   "drive_file_id": "1NbZT66zWe-1Xp1q8oid2Njq0GlZxrJzh",
+   "drive_file_name": "Meggy Z - Ingat Waktu Susah.mp3",
+   "duration_s": 286.433,
+   "start_s": 2589.3
+  },
+  {
+   "track": 11,
+   "title": "Marlina",
+   "artist": "Achmad Albar",
+   "drive_file_id": "15jtnY6knpMgwq0aeBj7R30x1op3rTYE2",
+   "drive_file_name": "Achmad Albar - Marlina.mp3",
+   "duration_s": 272.016,
+   "start_s": 2873.73
+  },
+  {
+   "track": 12,
+   "title": "Insyaflah",
+   "artist": "A. Rafiq",
+   "drive_file_id": "1Sv3FmY_VuzxUhdcAY6laY5AYggcfwHsE",
+   "drive_file_name": "A. Rafiq - Insyaflah.mp3",
+   "duration_s": 240.984,
+   "start_s": 3143.75
+  },
+  {
+   "track": 13,
+   "title": "Bulan Bintang",
+   "artist": "Rhoma Irama",
+   "drive_file_id": "15Abs8ktMtZvWFdabjhkp3O08XUIo0Lp3",
+   "drive_file_name": "Rhoma Irama - Bulan Bintang.mp3",
+   "duration_s": 358.687,
+   "start_s": 3382.73
+  },
+  {
+   "track": 14,
+   "title": "Anchor Pessena Telor",
+   "artist": "Imam S Arifin",
+   "drive_file_id": "1rQLWeQwkOVifK4KvvHDjIqncIiL3_Q7_",
+   "drive_file_name": "Imam S Arifin - Anchor Pessena Telor.mp3",
+   "duration_s": 362.092,
+   "start_s": 3739.42
+  },
+  {
+   "track": 15,
+   "title": "Mumpung Masih Bujang",
+   "artist": "Ida Laila",
+   "drive_file_id": "16YTsJgqvysRDWIGE1HMZp2-pfSA2W8Sq",
+   "drive_file_name": "Ida Laila - Mumpung Masih Bujang.mp3",
+   "duration_s": 163.488,
+   "start_s": 4099.51
+  }
+ ]
+}
