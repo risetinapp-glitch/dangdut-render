@@ -1,0 +1,134 @@
+{
+ "scene-01.webp": {
+  "cup": [
+   0.422,
+   0.82
+  ],
+  "lamp": [
+   0.166,
+   0.656
+  ],
+  "setting": "ruang tamu rumah kayu, buku catatan tebal dan tinta celup, jendela tinggi berjeruji besi tipis"
+ },
+ "scene-02.webp": {
+  "cup": [
+   0.45,
+   0.865
+  ],
+  "lamp": [
+   0.218,
+   0.722
+  ],
+  "setting": "bengkel jahit, buku catatan tebal dan tinta celup, jendela kayu besar di dinding belakang"
+ },
+ "scene-03.webp": {
+  "cup": [
+   0.567,
+   0.858
+  ],
+  "lamp": [
+   0.39,
+   0.677
+  ],
+  "setting": "stasiun radio amatir, mesin jahit manual dan gulungan kain, dua jendela sempit berbingkai kayu"
+ },
+ "scene-04.webp": {
+  "cup": [
+   0.44,
+   0.833
+  ],
+  "lamp": [
+   0.627,
+   0.682
+  ],
+  "setting": "toko jam dinding antik, kompor minyak tanah dan panci enamel, jendela geser kayu di belakang meja"
+ },
+ "scene-05.webp": {
+  "cup": [
+   0.345,
+   0.867
+  ],
+  "lamp": [
+   0.613,
+   0.734
+  ],
+  "setting": "kedai jamu tradisional, mesin jahit manual dan gulungan kain, jendela geser kayu di belakang meja"
+ },
+ "scene-06.webp": {
+  "cup": [
+   0.622,
+   0.83
+  ],
+  "lamp": [
+   0.438,
+   0.64
+  ],
+  "setting": "toko pupuk dan benih, gitar akustik bersandar di dinding, jendela kayu besar di dinding belakang"
+ },
+ "scene-07.webp": {
+  "cup": [
+   0.54,
+   0.846
+  ],
+  "lamp": [
+   0.87,
+   0.66
+  ],
+  "setting": "rumah bidan desa, kompor minyak tanah dan panci enamel, dua jendela sempit berbingkai kayu"
+ },
+ "scene-08.webp": {
+  "cup": [
+   0.472,
+   0.863
+  ],
+  "lamp": [
+   0.278,
+   0.728
+  ],
+  "setting": "bengkel motor jadul, keranjang belanja dan timbangan kuningan, jendela kaca patri buram di belakang"
+ },
+ "scene-09.webp": {
+  "cup": [
+   0.398,
+   0.84
+  ],
+  "lamp": [
+   0.497,
+   0.594
+  ],
+  "setting": "toko buku bekas, buku catatan tebal dan tinta celup, jendela bundar kecil di dinding atas"
+ },
+ "scene-10.webp": {
+  "cup": [
+   0.427,
+   0.824
+  ],
+  "lamp": [
+   0.732,
+   0.605
+  ],
+  "setting": "kedai jamu tradisional, jemuran kain batik di tali dalam ruangan, jendela panel kayu dengan tirai renda"
+ },
+ "scene-11.webp": {
+  "cup": [
+   0.448,
+   0.872
+  ],
+  "lamp": [
+   0.634,
+   0.652
+  ],
+  "setting": "studio foto jadul, keranjang belanja dan timbangan kuningan, dua jendela sempit berbingkai kayu"
+ },
+ "scene-12.webp": {
+  "cup": [
+   0.44,
+   0.856
+  ],
+  "lamp": [
+   0.727,
+   0.768
+  ],
+  "setting": "warung mie tek-tek, sepeda onthel di sudut ruangan, jendela lengkung jadul di dinding bata"
+ }
+}
